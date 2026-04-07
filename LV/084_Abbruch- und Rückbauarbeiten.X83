@@ -1,0 +1,2225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GXML Toolbox V3.2 R20170508;  http://www.gaeb-toolbox.de/ 
+ gtcConverter.dll used version 2017.07.18  -->
+<GAEB xmlns="http://www.gaeb.de/GAEB_DA_XML/200407">
+ <GAEBInfo>
+  <Version>3.1</Version>
+  <VersDate>2009-12</VersDate>
+  <Date>2025-07-21</Date>
+  <Time>13:50:16</Time>
+  <ProgSystem>/ GXML Toolbox V3.2 R20170508</ProgSystem>
+  <ProgName>iTWO_64 V7.0.767</ProgName>
+ </GAEBInfo>
+ <PrjInfo>
+  <NamePrj>00000464</NamePrj>
+  <LblPrj>Stgt., Esslinger Str. 1/1 +1, Sanierung Bestands-Parktasche</LblPrj>
+  <Cur>EUR</Cur>
+  <CurLbl>Euro</CurLbl>
+  <AlterBidPerm>Yes</AlterBidPerm>
+ </PrjInfo>
+ <Award>
+  <DP>83</DP>
+  <AwardInfo>
+   <Cur>EUR</Cur>
+   <CurLbl>Euro</CurLbl>
+  </AwardInfo>
+  <OWN>
+   <Address>
+    <Name1>Projekt- und Baumanagement</Name1>
+    <Name2>Heinrich Schmid GmbH &#x26; Co. KG</Name2>
+    <Street>Siemensstraße 20</Street>
+    <PCode>72766</PCode>
+    <City>Reutlingen</City>
+    <Contact>Anne Schreckenbach</Contact>
+    <Phone>+49 7121 326-153</Phone>
+    <Email>a_schreckenbach@heinrich-schmid.de</Email>
+   </Address>
+  </OWN>
+  <BoQ ID="AAAAAAAAIBJAAAAA">
+   <BoQInfo>
+    <Name>084</Name>
+    <LblBoQ>Abbruch- und Rückbauarbeiten</LblBoQ>
+    <Date>2025-07-21</Date>
+    <OutlCompl>AllTxt</OutlCompl>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Bereich</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Abschnitt</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Item</Type>
+     <Length>4</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Index</Type>
+     <Length>1</Length>
+     <Num>No</Num>
+     <Alignment>left</Alignment>
+    </BoQBkdn>
+   </BoQInfo>
+   <BoQBody>
+    <BoQCtgy ID="AAAAAAAAICAPAAAA" RNoPart="1">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Baustelleneinrichtung/Vorbereitende</span>
+       <br/>
+       <span>Maßnahmen</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="AAAAAAAAICAPANKA" RNoPart="1">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Baustelleneinrichtung/Vorbereitende</span>
+         <br/>
+         <span>Maßnahmen</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Remark ID="AAAAAAAAICAPBLKI">
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beschreibung der Baustelleneinrichtung und Schnittstelle zum AN Logistik </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">(© Genkel Achitekten) </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">1.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Schnittstelle zum AN Logistik</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">1.1</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Grundsätzlich wird die </span>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(4,12,40);">allgemeine Baustelleneinrichtung</span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);"> und Logistik durch einen separaten </span>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(4,12,40);">AN Baulogistik</span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);"> erstellt und allen beteiligten Firmen zur Verfügung gestellt.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Die anteiligen Kosten des AN sind den Vertragsunterlagen zu entnehmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Dies betrifft, einschließlich Vorhaltung und Instandsetzung:</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(4,12,40);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Bauzaun</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Bauschild</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Sanitärcontainer</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Bauwasser + Baustrom</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Containeranlagen Objektüberwachung, Fachingenieure + AG</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Verkehrssicherungen entlang des Gebäudes</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Verkehrssicherung innerhalb der Baustelle, Verkehrsschilder, Warnschilder, etc.</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Zugangskontrollen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Vorbereitung Baustelleneinrichtungsflächen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">allgemeine Baubeleuchtung</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Baustraßen innerhalb der Baustelleneinrichtungsflächen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Winterdienst, Schneeräumung der Baustelle</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Wasserräumung auf der Baustelle - Pumpen (nicht Tagwaser dies ist Leistung des AN Rohbau - siehe Leistungsposition)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Säuberung der Baustelle</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Straßenreinigungsarbeiten mit Kehrwagen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Sicherheitsausstattung 1. Hilfe-Punkt</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Feuerlöscher mit Kennzeichnung nach ASR A1.3</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Abdeckung o.ä. für SiGeKo Plan und Hinweise</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">1.2. Bauwasser und Baustrom</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(4,12,40);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Vom AN Baulogistik werden die Hauptanschlüsse für Baustrom und Bauwasser eingerichtet.</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Alle weiteren Unterverteiler und für Bauwasser und Baustrom werden vom AN Baulogistik eingerichtet und vorgehalten.</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">1.3. Hebezeug / Aufzug</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">siehe Baulogistikunterlagen - Bauaufzug</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Bauaufzug Gebäude:</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(4,12,40);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Tragfähigkeit (Material): 2000kg</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Tragfähigkeit (Personen): 7</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Hubgeschwindigkeit: 12m/min / 24m/min</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Bühnengröße: 1.45m x 3.3m x 1.1m / 1.8m</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Etageneinrichtung:</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Absturz- und Übergangssicherung,</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Etagensicherungstüren als Haltestellentore</span>
+                <br/>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">1.4 Containervermietungskonzept</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(4,12,40);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Containeranlagen für die ausführenden Firmen werden vom AN Baulogistik auf der Baustelle vorgehalten und sind vom AN eigenverantwortlich bei der Baulogistik anzumieten.</span>
+                <br/>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(4,12,40);">Mietpreise - siehe Anlage Containervermietungskonzept - Baulogistik</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">1.5 Müllentsorgung</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(4,12,40);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Vom AN Baulogistik werden Schuttcontainer auf der Baustelle vorgehalten.</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Der anfallende Müll ist vom AN zu den Containern zu bringen und in Abstimmung mit dem AN Baulogistik zu entsorgen / zu sortieren.</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Die Entsorgungsgebühren werden direkt zwischen dem AN und dem AN Baulogistik abgerechnet.</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Gebühren - siehe Anlage Entsorgungsgebühren - Baulogistik</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>HINWEISE BE + SCHNITTSTELLE BAULOGISTIK</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Remark ID="AAAAAAAAICAPDAAA">
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">1.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustelleneinrichtung AN</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Folgende Leistungsumfänge sind in die nachfolgenden Leistungsposition Baustelleneinrichtung, bzw. in den Angebotspreis einzurechnen:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Auf- und Abbau der allgemeinen Baustelleneinrichtung für die eigenen Leistungen innerhalb der Baustelleneinrichtungsfläche des AG und der vorgegebenen Ausführungsfristen, bzw. für die Dauer der eigenen Leistung</span>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">, </span>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">vorhalten und unterhalten inkl. erforderlicher Umbauten, Reinigung und Wartung.</span>
+                <br/>
+                <br/>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Hier zu erfassen:</span>
+                <br/>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Komplette Baustelleneinrichtung für alle im LV erfassten Arbeiten / Titel.</span>
+                <br/>
+                <br/>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">AUF GRUNDLAGE DER VORBESCHRIEBENEN SCHNITTSTELLE ZUR BAULOGISTIK.</span>
+                <br/>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Einzelabläufe und die Geräteeinsätze (Anzahl und Auswahl der Geräte) sind auf die örtlichen Gegebenheiten und Ausführungstermine eigenverantwortlich zu ermitteln.</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Die allgemeine Baustelleneinrichtung des AN </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">besteht aus allen zur ordnungsgemäßen Durchführung der nachfolgend beschriebenen Arbeiten erforderlichen Leistungsumfänge, insbesondere:</span>
+               <br/>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Hebe- und Transportvorrichtungen, Kräne, Autokran, Hubsteiger aller Art</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">leichtes und schweres Gerät</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Maschinen aller Art</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Messgeräte aller Art</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schranken, Zäune und Absperrungen zur Abtrennung der Gefahrenbereiche während der Durchführung eigener Arbeiten.</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Tagesunterkünfte, Büroräume, Lagerräume, Werkstatt, Magazin, Unterstelleinrichtung für die eigene Nutzung:</span>
+                <br/>
+                <br/>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">HINWEIS ZUR KALKULATION</span>
+                <br/>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Wie vor beschrieben:</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vom AN Baulogistik wird eine Containeranlage erstellt, Container &#x22;Büroräume, Lagerräume, Werkstatt, Magazin, Unterstelleinrichtung, etc.&#x22; sind vom AN Baulogistik anzumieten - siehe vorherigen Punkt </span>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">1.4 Containervermietungskonzept</span>
+                <br/>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustellenabfälle:</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN schuldet das tägliche Einsammeln von Rest- und Verpackungsmaterial und sonstiger durch seine Leistung anfallender Bauabfälle samt der fachgerechten Entsorgung, bzw. Transport zu den Entsorgungscontainern des AN Baulogistik.</span>
+                <br/>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustellenabfälle:</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Brennbare Baustellenabfälle (z.B.: Holz, Pappe, Verpackungsmaterialien) sind täglich aus der Baustelle zu entfernen und zu den Entsorgungscontainern des AN Baulogistik zu transportieren und dort zu entsorgen.</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abrechnung: siehe vorgestellten HINWEIS BE + SCHNITTSTELLE BAULOGISTIK, Punkt </span>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">1.5 Müllentsorgung</span>
+                <br/>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Auf- und Abbau der Baustelleneinrichtung entsprechend dem Baufortschritt / Festlegungen der Bauzeitenplanung</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Anspruch auf uneingeschränkte Nutzung der Baustelleneinrichtungsflächen und -komponenten besteht nicht - siehe Baustellenlogistikkonzept.</span>
+                <br/>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Baustelleneinrichtungsfläche (verfügbar für alle Baubeteiligten) ist der Anlage Baustelleneinrichtungsplanung / BE-Planung / Baulogistikplan zu entnehmen.</span>
+                <br/>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ausführung der Baustelleneinrichtung entsprechend der Verkehrssicherungspflicht und den Unfallverhütungsvorschriften, wie ausreichende Beleuchtung auf der Baustelle gemäß BGG,</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Arbeitsschutz bei Schadstoffemissionen</span>
+                <br/>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">HINWEIS: </span>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die allgemeine Baustellenbeleuchtung wird vom AN Baulogistik ausgeführt und vorgehalten.</span>
+                <br/>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle im LV nicht näher benannten Einrichtungen, die aber zur kompletten Baustelleneinrichtung gehören sind in die nachfolgende Pauschale der Baustelleneinrichtung mit einzurechnen, wie:</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN hat Arbeits- und Aufenthaltsbereiche, Zwischen- und bei Bedarf Gefahrstofflager einzurichten.</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle Antragstellungen einschl. der entstehenden Gebühren, Kosten aus Auflagen, Miete etc.</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vom Auftraggeber zur Verfügung gestellte Lager- und Arbeitsflächen sind nach Räumung wieder in den früheren Zustand zu versetzen, soweit es die spätere Verwendung erfordert.</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Spritzen bei Staubentwicklung, verursacht durch den Baustellenbetrieb des AN</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Spritzschutz der öffentlichen Verkehrsflächen und Fassadenschutz angrenzender Gebäude vor Beschädigung und Verunreinigung durch den Baubetrieb. Bei eventuellen Beschädigungen Wiederherstellung durch den AN wie vorher.</span>
+                <br/>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">In die Einheitspreise sind Winter bedingte Maßnahmen an Maschinen und Geräten für deren Einsatz (z. B. Anwärmen, Warmlaufen, zusätzliche Schmierung, Abdeckung) sowie das Beseitigen von Schäden an Maschinen und Geräten infolge Frosteinwirkung einzurechnen.</span>
+                <br/>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Befahrbarkeit Grundstück:</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Befahrbarkeit siehe Baustelleneinrichtungsplan / Baustellenlogistikplan.</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">2.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Genehmigungen:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Baustelleneinrichtung muss den behördlichen und bauberufsgenossenschaftlichen Bestimmungen und Vorschriften inkl. der UVV entsprechen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle im LV aufgeführten Einrichtungen sind zu stellen, für die Dauer der Bauzeit vorzuhalten und nach Abschluss aller Bauarbeiten wieder zu beseitigen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">3.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustellensicherung</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die allgemeine Baustellensicherung erfolgt durch den AN Baulogistik, jedoch:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN ist für die Baustellensicherung, Verkehrssicherungspflicht in seinen Arbeitsbereichen verantwortlich und hat dies mit dem AN Baulogistik abzustimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Dies gilt auch für die in der Baustelleneinrichtung erfassten Sicherungsmaßnahmen innerhalb des Gebäudes, wie Absturzsicherungen an Treppen, Deckenkanten, usw.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">4.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Baustrom / Bauwasser</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">wie vor beschrieben:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vom</span>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);"> AN Baulogistik</span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"> werden die Hauptanschlüsse für Baustrom und Bauwasser und Unterverteiler eingerichtet.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Als Nebenleistung in die Baustelleneinrichtung des AN sind einzukalkulieren:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Zusätzliche Unterverteiler, Kabeltrommeln, Wasserleitungen, etc., die der AN zur Erbringung der angebotenen Leistungen benötigt, sind vom AN bereit zu stellen und entsprechend einzukalkulieren.</span>
+                <br/>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">6.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Gerüste</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle erforderlichen Gerüstarbeiten für die im Leistungsverzeichnis erfassten Arbeiten sind in die nachfolgende Leistungsposition &#x22;Gerüste&#x22; einzukalkulieren</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">siehe ATV und PROJEKTBEZOGENE HINWEISE - bauseitig gelieferte Gerüste.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">ZUR KALKULATION:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">hier aus ATV 0.2.7</span>
+               <br/>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Fassaden - Gerüst Baukörper B - Parkwürfel, Dachgarten, Baukörper C:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Es ist vorgesehen, dass ein Fassadengerüst gestellt wird.</span>
+               <br/>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Im Bereich der Auskragung zur B14 wird das Gerüst an den Decken der Auskragung befestigt, so dass ein Unterfahren der Auskragung möglich ist.</span>
+               <br/>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Diese Leistung wird durch den AN Gerüstbau ausgeführt.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">7.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stillstandszeiten</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stillstandszeiten für Maschinen und Geräte werden nicht besonders vergütet und sind in den Angebotspreis einzukalkulieren.</span>
+               <br/>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">8.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abrechnung Baustelleneinrichtung</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Verrechnung der Baustelleneinrichtung erfolgt im</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Rahmen der Abschlagszahlungen in Höhe des prozentualen</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anteils zur gesamten Vertragssumme.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Weitere Besonderen Angaben (BA) zur Baustelleneinrichtung AN:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 1. Bauzaun</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ein das Gelände umschliessender Bauzaun mit Zufahrtstoren ist bauseits vorhanden. Änderungen der Bauzäune, die für die Durchführung der eigenen Leistungen des Bieters / AN erforderlich sind, sind in die Angebotskosten einzurechnen. Die Bauzäune sind anschließend in den Ausgangszustand zu</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">versetzen.</span>
+               <br/>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Eine Abstimmung mit dem AN Baulogistik ist vor Ausführung dieser Leistung unbedingt erforderlich.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 2. Zugangskontrolle</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Zugang auf die Baustelle erfolgt kontrolliert über eine Pforte - </span>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Leistung AN Baulogistik</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Aufwendungen, wie Einweisung des Personals, Ausweisausstellungen, usw. hierfür sind in den Angebotspreis einzukalkulieren.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 3. SIGE-Koordinator und Koordinator nach BGR 128</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Bauherr überträgt einem externen SiGe-Koordinator die Koordination nach der Verordnung über Sicherheit und Gesundheitsschutz auf Baustellen (BaustellV) sowohl für die Planung der Ausführung (Planungs-Koordinator) als auch für die Ausführungsphase (Ausführungs- Koordinator).</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Arbeit des SiGe-Koordinators und des Koordinators nach BGR128 entbindet den AN nicht, seinen arbeitsschutzrechtlichen Verpflichtungen nachzukommen (z.B. Beachtung u. a. des Arbeitsschutzgesetzes, der PSA-Benutzungsverordnung, der Arbeitsmittel- Benutzungsverordnung, der Lastenhandhabungs-Verordnung, der Arbeitsstätten-Verordnung mit zugehörigen Arbeitsstätten-Richtlinien, etc.). Sämtliche Unfallverhütungsvorschriften sind zu beachten.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die sicherheitstechnischen Forderungen des SiGe-Plans und ggf. der Baustellenordnung sind einzuhalten. Insbesondere auf die Pflichterfüllung des AN nach § 5, BaustellV wird hingewiesen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN wird auf seine Verpflichtung hingewiesen, die nach § 5, Arbeitsschutzgesetz zu erarbeitende Gefährdungsanalyse eigenverantwortlich auszuarbeiten und auf Verlangen vorzuzeigen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN hat die nach BGV A5 (vormals VBG 109 &#x22;Erste Hilfe&#x22;) notwendigen, entsprechend ausgebildeten Ersthelfer zu benennen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bereitstellungsflächen für Gefahrstoffe müssen verschließbar, belüftet und beschildert sein:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x22;Rauchen, Feuer, Offenes Licht verboten&#x22;. Die Lagerung von Gefahrstoffen in Bürocontainern und Tagesunterkünften ist nicht gestattet. Bei Versand und/oder Transport von Gefahrgut auf Straßen sind die Bestimmungen der GGVSE / des ADR zu beachten.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN ist verpflichtet, das Personal, den jeweiligen Gefährdungen entsprechend, mit den notwendigen Schutzausrüstungen auszustatten. Alle am Bau Beschäftigten müssen diese Schutzausrüstung tragen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 4. Materialtransporte:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Materialtransporte sind Sache des Bieters / AN und sind unbedingt im Vorraus bei der Baulogisitk anzumelden.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Hierfür wird vom AN eine Transportkoordinierungssoftware zur Verfügung gestellt, die vom AN verbindlich zu nutzen ist.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einweisungen in die Software werden vom Baulogistiker durchgeführt. Die Aufwendungen für die Einweisungstermine sind ebenfalls mit in den Angebotspreis einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Transportwege sind dem BE- Baulogistikplan zu entnehmen und entsprechend einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bauaufzüge werden vom AN Baulogistik erstellt und vorgehalten.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vorgesehener Aufzug (Traglasten, Bühnengröße) siehe vorgestellte </span>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">&#x22;HINWEISE BE + SCHNITTSTELLE BAULOGISTIK&#x22;</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sonstige vom AN benötigte Hebezeuge und Kranstellungen sind vom AN in den Angebotspreis der Baustelleneinrichtung einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Seine Materialtransporte zur Baustelle hat der AN dem AN Baulogistik rechtzeitig mitzuteilen und mit diesem abzustimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 5. Hinweise zu den Schutzmaßnahmen</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sofern nicht gesondert beschrieben, sind alle Schutzmaßnahmen, die im Zuge der eigenen Ausführungsarbeiten erforderlich werden (in etwa die Abstützungen, Geländer, Abdeckungen), in die Angebotskosten einzurechnen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wenn in den nachfolgenden Positionen nicht gesondert beschrieben, gehört der Schutz der eigenen Leistungen bis zur Abnahme zu den geschuldeten Leistungen des Auftragnehmers, ohne dass hierfür gesonderte Vergütung anfällt.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zu den Schutzmaßnahmen zählen auch alle Vorsichtsmaßnahmen, die den einzelnen Arbeitsabläufen sämtlicher Leistungen dieser Leistungsbeschreibung zuzuordnen sind, mit dem Ziel Beschädigungen am Bauwerk, insbesondere an den gebrauchsfähigen Oberflächen oder Beeinträchtigungen der Gebrauchsfähigkeit bereits eingebauter bauseitiger Bauteile auszuschließen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 6. Telefon und Internet</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Telefon-, Kommunikations- und Internetanlage gemäß Bedarf des AN für eigenes Bauleiterbüro ist Sache des AN.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">HINWEIS ZUM CONTAINER:</span>
+               <br/>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Container werden über AN Baulogistik erstellt und sind vom AN beim AN Baulogistik anzumieten.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle im Zuge des Bauvorhabens entstehenden Kosten (Anschlusskosten, Gebühren, Einheiten etc.) für Telefon und Internet sind in den Einheitspreis einzurechnen. Die Kosten hierfür übernimmt ausschließlich der AN. Eine gesonderte Vergütung erfolgt nicht.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 7. BE-Planung - AN</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Planung der eigenen Baustelleneinrichtung auf der Grundlage des Baustelleneinrichtungsplanes des AG, s. Anlage obliegt dem Bieter / AN und ist entsprechend den Vorgaben des Auftraggebers zu erstellen und Bestandteil der Angebotspreise.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">In dieser Planung sind wesentliche Komponenten der Baustelleneinrichtung des AN darzustellen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der BE-Plan des AN ist mit dem AG abzustimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Baustelleneinrichtungsplan wird als separate Leistungsposition abgefragt.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 8. Schwertransporte</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sämtliche Schwertransporte zur Baustelle, die Lasteinleitung von mobilen Kränen oder sonstigen schweren Geräten sind in Bezug auf Belastung der Strassen oder Baustelleneinrichtungsflächen zu planen und genehmigen zu lassen und mit dem AN Baulogistik abzustimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Anträge. wie Strassenrechtliche Genehmigungen, sind rechtzeitig zu stellen. Kosten der Anträge, Genehmigungen, logistischer Aufwand und Kosten eventueller Baumaßnahmen wie Lastverteilerplatten, Schutzabdeckungen, etc. sind in die Angebotskosten einzurechnen.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 9. Lagerfläche</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Platzbedarf der Baustelleneinrichtungsfläche ist im BE- Baustellenlogistikplan, ersichtlich. Die Inanspruchnahme von BE-Flächen ist mit der Baulogistik abzustimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>AUSFÜHRUNGSBESCHREIBUNG BAUSTELLENEINRICHTUNG AN (© Genkel Achitekten) </span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Item ID="AAAAAAAAICAPFDKA" RNoPart="10">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustelleneinrichtung wie vor in der Ausführungsbeschreibung Baustelleneinrichtung AN beschrieben, einrichten.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Platzbedarf der Baustelleneinrichtungsfläche ist begrenzt - siehe BE Plan, d.h. die Inanspruchnahme von BE-Flächen ist mit der Baulogistik vor Stellung etwaiger Materialcontainer abzustimmen.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Gleiches gilt für die Anlieferung von Material:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">An dieser Stelle wird nochmals auf das beiliegende Konzept der Baustellenlogistik hingewiesen. Dieses ist bei der Kalkulation des Angebotes unbedingt zu beachten und einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Transportwege sind dem BE-Plan zu entnehmen und entsprechend einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">An- und Abtransport, Auf- und Abbau der Baustelleneinrichtung für die gesamte, im nachfolgenden Leistungsverzeichnis näher beschriebene Baumaßnahme, mit allen zur Durchführung der Arbeiten notwendigen Geräten und Maschinen sowie den notwendigen Baustoff und Werkzeugdepots. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Kosten für die An- und Abreise des Personals sind in dieser Position enthalten. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Baustelleneinrichtung ist während der gesamten Bauzeit in sauberem und ordentlichen Zustand zu halten. Vor Beginn der Arbeiten ist zusammen mit der Bauüberwachung ein Baustelleneinrichtungsplan zu erstellen, welcher zur Vertragsgrundlage wird.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">In den Einheitspreis sind die Kosten für das Aufstellen, Vorhalten und Abbauen der für den Schutz der Baustelleneinrichtung (Bauzäune oder vergleichbar) evtl. notwendigen Vorkehrungen einzurechnen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Schutz von Personen und Fahrverkehr im Umgebungsbereich der Baustelle hat während der Bauarbeiten Vorrang und ist zuverlässig sicherzustellen. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Betrieb in der Umgebung darf nicht durch die Baumaßnahme bzw. wegen der Baustelleneinrichtung gestört bzw. behindert werden.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Materialreste wie Mörtel, Farbe, Gebinde o.ä. bleiben Eigentum des AN und sind entsprechend den Vorschriften zu entsorgen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Das umliegende Gelände ist vor Verschmutzung zu schützen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Zufahrtsstraßen und -wege sind während der gesamten Bauzeit sauber zu halten.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Baustelleneinrichtung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAICAPLAAA" RNoPart="2">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Überwachung - Dokumentation - Terminplan</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAICAPLNKA" RNoPart="20">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Unmittelbar nach Fertigstellung und Abnahme und mindestens 4 Kalenderwochen vor Abgabe der Schlussrechnung ist ein vollständiger Satz der Dokumentationsunterlagen</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">in digitaler Form und wie vor beschrieben auf dem Planserver des AG vorzulegen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Insbesondere müssen die Benutzerinformationen Angaben zu folgenden Themen beinhalten, sofern in dem jeweiligen Gewerk vorhanden und notwendig:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vorlage folgender Dokumente für alle bei diesem Bauvorhaben eingesetzten Bauprodukte:</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zulassungen, Konformitätsdokument oder Prüfzeugnisse</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Technisches Datenblatt in aktueller Fassung mit Datumsangabe</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angabe des GISCODE (berufsgenossenschaftliche Einstufung)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sicherheitsdatenblatt in aktueller Fassung mit Datumsangabe (Falls erforderlich)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angabe der Entsorgungswege mit Abfallschlüsselnummer (EAK)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Leistungserklärung (DOP)</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zusätzlich falls vorhanden</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">AgBB-Zeugnis (falls erforderlich)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Umweltproduktdeklaration (EPD) des IBU oder anderer Institutionen (falls verfügbar)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Andere Label z.B. EC, RAL, NaturePlus,</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Des Weiteren, sofern im Gewerk vorhanden:</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Werkstattzeichnungen, sowie alle Planunterlagen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Produktinformationen, Gesamtdokumentation der ausgeführten Materialien,</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bauaufsichtliche Zulassungen und Herstellervorschriften</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Prüfzeugnisse, sämtliche bautechnische Nachweise, Erklärungen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Übereinstimmungserklärungen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Errichterbescheinigung</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bedienungsanleitung</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">(Angaben zu bestimmungsgemäßer Verwendung und Fehlgebrauch)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bestätigungen Inbetriebnahme</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einweisungsprotokolle</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wartungsanleitung</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Reinigungs- und Pflegeanleitungen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angaben zur Instandhaltung</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Systembeschreibung</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Revisionspläne</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stück- und Produktlisten mit Fabr. /Typ.</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kabelzuglisten, sofern erforderlich</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle bauaufsichtlichen Zulassungen und Prüfzeugnisse sind vor Ausführung der OÜ zu übergeben.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Bestandsunterlagen - Dokumentationsunterlagen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAICAPNHBA" RNoPart="40">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Übernahme und Berücksichtigung der Anforderungen DGNB</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">wie in den Anlagen:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">08781_SMH_LV-Beilage_DGNB</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anlage_1_DGNB_V18_Tool_ENV1.2</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anlage_2_10920_BMS_Produktprüfungsprozess</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">beschrieben.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Insbesondere sind hier einzukalkulieren:</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Berücksichtigung der Anforderungen an Baustoffe</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Berücksichtigung der Anforderungen an die Baustelle, wie (staubarm, lärmarm, etc.)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bereitstellen von Datenblättern / Unterlagen zu den gewählten Baustoffen, auch wiederholt, bei abgelehnten Baustoffen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abstimmungen mit DGNB über die Produktauswahl und die Zertifizierung</span>
+               </li>
+              </ul>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Übernahme und Berücksichtigung der Anforderungen DGNB</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAICAPOGNA" RNoPart="3">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Schutzmassnahmen</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Remark ID="AAAAAAAAICFBBIDA">
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">HINWEISE ZUR KALKULATION</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Nachfolgende Hinweise / Anforderungen sind in den Angebotspreis und / oder Baustelleneinrichtung einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN ist verpflichtet die erforderlichen Maßnahmen zur Staubminderung (Staubminderungskonzept gem. Auflagen der Stadt Stuttgart) vor Aufnahme der Arbeiten mit dem SiGeko abzustimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Imissionsschutz</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bei den Arbeiten sind insbesondere sind folgende Punkte</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">einzuhalten:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Luftreinhaltung</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die befestigten Flächen sind entsprechend dem Verschmutzungsgrad zu säubern; dabei sind Staubaufwirbelungen zu vermeiden. Die Nähe zur benachbarten Bebauung ist zu beachten.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vom AN ist sicherzustellen, dass Verschmutzungen der öffentlichen Straßen und Wege durch Fahrzeuge nach dem Verlassen des Baustellenbereichs vermieden oder beseitigt werden.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beim Abladen von staubenden Materialien (nicht erdfeucht) sind Staubimmissionen nach Möglichkeit durch eine Wasserbedüsung einzudämmen und so zu vermeiden.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Abwurfhöhe ist zu minimieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Abtransport staubender Materialien darf nur in abgedeckten Transportfahrzeugen erfolgen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Das Merkblatt zur Staubminderung auf Großbaustellen der Landeshauptstadt Stuttgart ist zu beachten.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Haufwerke zur Bereitstellung Materialien sind zu befeuchten, sofern diese, z.B. bei anhaltender Trockenheit, zu Staubimmissionen führen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>STAUBSCHUTZ + IMMISIONSSCHUTZ</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Item ID="AAAAAAAAICFBAGDI" RNoPart="10">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Aufstellen eines Staubschutzkonzeptes nach dem Merkblatt über Staubminderung auf Großbaustellen, der Stadt Stuttgart vom 31.03.2010 - als Anlage beigefügt.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Rechtzeitige Vorlage der jeweiligen Unterlagen vor Ausführung in 3-facher Ausfertigung (Papierform) und einfach in digitaler Form beim AG, sowie den zu beteiligenden Ämtern nach Erfordernis.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Staubschutzkonzept</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAICFBCGDA" RNoPart="20">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern einer Staubabsauganlage einschl. einer Filtervorsatzanlage für die staubintensiven Arbeiten wie z.B. Arbeiten zur Untergrundvorbereitung, der Sandstrahl- und Stemmarbeiten. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Anlage muss eine ausreichende Luftaufnahme/Umwälzung des abgeschotteten Arbeitsbereiches gewährleisten, um eine Geruchs- und Staubbelästigung der Mitarbeiter des AN auf ein entsprechend den gesetzlichen Regelungen vorgegebenes Maß zu beschränken.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abscheidegrad der Anlage 99%.   </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Entstaubungsanlage wird auf der Fläche der Baustelleneinrichtung oder auf den einzelnen zu bearbeitenden Ebenen (Modulbauweise) erstellt. Die Wahl der Vorgehensweise liegt beim AN. Sollte die Anlage auf Straßenniveau stehen, ist es Sache des AN, entsprechende Luttenleitungen vom Grund bis auf die einzelnen Ebenen zu verlegen, vorzuhalten, zu warten und nach Beendigung der Arbeiten zu entfernen. Der Aufwand hierfür ist in den Einheitspreis einzurechnen. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Nachweis über Prüfzeugnis zur Anlage ist vorzulegen. Vorhaltung der Anlage/ Leitungen über die gesamte Bauzeit und die Bearbeitung aller Ebenen und erforderliches Umsetzen einschl. Abbau und Abtransport.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Betreiben und unterhalten der Anlage einschl. regelmäßigem Filterwechsel und Reinigung über die gesamte Bauzeit einschl. aller erforderlichen Wartungsinspektionen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Auf-, Abbauen und Betreiben der Entstaubungsanlage</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAICFBEAAA" RNoPart="30">
+          <Qty>100.000</Qty>
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Garagenebenen wurden weitgehend von kritischen Technikeinbauten entkernt. Die nachfolgend beschriebenen Schutzmassnahmen werden bei Bedarf auf Anweisung der BÜ ausgeführt.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wirksame Schutzmaßnahmen sind bei allen Arbeiten sorgfältigst auszuführen, die zu einer Verschmutzung und/oder Beschädigung von fest installierten Bauteile führen würden. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ausführung durch Abdecken von flächigen schützenswerten Bauteilen der Garage (sofern keine separate Position ausgewiesen ist) mit Folien, Spanplatten, Moosgummidichtungen usw., um bei allen Instandsetzungsarbeiten Beschädigungen zu vermeiden.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Folien und Platten sind nach der Instandsetzung zu entfernen, abzutransportieren und vorschriftsmäßig zu entsorgen. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Gegebenheiten vor Ort sind vom Auftragnehmer vor Abgabe des Angebots zu besichtigen. Ein Termin kann mit Zimbelmann GmbH bzw. dem AG abgestimmt werden.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Aufnahme und Dokumentation von bestehenden Schäden an den zu schützenden Teilen der Tiefgarage vor Beginn der Arbeiten ist vom Auftragnehmer einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Flächige Schutzmaßnahmen an Decken, Stützen und Wänden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAICFBFCJA" RNoPart="4">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Qualitätssicherung</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAICFBGAKI" RNoPart="10">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Prüfungen des Abraumes nach dem Abbruch in erforderlicher Anzahl zur Klassifizierung und Zuordnung nach Deponieklasse. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vom AN ist ein erfahrenes und zugelassenes Institut zu beauftragen. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Ergebnisse sind zu protokollieren; der Aufschrieb ist dem AG zu übergeben.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Prüfungen des Abraumes</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAICFBHFBA" RNoPart="6">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Abbruch- und Stb.-Arbeiten</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAICFBIDBA" RNoPart="10">
+          <Qty>60.000</Qty>
+          <QU>m3</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Auf dem Tiefgaragenboden in den beiden Parkebenen sind Verbundestriche aufgebracht, der an vielen Stellen Schäden in Form von Rissen und Hohlstellen aufweist.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Verbundestrich weist eine Dicke von im Mittel 4 cm auf. Höhere Schichtdicken sind einzukalkulieren. Der Abtrag erfolgt auf Kubatur.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ausbauen des gesamten Verbundestriches auf der Bodenfläche der Tiefgarage. Die Leistung umfasst sowohl den Ausbau und das Einsammeln, wie auch das Heraustransportieren aus dem Arbeitsraum. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Entsorgung des Verbundestrichs ist über eine sep. Position abzurechnen. Alle weiteren Leistungen erfolgen über diese Position. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Abbau des Schichtenaufbaus hat schonend und staubarm, z.B. durch Befeuchten der Oberfläche, zu erfolgen. Beschädigungen am Untergrund und sonstigen anderen Bauteilen sind zu vermeiden und werden auf Kosten des AN instandgesetzt. Ebenso sind bei der Kalkulation die unterschiedlichen Gefällesituationen zu beachten. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Das Verfahren ist vom Bieter festzulegen und mit der Angebotsabgabe zu beschreiben. Sofern das Einschneiden des Verbundestrichs für erforderlich angesehen wird, so sind diese Leistungen hier einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Das Anlegen von Haufwerken für die bauseits durchgeführte Analyse des Abbruchguts ist einzurechnen. Die Anforderungen / Bedingungen für die Erstellung eines Haufwerks sind zu beachten.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Hinsichtlich der Abrechnung bzw. der Erfassung der tatsächlichen Schichtdicke sind gemeinsam mit der Bauüberwachung Stichmaße verteilt über unterschiedliche Gebäudeachsen während des Abbruchs zu nehmen und vom AN als Aufmaß zu dokumentieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Abrechnung erfolgt u.a. über Gefällenivellements. Die Wiegescheine sind der BÜ zu übergeben.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Hinweise zum Baulärm / Arbeitszeiten in den Vorbemerkungen zur Ausschreibung sind zu beachten. </span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Abbruch und Abtransport Verbundestrich d=4 cm i.M.</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAICFBKAAA" RNoPart="20">
+          <Qty>100.000</Qty>
+          <QU>t</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern einer Schuttmulde für unbelastetes Baumaterial (hier: Verbundestrich) und nach Füllung abtransportieren (mehrmalig).</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der unbelastete Bauschutt ist entsprechend den gesetzlichen Vorschriften (DIN 18229 4.2.13, DIN 18300 4.2.4,) zu entsorgen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:19.90mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kennwerte:</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">RC-1 bzw. DK I</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Material: Verbundestrich</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abrechnung erfolgt nach Wiegekarte / zweimaliges Flächenaufmaß.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Entsorgung von Verbundestrich </span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAICFBLAAA" RNoPart="30">
+          <Qty>29.000</Qty>
+          <QU>t</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern einer Schuttmulde für belastetes Baumaterial (hier: Verbundestrich) und nach Füllung abtransportieren (mehrmalig).</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der belastete Bauschutt ist entsprechend den gesetzlichen Vorschriften (DIN 18229 4.2.13, DIN 18300 4.2.4,) zu entsorgen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:19.90mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kennwerte:</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">RC-2 bzw. DK II</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Material: Verbundestrich</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abrechnung erfolgt nach Wiegekarte / zweimaliges Flächenaufmaß.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Entsorgung von Verbundestrich DK II</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAICFBMEIA" RNoPart="40">
+          <Qty>15.000</Qty>
+          <QU>t</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern einer Schuttmulde für belastetes Baumaterial (hier: Verbundestrich) und nach Füllung abtransportieren (mehrmalig).</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der belastete Bauschutt ist entsprechend den gesetzlichen Vorschriften (DIN 18229 4.2.13, DIN 18300 4.2.4,) zu entsorgen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:19.90mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kennwerte:</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">RC-3 bzw. DK III</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Material: Verbundestrich</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abrechnung erfolgt nach Wiegekarte / zweimaliges Flächenaufmaß.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Entsorgung von Verbundestrich DK III</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAICFBOAAA" RNoPart="50">
+          <Provis>WithoutTotal</Provis>
+          <Qty>4.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ausbauen und Entsorgen der vorhandenen Schachtabdeckungen (rund und eckig).</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Schachtabdeckungen inkl. Rahmen sind sorgsam aus der Bodenplatte herauszulösen, aufzunehmen und fachgerecht zu entsorgen. Demontage z.B. mittels Freistemmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Öffnungen sind bis zum Einbau der neuen Abdeckungen zu schließen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:19.90mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abmessungen: </span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">rund: d = 80 cm</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:19.90mm 39.80mm;">
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">eckig: 80 x 80 cm</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Ausbau und Entsorgung von Schachtabdeckungen (rund und eckig)</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAICFBPAAA" RNoPart="60">
+          <Qty>56.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ausbrechen der mittig in den Parkgassen liegenden Entwässerungsrinnen, inkl. der Anschlüsse und Entsorgen des Abbruchmaterials entsprechend den kommunalen bzw. gesetzlichen Bestimmungen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle demontierbaren Elemente sind auszubauen und zu entsorgen. Der Rückbau hat bis auf den Rohbetonquerschnitt zu erfolgen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Öffnungen bzw. die Rinnenkörper sind bis zum Einbau der neuen Entwässerungsrinne zu schützen bzw. zu schließen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abmessung: Breite: 30 cm / Tiefe: 20 cm</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Ausbau und Entsorgung der Entwässerungsrinnen (30 cm)</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAICFGADHA" RNoPart="70">
+          <Qty>4.000</Qty>
+          <QU>m3</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abbruch des Schrammbords, bestehend aus Stahlbeton in einer Güte von mindestens B 25 mit einer konstruktiven Bewehrung mit Stäben des Durchmessers von bis zu 12 mm sind sorgfältig vom Untergrund zu lösen, einzufassen und abzufahren. Gesamtes anfallendes Abbruchmaterial ist fachgerecht zu entsorgen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Fugenbänder des Schrammbords sind ebenfalls auszubauen und zu entsorgen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Erschwernisse durch festhaftenden Beton am Untergrund sind bei der Bildung des Angebotspreises zu berücksichtigen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Es ist vorgesehen, diese Leistung zum Beispiel mit druckluftbetriebenen Abbauhämmern oder vergleichbaren anderen geeigneten Werkzeugen durchzuführen. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Arbeit ist sehr sorgfältig und staubarm auszuführen, intakter Beton der Bodenplatte darf nicht über das unvermeidbare Maß hinausgehend beschädigt werden.  </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Höhe ca. 15 cm.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Abbruch und Entsorgung Schrammborde</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAICFGCAAA" RNoPart="80">
+          <Qty>38.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Behutsamer Ausbau und Entsorgung der Dehnfugenprofile auf der Zwischendecke und Bodenplatte.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Profilhöhe ca. 50 mm, inkl. aller Formteile wie Wandanschlussprofile, Endstücke, Formteile und Befestigungen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einschließlich Entfernen und Aufnehmen der Epoxidharzvermörtelungen. Inkl. sonstiger, notwendiger Leistungen, bspw. Fräsen. Ziel ist es, eine Unterlage zu schaffen, auf die ein neues Dehnfugenprofil gesetzt werden kann. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Untergrundvorbereitung ist einzurechnen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Material wird Eigentum des AN und ist ordnungsgemäß zu entsorgen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Ausbau und Entsorgen Dehnfugenprofile</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAICFGDAAA" RNoPart="90">
+          <Qty>60.000</Qty>
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abbruch und Entsorgung der vorhandenen F90 GK-Verkleidungen an der Dehnugen Achse im 1. UG (Stahl-Träger /-und Stützen) und teilweise in 2. UG (Stahlstützen)</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <image width="472" Type="image/jpeg" Encoding="base64">/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEB
+AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/2wBDAQEBAQEBAQEBAQEBAQEB
+AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQH/wAAR
+CACHAdgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAA
+AgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkK
+FhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWG
+h4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl
+5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREA
+AgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYk
+NOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOE
+hYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk
+5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD+/YAYHA6DtS4HoPyoHQfQfypaAEwPQflR
+geg/KlooATA9B+VGB6D8qWigBMD0H5UYHoPypaKAEwPQflRgeg/KlooATA9B+VGB6D8qWigB
+MD0H5UYHoPypaKAEwPQflRgeg/KlooATA9B+VGB6D8qWigBMD0H5UYHoPypaKAPjLwj+3z+z
+D4o1z4p6LqfjofDSD4S+PtU+GuteKPjDYn4XeCPEXinRvih4x+C2o2ngTxn4vl03w74u8j4p
+eAvE/g3yNMv21CTU7SzkjsWsdX0i7vuo179tL9mDw98TvCfwivPjF4HuvGXi3xL438FRRaT4
+g0fVtK8N+OPAFp4Wu9c8DeN9ZsL2aw8G+NZ/+E08OWmh+FNflstd13UdRj0/TLC4uw0VfK3x
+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
+AUUUUAFFFFAH/9k=</image>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Abbruch und Entsorgung F90 GK Verkleidungen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+   </BoQBody>
+  </BoQ>
+ </Award>
+</GAEB>

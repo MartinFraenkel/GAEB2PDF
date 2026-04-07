@@ -1,0 +1,3227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GXML Toolbox V3.3 R20210630;  http://www.gaeb-toolbox.de/  -->
+<GAEB xmlns="http://www.gaeb.de/GAEB_DA_XML/DA83/3.3">
+ <GAEBInfo>
+  <Version>3.3</Version>
+  <VersDate>2021-05</VersDate>
+  <Date>2023-09-11</Date>
+  <Time>10:23:37</Time>
+  <ProgSystem>BRZ/ GXML Toolbox V3.3 R20210630</ProgSystem>
+  <ProgName>BRZ Software</ProgName>
+ </GAEBInfo>
+ <PrjInfo>
+  <NamePrj>Tiefgara</NamePrj>
+  <LblPrj>Tiefgarage Eltinger Str. 61, 71229 Leonberg</LblPrj>
+  <Descrip>
+   <span>Tiefgarage Eltinger Str. 61, 71229 Leonberg</span>
+  </Descrip>
+  <Cur>EUR</Cur>
+  <CurLbl>Euro</CurLbl>
+ </PrjInfo>
+ <Award>
+  <DP>83</DP>
+  <AwardInfo>
+   <Cur>EUR</Cur>
+   <CurLbl>Euro</CurLbl>
+   <OpenDate>2023-09-19</OpenDate>
+   <EvalEnd>2023-09-14</EvalEnd>
+  </AwardInfo>
+  <OWN>
+   <Address>
+    <Name1>BeKor GmbH</Name1>
+    <Street>Eversween 26</Street>
+    <PCode>21107</PCode>
+    <City>Hamburg</City>
+    <Country/>
+    <Phone>040/ 756038-0</Phone>
+    <Fax>040/ 756038-20</Fax>
+    <Email>bekor@bekor.net</Email>
+   </Address>
+  </OWN>
+  <BoQ ID="GW_412188">
+   <BoQInfo>
+    <Name>230858</Name>
+    <LblBoQ>Tiefgarage Eltinger</LblBoQ>
+    <OutlCompl>AllTxt</OutlCompl>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <Length>1</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Item</Type>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <LblTime>Stunden</LblTime>
+   </BoQInfo>
+   <BoQBody>
+    <BoQCtgy ID="GW_412227" RNoPart="03">
+     <LblTx>
+      <span>Begleitende Untersuchungen und vorbereitende Arbeiten</span>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="GW_477076" RNoPart="1">
+       <LblTx>
+        <span>Begleitende Untersuchungen, Prüfungen und Überwachung</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="GW_412228" RNoPart="01">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description ID="ba816ecc-d63f-4ddb-a11c-ebfe46b24ead">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Während der gesamten Baumaßnahme sind Temperatur- und Luftfeuchtigkeitsmessungen durchzuführen. Die in den Technischen Merkblättern angegebenen Grenzwerte sind während der gesamten Baumaßnahme einzuhalten.</span>
+              <br/>
+              <span>Die Orte und Ergebnisse sind im Bautagebuch festzuhalten.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Temperatur- und Luftfeuchtigkeitsmessungen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412229" RNoPart="02">
+          <Qty>4500.000</Qty>
+          <QU>m2</QU>
+          <Description ID="ec40a715-8f91-4cfc-9818-0e98161a9e70">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Abklopfen der Decken, Stützen und Wände mit einem Hammer bzw. Abfahren mit einem Stahlstab, sowie visuelles Untersuchen auf Schadstellen. Markieren dieser Stellen mit wetterfester Farbe.</span>
+              <br/>
+              <span>Bauteil: Decken, Unterzüge, Bodenfläche (Zwischendecke+Bodenplatte), Stützen, Wände</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Betonflächen abklopfen und Schadstellen kennzeichnen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412230" RNoPart="03">
+          <Qty>20.000</Qty>
+          <QU>St</QU>
+          <Description ID="a4848614-8db8-421b-b6f6-e3cb0df560c2">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Bestimmung der Haftzugfestigkeit der gereinigten und für den Beton- oder Beschichtungsauftrag vorbereiteten Betonoberflächen nach Rili-SIB Teil 3 Anhang C, mit Prüfgerät nach EN 10002-2 und EN 10002-4.</span>
+              <br/>
+              <span>Die Prüfungen sind in Anwesenheit der Bauüberwachung durchzuführen.</span>
+              <br/>
+              <span>Die Orte und Ergebnisse sind im Bautagebuch festzuhalten.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Oberflächenzugfestigkeit gereinigte Betonoberfläche</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412231" RNoPart="04">
+          <Qty>3.000</Qty>
+          <QU>St</QU>
+          <Description ID="2d2ec2a3-25f8-4ab7-9c7b-b829c6556309">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Feuchtigkeitsprüfung des Betonuntergrundes mittels CM-Gerät zur Eignungsfeststellung des Untergrundes für die vorgesehenen Maßnahmen.</span>
+              <br/>
+              <span>Die Prüfungen sind in Anwesenheit der Bauüberwachung durchzuführen. Die Orte und Ergebnisse sind im Bautagebuch festzuhalten.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Feuchtigkeitsuntersuchung mit CM-Gerät</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412232" RNoPart="05">
+          <Qty>20.000</Qty>
+          <QU>St</QU>
+          <Description ID="578d0cae-ab03-4013-99cf-b5cc7e7b5b0b">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Prüfen der Rautiefe gemäß DAfStb-Richtlinie &#x22;Schutz und Instandsetzung von Betonbauteilen, Ausgabe 10-2001, Teil 3&#x22; der vorbereiteten Betonflächen. Die Ergebnisse sind zu protokollieren. Die Messprotokolle sind der Bauüberwachung vorzulegen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Prüfen der Rautiefe</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412233" RNoPart="06">
+          <Qty>5.000</Qty>
+          <QU>St</QU>
+          <Description ID="c7dbf14c-9dac-42b4-b562-67c6a7d03e02">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Messungen der Nassschichtdicken. Die Prüfungen sind in Anwesenheit der Bauüberwachung durchzuführen. Die Orte und Ergebnisse sind im Bautagebuch festzuhalten.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Nassschichtdicken messen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_540164" RNoPart="07">
+          <Qty>5.000</Qty>
+          <QU>St</QU>
+          <Description ID="c964a1d5-a838-4f8d-a185-d032f08e5923">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Gitterschnittprüfung auf vorhandenem Altanstrich der Stahlbetonbauteile (Stützen, Wände, Decke, Unterzüge, etc.) in Anwesenheit der Bauüberwachung. Einschließlich nachfolgender Beseitigung / Überarbeitung der Schnitte durch z.B. Schleifen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Gitterschnittprüfung Altanstrich</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_476764" RNoPart="08">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description ID="eea50b12-62ff-4b96-bd1e-bf2314e0aa38">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Führen eines Bautagebuches mit Angabe der arbeitenden Personen, Arbeitszeiten, Material mit Verbrauch und Chargennummer, Wetterbedingungen, bearbeitete Flächen, Ergebnisse der einzelnen Messungen, besondere Ereignisse usw...</span>
+              <br/>
+              <span>Das zu benutzende Formular ist mit der örtlichen Bauüberwachung abzustimmen. Das Bautagebuch ist auf der Baustelle zur Einsicht für die Bauüberwachung bereitzuhalten.</span>
+              <br/>
+              <span>Das Bautagebuch ist, auch unaufgefordert, der Bauüberwachung wöchentlich zur Unterzeichnung vorzulegen und die Zweitfertigung oder Durchschrift auszuhändigen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Bautagebuch</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_476765" RNoPart="09">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description ID="2e12ffb8-07ee-405d-a4cc-c6ea2b275c81">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Pauschale für die Überwachung der Betoninstandsetzungsarbeiten durch eine dafür anerkannte Überwachungsstelle (früher &#x22;Fremdüberwachung&#x22;) gemäß DAfStb-Richtlinie &#x22;Schutz und Instandsetzung von Betonbauteilen&#x22; (Instandsetzungs-Richtlinie) Teil 3, Abschnitt 2.3.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Anerkannte Überwachungsstelle:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Überwachung durch eine anerkannte Überwachungsstelle</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_476330" RNoPart="10">
+          <Qty>3.000</Qty>
+          <QU>St</QU>
+          <Description ID="50f749a0-b3b1-4365-93e5-2ab4e2465512">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Messung des Oberflächenwiderstands des Altbetons mittels Wenner-Verfahren. Hierbei sind je Schutzzone ca. 25 Messungen an freizuwählenden Punkten durchzuführen.</span>
+              <br/>
+              <span>Die Mess- bzw. Prüforte und -ergebnisse sind zu protokollieren und im QM-Ordner abzulegen.</span>
+              <br/>
+              <span>Bauteil: Zwischendecke (Rissbereiche), Stützen (die ins KKS eingebunden werden)</span>
+              <br/>
+              <span>Die Abrechnung erfolgt je Stück Schutzzone.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Oberflächenwiderstandsmessung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_542045" RNoPart="11">
+          <Qty>90.000</Qty>
+          <QU>m2</QU>
+          <Description ID="c23b50d0-cad5-4284-b050-eddc4a95d307">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Potentialfeldmessung der Zwischendecke im nach ASTM C876-91 und gemäß Merkblatt B3 der DGZfP April 2014. Auswertung und Ergebnisse der Messungen sind in einem Äquipotentialflächenplan und Summenhäufigkeitsdiagrammen farbig darzustellen und dreifach in Farbe auszudrucken.</span>
+              <br/>
+              <span>Messung in einem 1 m breiten Streifen im Bereich der Risse senkrecht zur Spannrichtung der Decke durchführen.</span>
+              <br/>
+              <span>Raster der Messlinien: 25 x 25 cm</span>
+              <br/>
+              <span>HINWEIS: Die metallen leitende Durchverbindung der Bewehrung muss vor Beginn der Potentialfeldmessung geprüft werden. Die Herstellung von Öffnungs- und Anschlusstellen sind hier mit einzukalkulieren. Benötigte Messtermine sind in Abhängigkeit mit dem Ablauf der Instandsetzungsmaßnahme innerhalb sehr enger Zeitgrenzen mit entsprechend leistungsfähigen Geräten auszuführen. Datenzusammenstellung, Aufbereitung und Darstellung der Daten ist im Einheitspreis einzurechnen. Die Ergebnisse sind der Bauüberwachung vorzulegen. Maximale Zeitspanne zwischen Messung und Vorlage der Ergebnisse: 3 Kalendertage. Die Mess- bzw. Prüforte und -ergebnisse sind zu protokollieren und im QM-Ordner abzulegen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Potentialfeldmessung Bodenfläche, Rissbereiche</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_475272" RNoPart="12">
+          <Qty>41.000</Qty>
+          <QU>St</QU>
+          <Description ID="82d7b008-61ac-4298-9d8b-dd8281cda4e5">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Wie Position zuvor, jedoch Potentialfeldmessung an Stützensockeln.</span>
+              <br/>
+              <span>Anzahl und Abmessungen der Stützen:</span>
+              <br/>
+              <span>17 x 0,4 m x 0,5 m</span>
+              <br/>
+              <span>12 x 0,4 m x 1,1 m</span>
+              <br/>
+              <span>12 x 0,4 m x 1,0 m</span>
+              <br/>
+              <span>Messhöhe: bis zu 0,50 m über OK Bodenplatte</span>
+              <br/>
+              <span>Anzahl Messlinien: 3</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Potentialfeldmessung Stützensockel</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_476868" RNoPart="13">
+          <Qty>90.000</Qty>
+          <QU>m2</QU>
+          <Description ID="5d7f3866-6795-48a1-bad9-cee2d7464b14">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Zerstörungsfreie Messung der Betonüberdeckung auf der Bodenfläche (Zwischendecke). Flächenscanmessmethode. Probeöffnungen mit den Abmessungen ca. 10 x 10 x 10 [cm], um den Bewehrungsstabdurchmesser zu bestimmen und das Messgerät einzustellen, sind in erforderliche Menge mit einzukalkulieren, einschließlich Verschließen der Öffnungen. Datenzusammenstellung, Aufbereitung und Darstellung der Daten ist im Einheitspreis einzurechnen. Die Ergebnisse sind der Bauüberwachung vorzulegen. Maximale Zeitspanne zwischen Messung und Vorlage der Ergebnisse: 3 Kalendertage. Die Mess- bzw. Prüforte und -ergebnisse sind zu protokollieren und im QM-Ordner abzulegen.</span>
+              <br/>
+              <span>Raster der Messlinien: 25 x 25 cm</span>
+              <br/>
+              <span>Messung in einem 1 m breiten Streifen im Bereich der Risse senkrecht zur Spannrichtung der Decke durchführen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Bestimmung der Betonüberdeckung, Bodenfläche Rissbereich</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_476869" RNoPart="14">
+          <Qty>41.000</Qty>
+          <QU>St</QU>
+          <Description ID="fa2f74a2-124d-4320-9c30-4274ebd7d8e2">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Wie Position zuvor, jedoch Betonüberdeckung der Stützensockel.</span>
+              <br/>
+              <span>Raster der Messlinien: 25 x 25 cm</span>
+              <br/>
+              <span>Messung: vertikal bis in eine Höhe von ≥50 cm</span>
+              <br/>
+              <span>Anzahl und Abmessung Stützen:</span>
+              <br/>
+              <span>17 x 0,4 m x 0,5 m</span>
+              <br/>
+              <span>12 x 0,4 m x 1,0 m</span>
+              <br/>
+              <span>12 x 0,4 m x 1,1 m</span>
+              <br/>
+              <span>Abrechnung je Stück Stütze.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Bestimmung der Betonüberdeckung, Stützensockel</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_476332" RNoPart="15">
+          <Qty>70.000</Qty>
+          <QU>m2</QU>
+          <Description ID="f6e0c0ed-b715-43d2-a447-f04689590816">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Feststellung von Kurzschlussgefahrstellen, z.B. Bindedraht etc., mit Hochvoltbürstengerät auf den mit KKS zu schützenden Flächen und Markieren der Kurzschlussstellen mit wetterfester Farbe.</span>
+              <br/>
+              <span>Kritische Stellen müssen eindeutig in einer Zeichnung kartiert und dem Auftraggeber vorgelegt werden.</span>
+              <br/>
+              <span>Bauteil: Zwischendecke (Rissbereiche), Stützen (die ins KKS eingebunden werden)</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Feststellung von Kurzschlussgefahrstellen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_476333" RNoPart="16">
+          <Qty>3.000</Qty>
+          <QU>St</QU>
+          <Description ID="a8bc38c3-5cce-4854-88df-d949263eb878">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Kontinuitätsmessung der Bewehrung als Nachweis der elektrisch leitenden Verbindung zwischen den Bewehrungsstählen innerhalb des zu schützenden Bauteils.</span>
+              <br/>
+              <span>Anforderung nach DIN EN ISO 12696: maximaler Widerstand &#x3c; 1 Ohm</span>
+              <br/>
+              <span>Die Messung ist pro Schutzzone mindestens zehn mal an statistisch über die Fläche verteilten Punkten durchzuführen. Im Falle einer ungenügenden durchleitenden Verbindung muss diese hergestellt werden (siehe separate Position). Einschließlich freilegen der Bewehrung durch Stemmen sowie der nachfolgenden Reprofilierung der &#x22;Schadstelle&#x22;.</span>
+              <br/>
+              <span>Die Mess- bzw. Prüforte und -ergebnisse sind zu protokollieren und im QM-Ordner abzulegen.</span>
+              <br/>
+              <span>Bauteil: Zwischendecke (Rissbereiche), Stützen (die ins KKS eingebunden werden)</span>
+              <br/>
+              <span>Die Abrechnung erfolgt je Stück Schutzzone.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Kontinuitätsmessung der Bewehrung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_477074" RNoPart="17">
+          <Qty>3.000</Qty>
+          <QU>St</QU>
+          <Description ID="cbaf9fc8-1434-4357-a67b-9a812b0cdf98">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Kurzschlussmessungen während der Einbettung der Anoden zur Ortung eventuell entstehender bzw. entstandener Kurzschlüsse durchführen. Einschließlich aller erforderlichen Geräte, Dokumentationen und Nebenarbeiten. Die Koordination der Messungen zu den Einbettungsarbeiten sind mit einzukalkulieren.</span>
+              <br/>
+              <span>Die Mess- bzw. Prüforte und -ergebnisse sind zu protokollieren und im QM-Ordner abzulegen.</span>
+              <br/>
+              <span>Bauteil: Zwischendecke (Rissbereiche), Stützen (die ins KKS eingebunden werden).</span>
+              <br/>
+              <span>Die Abrechnung erfolgt je Stück Schutzzone.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Kurzschlussmessungen Anodeneinbettung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="GW_477077" RNoPart="2">
+       <LblTx>
+        <span>Begleitende und vorbereitende Arbeiten</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="GW_541988" RNoPart="01">
+          <Qty>2.000</Qty>
+          <QU>St</QU>
+          <Description ID="d6a31de2-a7b3-49cb-8ff8-0c7b8a202b6c">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Herstellen einer Kernbohrung, horizontal durch Stahlbeton oder Mauerwerk, Durchmesser bis 150 mm für die Kabeldurchführung in den Anschlussraum. Tiefe bis 30 cm.</span>
+              <br/>
+              <span>Zur Durchführung der Verkabelungen durch Brandschutzwände müssen die Öffnungen nach Kabelverlegung in F90 hergestellt werden. In die Kernbohrung ist eine Abschottung von Elektroinstallationen einzubauen inkl. eindeutiger und dauerhafter Beschriftung des Durchgangs. Die Brandabschottung wird in einer separaten Position vergütet.</span>
+              <br/>
+              <span>Angrenzende Bauteile sind zu schützen. Abgetragenes Material wird Eigentum des AN und ist umweltgerecht nach den Bestimmungen des Gesetzgebers zu entsorgen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Herstellen Kernbohrung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_541989" RNoPart="02">
+          <Qty>2.000</Qty>
+          <QU>St</QU>
+          <Description ID="d4d42675-e4e8-4dd1-a244-172d437faf5f">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Herstellen einer feuerbeständigen Kabelabschottung zur gemeinsamen bzw. einzelnen Durchführung von eigen- und fremdverlegten Kabeln und Rohren durch Wand oder Decke.</span>
+              <br/>
+              <span>Einschließlich Anbringen von Ausführungsschild Kombischott (Typenschild) für hergestellte Brandschottung auf Beton, Mauerwerk, Putz, Anstrich, etc.. Die Verarbeitungshinweise der jeweiligen bauaufsichtlichen Zulassung sind zu beachten.</span>
+              <br/>
+              <span>Feuerwiderstandsklasse: EI 90, F 90</span>
+              <br/>
+              <span>Wandstärke: bis ca. 300 [mm]</span>
+              <br/>
+              <span>Wandtyp: Mauerwerk oder Stahlbeton</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Brandschott</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_477079" RNoPart="03">
+          <Qty>125.000</Qty>
+          <QU>m</QU>
+          <Description ID="638d142b-7f1b-4900-a423-162de539314e">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Herstellen von Anodenschlitze in der Betonrandzone auf der Oberseite der Bodenfläche nach den Vorgaben der KKS-Werkplanung. Ausführung erfolgt in vorgegebenen Teilflächen und in diversen Längen für den nachfolgenden Einbau der Sekundäranoden.</span>
+              <br/>
+              <span>Bauteil: Zwischendecke in Rissbereichen senkrecht zur Spannrichtung.</span>
+              <br/>
+              <span>Je Riss wurden in der Vordimensionierung 2 Titanbandanoden vorgesehen. </span>
+              <br/>
+              <span>Angrenzende Bauteile sind zu schützen. Abgetragenes Material wird Eigentum des AN und ist umweltgerecht nach den Bestimmungen des Gesetzgebers zu entsorgen.</span>
+              <br/>
+              <span>In die Position ist, anhand der Auswertung der Betonüberdeckungsmessung,  der geplante Verlauf der Titanbandanoden anzeichnen. Es muss an jeder Stelle ein Abstand von mindestens 15 mm ab Unterkante Titanbandanode bis zur Bewehrung eingehalten werden.</span>
+              <br/>
+              <span>Das Herstellen der Schlitze muss trocken mit einem geeigneten Verfahren durchgeführt werden. Die plänmäßige Betondruckfestigkeit entspricht C 25/30.</span>
+              <br/>
+              <span>Die Tiefe und Breite ist so zu wählen, dass die vollständige Einbettung der Titanbänder erfolgen kann, und nach dem Einbetten die Überdeckung über dem Titanband an jeder Stelle mindestens 10 mm beträgt.</span>
+              <br/>
+              <span>Abmessungen Schlitz:  7 x 20 mm B x T</span>
+              <br/>
+              <span>Die Abrechnung erfolgt je lfdm eingeschlitzter Bandanode.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Herstellen Schlitze für Sekundäranoden, Bodenfläche</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_544113" RNoPart="04">
+          <Qty>8.000</Qty>
+          <QU>m</QU>
+          <Description ID="7cd9042e-153b-425a-ad58-cd907cab2b8f">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Wie Position zuvor, allerdings für den Einbau der Primäranoden.</span>
+              <br/>
+              <span>Abmessungen Schlitz:  40 x 20 mm B x T</span>
+              <br/>
+              <span>Die Abrechnung erfolgt je lfdm eingeschlitzter Primäranode.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Herstellen Schlitze für Primäranoden, Bodenfläche</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_544107" RNoPart="05">
+          <Provis>WithTotal</Provis>
+          <Qty>50.000</Qty>
+          <QU>m</QU>
+          <Description ID="4573b699-2943-4707-b4d0-898a9cef5090">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Zulage zur vorherigen Positionen &#x22;Herstellen Anodenschlitze Bodenfläche&#x22; für je zusätzlich 5 mm Mehrtiefe infolge Unebenheiten an der Betonoberfläche. Ausführung nach Freigabe durch Bauüberwachung.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Zulage Mehrtiefe</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NMN -->
+         </Item>
+         <Item ID="GW_477080" RNoPart="06">
+          <Qty>100.000</Qty>
+          <QU>St</QU>
+          <Description ID="0e829151-a82e-4c2f-8366-7e97024c51f6">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Messung und Kontrolle von elektrischen Verbindungen zwischen dem KKS und metallischen Einbauteilen wie z.B. Fallrohre, Einbauteile von Türen, Parkdeckabläufe, Entwässerungsbefestigungen, etc. im Wirkungsbereich des KKS-Systems.</span>
+              <br/>
+              <span>Die Mess- bzw. Prüforte und -ergebnisse sind zu protokollieren und im QM-Ordner abzulegen.</span>
+              <br/>
+              <span>Bauteil: Stützen,  Zwischendecke</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Kontrolle der elektrischen Verbindung zu Stahleinbauteilen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_477081" RNoPart="07">
+          <Qty>15.000</Qty>
+          <QU>St</QU>
+          <Description ID="897e6aa2-c98d-4d10-9eac-4d61491df3d1">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Bei der Kurzschluss- und Betonüberdeckungsmessung gefundenen metallischen Bestandsteile an der Betonoberfläche, die eine Kurzschlussgefahr für das KKS-System bedeuten können, entfernen z.B. durch Stemmen oder tiefes Abschneiden, einschl. Entstauben und Wiederverschließen der freigelegten Betonoberfläche.Betonersatzoberfläche rau abziehen (nicht glätten oder abreiben).</span>
+              <br/>
+              <span>Angrenzende Bauteile sind zu schützen. Abgetragenes Material wird Eigentum des AN und ist umweltgerecht nach den Bestimmungen des Gesetzgebers zu entsorgen.</span>
+              <br/>
+              <span>Anforderungen an die Haftbrücke:</span>
+              <br/>
+              <span>Gemäß der Technische Regel, Instandhaltung von Betonbauwerken (TR Instandhaltung 2020-05), Teil 2, Anhang C.1 als Haftbrücke zum Betonuntergrund.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span>Anforderungen an den Betonersatz:</span>
+              <br/>
+              <span>Gemäß der Technische Regel, Instandhaltung von Betonbauwerken (TR Instandhaltung 2020-05), Teil 1 und 2, Anhang C (Teil 2), Tabelle C.1, Zeile 5: Betonersatz im Handauftrag (RM), Einwirkungen gemäß Tabelle C.2 mit RM-A4 mit den Einwirkungen gemäß Teil 1, Tabelle 2 mit den Expositionsklassen XALL, XC4, XD3, XF4, XBW1, XDYN, XSTAT.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span>Die erforderlichen Prüfzeugnisse und Eignungsnachweise des angebotenen Materials sind vor Beginn der Arbeiten unaufgefordert zur Prüfung vorzulegen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Metallische Bestandteile entfernen und verschließen, bis 0,01 m²</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_477082" RNoPart="08">
+          <Qty>15.000</Qty>
+          <QU>St</QU>
+          <Description ID="dd833f31-5901-44a7-957c-a73f34cf18f7">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Wie zuvor, jedoch Fläche von 0,01 bis 0,1 m².</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Metallische Bestandteile entfernen und verschließen, ab 0,01 bis 0,1 m²</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_477083" RNoPart="09">
+          <Qty>15.000</Qty>
+          <QU>St</QU>
+          <Description ID="3e7d55bd-47ce-41c6-bf4e-38ee95a34992">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Bei der Kurzschluss- und Betonüberdeckungsmessung gefundene metallische Bestandsteile an der Betonoberfläche, die nicht entfernt werden können, z.B. aus statischen Gründen etc., und die eine Kurzschlussgefahr im KKS-System darstellen, müssen mit einem geeigneten EP-Harz abisoliert werden.</span>
+              <br/>
+              <span>Untergrund ist vor Auftrag entsprechend vorzubereiten.</span>
+              <br/>
+              <span>Bauteil: Stützen, Zwischendecke</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span>Abisolierstellengröße bis 0,01 m².</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Metallische Bestandteile elektrisch isolieren, bis 0,01 m²</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_477084" RNoPart="10">
+          <Qty>15.000</Qty>
+          <QU>St</QU>
+          <Description ID="1f0a8837-7921-4398-8077-191c0b1d9694">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Wie zuvor, jedoch Fläche von 0,01 bis 0,1 m².</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Metallische Bestandsteile elektrisch isolieren, ab 0,01 bis 0,1 m²</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_477085" RNoPart="11">
+          <Qty>20.000</Qty>
+          <QU>m2</QU>
+          <Description ID="446f754b-ebad-43e9-96a4-7052949323ad">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Den vorbereiteten Untergrund mattfeucht vornässen und aufbringen einer mineralischen Haftbrücke. In die noch frische Haftbrücke Einbringen eines kunststoffmodifizierten und zementgebundenem Betonersatz, Größtkorn ≤4mm, im Handauftrag. Miteinzukalkulieren ist die Mindestnachbehandlungsdauer von 5 Tagen, sofern keine Abweichungen zur Nachbehandlungsdauer des Materialherstellers. Betonersatzoberfläche rau abziehen (nicht glätten oder abreiben).</span>
+              <br/>
+              <span>Bauteil: Stützen</span>
+              <br/>
+              <span>Schichtstärke: ≤15 [mm]</span>
+              <br/>
+              <span>Anforderungen an das Material -Haftbrücke- und -Betonersatz- siehe Pos. 3.2.7</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Herstellen der Mindestbetondeckung in Teilbereichen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_544542" RNoPart="12">
+          <Qty>135.000</Qty>
+          <QU>m</QU>
+          <Description ID="1f1ad22d-b46a-4877-b2de-4a5357ea7364">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Herstellen von Kabelschlitzen zur Verlegung der nachstehenden elektrischen Anschlüsse und Verkabelungen. Die vorhandene Bewehrung ist zu orten und darf bei der Ausführung nicht beschädigt werden. Mit einzukalkulieren ist das Verschließen der Schlitze nach erfolgter Kabelverlegung. Betonersatzoberfläche rau abziehen (nicht glätten oder abreiben).</span>
+              <br/>
+              <span>Angrenzende Bauteile sind zu schützen. Abgetragenes Material wird Eigentum des AN und ist umweltgerecht nach den Bestimmungen des Gesetzgebers zu entsorgen.</span>
+              <br/>
+              <span>Anforderungen an das Material -Haftbrücke- und -Betonersatz- wie Pos. 3.2.7</span>
+              <br/>
+              <span>Bauteil: Bodenfläche (Zwischendecke)</span>
+              <br/>
+              <span>Bauteiltyp: Stahlbeton</span>
+              <br/>
+              <span>Schlitztiefe/-breite: je nach Erfordernis</span>
+              <br/>
+              <span>Schlitze in tragende Bauteile sind auf das absolut notwendigste zu reduzieren. Die Verlegung erfolgt hauptsächlich auf der Bauteiloberfläche in Kabelrohren und -schächten. Ausführung in Schlitzen betrifft die Verlegung der Kabel für das KKS-System in den Rissbereichen der Zwischendecke.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Herstellen und Verfüllen Schlitze für Kabel</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_477086" RNoPart="13">
+          <Qty>15.000</Qty>
+          <QU>St</QU>
+          <Description ID="58c693ec-48d3-43c4-8a5d-d96f1ef33ec2">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Herstellen einer elektrisch leitenden Verbindung an Einbauteilen, die im Wirkungsbereich des KKS, als nicht durchleitend verbunden definiert wurde. Die Verbindung erfolgt durch Herstellen einer dauerhaften Kabel- oder Schweißverbindung zwischen dem anzuschließenden Einbauteil und einem sicher mit der restlichen Bewehrung verbundenen Stelle. Die eingebundenen Einbauteile sind zu protokollieren und im QM-Ordner abzulegen.</span>
+              <br/>
+              <span>Die Abrechnung erfolgt pro Stück hergestelltem Anschluss.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Einbauteile anschließen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_550362" RNoPart="14">
+          <Qty>20.000</Qty>
+          <QU>St</QU>
+          <Description ID="e81717c5-d68a-4de6-8777-8875e3dc8d47">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Herstellen einer elektrisch leitenden Verbindung an der Bewehrung, die im Wirkungsbereich des KKS, als nicht durchleitend verbunden definierter wurde. Die Verbindung erfolgt durch Herstellen einer dauerhaften Kabel- oder Schweißverbindung zwischen der anzuschließenden und einem sicher mit der restlichen Bewehrung verbundenen Stelle. Die hergestellten durchleitenden Verbindungen sind zu protokollieren und im QM-Ordner abzulegen.Das notwendige Freilegen und Verschließen der Kontaktstelle ist nicht enthalten.</span>
+              <br/>
+              <span>Inkl. Geräte, Material, Transport und Leistungen</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Herstellen einer durchleitenden Verbindung zur Bewehrung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+    <BoQCtgy ID="GW_412274" RNoPart="06">
+     <LblTx>
+      <span>Kathodischer Korrosionsschutz</span>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="GW_469243" RNoPart="1">
+       <LblTx>
+        <span>KKS Planung</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="GW_480265" RNoPart="01">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description ID="fd5c4846-f2f9-42ec-b804-1948147f4e07">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Die Pauschale beinhaltet die Fachplanung, einschl. sämtlicher Berechnungen zur Dimensionierung des gesamten KKS-Systems im Detail.</span>
+              <br/>
+              <span>Die gesamte Leistungsbeschreibung basiert auf einer Regelausführung für Kathodischen Korrosionsschutz gemäß Vorbemerkungen.</span>
+              <br/>
+              <span>Für die Schutzzonen ist dafür zu sorgen, dass der Strom über die gesamte Fläche einer Schutzzone gleichmäßig verteilt ist. Die Designschutzstromdichte, für die Gleichförmigkeit gegeben sein soll, beträgt 20 mA/m². </span>
+              <br/>
+              <span>Die Auslegung der Komponenten (Anoden, Gleichrichter) soll jedoch dergestalt sein, dass eine Schutzstromdichte von mindestens 20 mA/m² Bewehrungsoberfläche möglich ist. Eine Strombedarfsberechnung ist nachzuweisen. Es ist von insgesamt 3 Schutzzonen auszugehen.</span>
+              <br/>
+              <span>Die Positionierung der Anoden sowie der Anoden- und Kathodenanschlüsse ist klar festzulegen. Die Lage der Sensoren wird gemeinsam mit dem BÜ auf Grundlage der Berechnungen sowie der Potentialfeldmessungen im Vorfeld der Installation abgestimmt.</span>
+              <br/>
+              <span>Der Spannungsabfall innerhalb einer Schutzzone ist in Anlehnung an DIN EN ISO 12696 auf 10% der Nennstromdichte zu begrenzen.</span>
+              <br/>
+              <span>Ein entsprechender Nachweis ist im Rahmen der Werkstattplanung zu erbringen.</span>
+              <br/>
+              <span>Eine Begrenzung des Spannungsabfalls innerhalb einer Schutzzone ist in Anlehnung an DIN EN ISO 12696 und unter Zugrundelegung der Homogenität auf 300 mV zu begrenzen und im Rahmen der Werkstattplanung nachzuweisen.</span>
+              <br/>
+              <span>Die Erstellung der Fachplanung erfolgt durch einen KKS-Fachplaner mit Zertifizierung nach DIN EN ISO 15257.</span>
+              <br/>
+              <span>Die Fachplanung enthält:</span>
+              <br/>
+              <span>- Bemessung des KKS Systems</span>
+              <br/>
+              <span>- Festlegung und Berechnung der Schutzzonen</span>
+              <br/>
+              <span>- Zeichnungen für den Einbau der Anodensysteme und der Installationen</span>
+              <br/>
+              <span>- Materialfestlegung</span>
+              <br/>
+              <span>- Verfahrensangaben und Spezifikationen</span>
+              <br/>
+              <span>- Systemlayout</span>
+              <br/>
+              <span>Das gesamte Layout jeder Schutzzone ist in einem übersichtlichen Plan darzustellen. Die Elektroverkabelungspläne müssen für jede Schutzzone die Positionen der Anschlussdosen sowie den Verlauf der Kabel zeigen.</span>
+              <br/>
+              <span>Es wird ausdrücklich darauf hingewiesen, dass die Pläne aufgrund der Form und der Übersichtlichkeit halber mittels CAD (nicht mittels Handzeichnung) zu erstellen sind.</span>
+              <br/>
+              <span>Die Farbkodierung ist nach DIN EN ISO 12696 vorzunehmen.</span>
+              <br/>
+              <span>Die Fachplanung ist dem planenden Ingenieurbüro mindestens drei Wochen vor Beginn der Installation des KKS-Systems in einer nachvollziehbaren, prüffähigen Form zu übergeben. Die Detailplanung wird durch den Planer auf Richtigkeit und Vollständigkeit überprüft. Fehlende und falsche Angaben müssen für den AG kostenfrei und umgehend ergänzt bzw. abgeändert werden. Daraus entstehende  Zeitverzögerungen gehen nicht zu Lasten des AG. Das Fortschreiben der Planung mit Anpassungen an geänderte Festlegungen und Varianten ist einzurechnen.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Name des Fachplaners:</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>KKS-Fachplanung, Systemlayout, Werkplanung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412275" RNoPart="02">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description ID="04d24fed-ec23-4786-a84c-d9a18936d613">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Herstellen eines QM-Handbuches gemäß DIN EN ISO 12696, Kap. 4.1:</span>
+              <br/>
+              <span>Qualitätsmanagement-System für die Konstruktion, den Einbau, die Stromversorgung, die Inbetriebnahme, den Langzeitbetrieb und die Dokumentation aller Teile des Kathodischen Korrosionsschutzsystems.</span>
+              <br/>
+              <span>Im Einzelnen muss der QM-Ordner mindestens folgende Protokolle enthalten:</span>
+              <br/>
+              <span>- Kontinuitätsmessung der Bewehrung,</span>
+              <br/>
+              <span>- Elektrolytwiderstandsmessungen am Beton,</span>
+              <br/>
+              <span>- Kontrolle der Bewehrungsanschlüsse,</span>
+              <br/>
+              <span>- Einbaukontrolle und Funktionskontrolle der Referenzelektroden,</span>
+              <br/>
+              <span>- Kurzschlusskontrolle während der Anodeneinbettung,</span>
+              <br/>
+              <span>- Kontrolle Anodenanschlüsse,</span>
+              <br/>
+              <span>- Durchleitende Verbindung des Carbongewebes einer Schutzzone,</span>
+              <br/>
+              <span>- Verdrahtungskontrolle der Verteilerdosen,</span>
+              <br/>
+              <span>- Verdrahtungsprüfung der Gleichrichter,</span>
+              <br/>
+              <span>- Überprüfung der Zuleitungen,</span>
+              <br/>
+              <span>- Überprüfung aller Messleitungen, Schutzstromleitungen,</span>
+              <br/>
+              <span>- Klemmen und Anschlüsse in/und zwischen Schaltschrank und Verteilerdosen,</span>
+              <br/>
+              <span>- Anschlusskontrolle der Schutzzonen,</span>
+              <br/>
+              <span>- Probepolarisation inkl. Depolarisationsmessung,</span>
+              <br/>
+              <span>- Inbetriebnahmemessungen und Funktionskontrollen,</span>
+              <br/>
+              <span>- Performance-Kontrolle.</span>
+              <br/>
+              <span>Herstellen eines QM-Handbuchs für das KKS System, in dreifacher Ausführung.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>KKS Qualitätsmanagement- Handbuch</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="GW_469244" RNoPart="2">
+       <LblTx>
+        <span>KKS Installation und Überwachungssystem Stützensockel</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="GW_472925" RNoPart="01">
+          <Qty>20.000</Qty>
+          <QU>St</QU>
+          <Description ID="51e51afe-b099-44bb-aec3-32c0d67a0203">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Herstellen von Kathodenanschlüssen gemäß DIN EN 12696. Einschließlich Lieferung und Einbau des Kabels zwischen Kathodenanschluss und der jeweiligen Verteilerdose. Die Verlegung erfolgt z.T. im darauffolgenden Einbettmörtel.</span>
+              <br/>
+              <span>An die Bewehrungsstäbe müssen Kabelverbindungen für die Stromrückführung mit Mindestquerschnitt 1 x 4 mm², durch Schweißen angebracht werden. Der Anschlusspunkt (z.B. Schweiß- oder Schraubverbindung) muss durch ionendichtes Epoxidharz elektrisch isoliert werden. Das Epoxidharz ist mit feuergetrocknetem Quarzsand abzusanden. Die Kabelverbindung muss mechanisch belastbar sein und einen ausreichenden elektrischen Kontakt dauerhaft gewährleisten.</span>
+              <br/>
+              <span>Nach Herstellen des Bewehrungsanschlusses ist die Betonoberfläche wieder mit einem hydraulisch abbindenden Mörtel zu reprofilieren. Der Mörtel muss den Anforderungen der DIN EN ISO 12696, Abs. 5.10, genügen.</span>
+              <br/>
+              <span>Mantelleitung, flexibel, einadrig 4 mm²; feindrahtige, blanke Kupferlitzen (min. 7 Litzen); Aderisolierung und Außenmantel aus PVC nach IEC 60502 und DIN EN 12696; Außendurchmesser mindestens 5 mm; Mantelfarbe schwarz.</span>
+              <br/>
+              <span>An den Kathodenanschlüssen ist eine Einbaukontrolle in Form von elektrischen Widerstandsmessungen durchzuführen. Die Messungen sind zu protokollieren und im QM-Ordner abzulegen.</span>
+              <br/>
+              <span>Diese Postion beinhaltet zusätzlich:</span>
+              <br/>
+              <span>- Orten der Bewehrung,</span>
+              <br/>
+              <span>- Bewehrung freilegen,</span>
+              <br/>
+              <span>- Kathodenanschluss montieren,</span>
+              <br/>
+              <span>- Liefern und Verlegen des Kabels zwischen Kathodenanschluss und der jeweili-   gen Verteilerdose (bis ca. 10,0 m),</span>
+              <br/>
+              <span>- Anschluss an der Verteilerdose mit beidseitiger Kabelbeschriftung.</span>
+              <br/>
+              <span>Inklusive Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span>Bauteil: vertikal, Stützen</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Kathodenanschlüsse</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_469262" RNoPart="02">
+          <Qty>175.000</Qty>
+          <QU>m</QU>
+          <Description ID="c8bd08b7-209a-443f-bebf-d0cdc319b39d">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern, Zuschneiden und Verlegen einer für KKS geeigneten Bandanode aus Mischmetalloxid-beschichtetem Titan gemäß Herstellerangaben.Die Titanbandanode wird direkt auf die vorbereitete Betonfläche aufgebracht und mit Kunststoffdübeln an der Betonoberfläche befestigt.</span>
+              <br/>
+              <span>Im Bereich der Stützensockel ist aufgehend von 3 Bändern auszugehen.</span>
+              <br/>
+              <span>Die Titanbandanode muss mit dem Primäranodentitanstreifen nach den Vorgaben im Systemlayout verbunden werden. Verbindungsstellen punktgeschweißt. Es ist darauf zu achten, dass alle Titanbänder mit den Primäranoden punktgeschweißt werden. Die Kunststoffdübel und Punktschweißungen müssen der mechanischen Belastung des Einbettens standhalten und dürfen sich während dem Auftrag des Spritzmörtels nicht verschieben.</span>
+              <br/>
+              <span>Fachgerechte Entsorgung der Titanreste. Notwendige Ausschnitte bei Einbauteilen sind im EP einzukalkulieren. Titanabfall bei Ausschnitten etc. wird nicht gesondert vergütet.</span>
+              <br/>
+              <span>Anforderung an das Material:</span>
+              <br/>
+              <span>- Mindeststromdichte von 3,9 mA/m</span>
+              <br/>
+              <span>- Titan Grade 1 nach ASTM B265, mit einer Mischmetalloxidschicht (MMO für       MixedMetallOxide)</span>
+              <br/>
+              <span>- Minimale Lebensdauer von 75 Jahren</span>
+              <br/>
+              <span>- Prüfzeugnis nach NACE TM 0294</span>
+              <br/>
+              <span>- Kunststoffdübel Typ Christmas Trees De NORA oder gleichwertig</span>
+              <br/>
+              <span>Bauteil: Stütze, Sockelhöhe bis ca. 50 cm.</span>
+              <br/>
+              <span>Abrechnung je Meter verlegter Sekundäranode.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Einbau Sekundäranode</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_469264" RNoPart="03">
+          <Provis>WithoutTotal</Provis>
+          <Qty>175.000</Qty>
+          <QU>m</QU>
+          <Description ID="e4cd5322-f6ba-484f-a2a7-84a2c40ace4e">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Wie Position &#x22;Einbau Sekundäranode&#x22;, allerdings Minderpreis für den Einbau von Titanbandanoden mit einer Mindeststromdichte von ca. 3,5 mA/m.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Minderpreis Sekundäranode 3,5 mA/m</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NEN -->
+         </Item>
+         <Item ID="GW_469265" RNoPart="04">
+          <Provis>WithoutTotal</Provis>
+          <Qty>175.000</Qty>
+          <QU>m</QU>
+          <Description ID="b4d17ea3-30df-4d0b-bcfa-11ed7eed8f36">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Wie Position &#x22;Einbau Sekundäranode&#x22;, allerdings Minderpreis für den Einbau von Titanbandanoden mit einer Mindeststromdichte von ca. 2,75 mA/m.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Minderpreis Sekundäranode 2,75 mA/m</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NEN -->
+         </Item>
+         <Item ID="GW_472928" RNoPart="05">
+          <Qty>22.000</Qty>
+          <QU>m</QU>
+          <Description ID="3635f656-0604-4297-8723-c9c594614c66">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern und Einbau der Primäranode im Sockelbereich der Stützen, an die zuvor hergestellten Sekundäranoden mittels Titanstreifen. Die Titanstreifen sind durch Punktschweißen mit den Sekundäranoden zu verbinden, sodass eine zuverlässige Stromeinleitung gesichert ist. Ausführung gemäß Herstellerangaben.</span>
+              <br/>
+              <span>Um eine gleichmäßige Spannungsverteilung innerhalb einer Schutzzone zu gewährleisten, darf der maximale Spannungsabfall innerhalb einer Schutzzone einen Maximalwert von 300 mV nicht überschreiten.</span>
+              <br/>
+              <span>Die Punktschweißung muss der mechanischen Belastung des Einbringens des Einbettungsmörtels standhalten. Es ist eine Widerstandskontrolle zur Überprüfung der elektrischen Anschlüsse durchzuführen. Verbindungsstellen werden punktgeschweißt. Die Messungen sind zu protokollieren und im MT-Ordner abzulegen.</span>
+              <br/>
+              <span>Anforderung an das Material:</span>
+              <br/>
+              <span>Material: Titan Grade 1, nach ASTM B265</span>
+              <br/>
+              <span>Bauteil: Stütze, Sockelhöhe bis ca. 50 cm.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material: 	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span>Inklusive Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Einbau Primäranode</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_472927" RNoPart="06">
+          <Qty>40.000</Qty>
+          <QU>St</QU>
+          <Description ID="c750a988-79a8-408a-b09e-c50ed1813349">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Herstellen der Anodenanschlüsse gemäß DIN EN 12696 an die Primäranode. Einschließlich Lieferung und Einbau des Kabels zwischen Anodenanschluss und der jeweiligen Verteilerdose. Die Verlegung erfolgt z.T. im darauffolgenden Einbettmörtel. Verlängerung der Titandrahtanschlüsse bis zur Stromversorgung (bis ca. 10,0 m).</span>
+              <br/>
+              <span>Mantelleitung, flexibel, einadrig 4 mm²; feindrahtige, blanke Kupferlitzen (min. 7 Litzen); Aderisolierung und Außenmantel aus PVC nach IEC 60502 und DIN EN 12696; Außendurchmesser mindestens 5 mm; Mantelfarbe Braun oder Rot.</span>
+              <br/>
+              <span>Der Anodenanschluss ist durch einen mechanischen Quetschverbinder herzustellen. Der Anschlusspunkt (Quetsch- oder Schweißverbindung) muss vor Feuchtigkeit geschützt werden. Die Kabelverbindung muss mechanisch belastbar sein. Die Verbindung muss einen ausreichenden elektrisch leitenden Kontakt (&#x3c; 0,1 Ohm) dauerhaft gewährleisten.</span>
+              <br/>
+              <span>An den Anodenanschlüssen ist eine Einbaukontrolle in Form von elektrischen Widerstandsmessungen durchzuführen. Die Mess- bzw. Prüforte und -Ergebnisse sind zu protokollieren und im QM-Ordner abzulegen.</span>
+              <br/>
+              <span>Bauteil: vertikal, Stütze, Sockelhöhe bis ca. 50 cm</span>
+              <br/>
+              <span>Inklusive Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Anodenanschlüsse</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_480268" RNoPart="07">
+          <Qty>28.000</Qty>
+          <QU>m2</QU>
+          <Description ID="e44278be-c37e-410f-af46-5660d99d3a2f">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Nach dem Verlegen der Anoden bzw. vor Einbau des Einbettmörtels ist der Untergrund zu reinigen und von Schmutz- und Reststoffen aus der Verlegung und Installation der Anoden zu befreien.</span>
+              <br/>
+              <span>Bauteil: Stützen, Sockelhöhe bis ca. 50 cm</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Verfahren:</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Betonoberfläche reinigen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_472929" RNoPart="08">
+          <Qty>28.000</Qty>
+          <QU>m2</QU>
+          <Description ID="d6383895-e9ac-4d1a-b53d-bb615f3bb1d4">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Aufbringen eines Anodeneinbettmörtels im Nassspritzverfahren.</span>
+              <br/>
+              <span>Den vorbereiteten Untergrund bereits am Vortag vornässen und vor Auftrag des Anodeneinbettmörtels erneut mattfeucht vornässen. Auftrag eines kunststoffmodifizierten und zementgebundenem Betonersatz, Größtkorn ≤4mm, im Nassspritzverfahren inkl. aller erforderlichen Geräte und Nebenarbeit.  Das Anschrägen der oberen KKS-Einbettmörtel-Kante im Winkel von ca. 45° ist hier mit einzukalkulieren. Miteinzukalkulieren ist die Nachbehandlung mittels z.B. Folie für die Dauer von 5 Tagen, sofern keine Abweichungen zur Nachbehandlungsdauer des Materialherstellers. Betonersatzoberfläche rau belassen, wenn erforderlich profilgerecht abziehen. Vorbereitung, Verarbeitung und Nachbehandlung gemäß Herstellerangaben.</span>
+              <br/>
+              <span>Bauteil: vertikal, Stützen, Sockelhöhe bis ca. 50 cm</span>
+              <br/>
+              <span>Schichtstärke: mindestens 20 mm, gemäß Herstellerangaben sind die Maximalschichtdicken pro Arbeitsgang zu beachten bzw. bei geforderten 2 Arbeitsgängen hier mit einzukalkulieren. Die angrenzenden Bauteile, insbesondere die Bodenfläche ist zu schützen</span>
+              <br/>
+              <span>Anforderungen an das Material -Betonersatz-:</span>
+              <br/>
+              <span>Gemäß der Technische Regel, Instandhaltung von Betonbauwerken (TR Instandhaltung: 2020-05), Teil 2, Anhang C, Tabelle C.1, Zeile 6 -Betonersatz im Spritzauftrag SRM-, in Bezug auf Tabelle C.3 als SRM-A4 mit den Einwirkungen gemäß Teil 1, Tabelle 2 mit der Bezeichnung XALL, XC4, XD1, XF4. Des Weiteren muss der Betonersatz eine Systemprüfung mit gutachterlicher Stellungnahme als Einbettmörtel für Anode im Rahmen der Anwendung ”Kathodischer Korrosionsschutz“besitzen. Der Mörtel muss für das Nassspritzverfahren geeignet sein.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotene Nachbehandlung:</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span>Die erforderlichen Prüfzeugnisse und Eignungsnachweise des angebotenen Materials sind vor Beginn der Arbeiten unaufgefordert zur Prüfung vorzulegen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Anodeneinbettung Stützensockel</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_469267" RNoPart="09">
+          <Qty>10.000</Qty>
+          <QU>St</QU>
+          <Description ID="5872200e-3dac-48ed-9011-91d452f9714c">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern und Montieren von MnO2-Referenzelektroden inkl. der notwendigen Kabellänge für das Verlegen bis zur dafür vorgesehenen Verteilerdose. Die Referenzelektroden gemäß DIN EN ISO 12696 sind seitlich neben der Bewehrung anzubringen, wobei ein Kontakt zu vermeiden ist. Altbeton rund um die zu messende Bewehrung soll bestehen bleiben. Der Abstand zum Überwachungssensor sollte ca. 1 cm betragen.</span>
+              <br/>
+              <span>Der Überwachungssensor wird vorzugsweise seitlich des Bewehrungsstahls in einen Schlitz eingebettet. In etwa 50 cm Abstand von der Messstelle ist der Messanschluss an der gleichen Bewehrung anzubringen,</span>
+              <br/>
+              <span>Referenzelektroden sind nicht in den instand gesetzten Beton einzubauen. Für das Einbetten der Überwachungselemente bzw. für das Verschließen der Öffnungen darf nur KKS-tauglicher Zementmörtel mit möglichst ähnlichen Eigenschaften wie der Altbeton verwendet werden. Die Anschlusskabel für Referenzelektrode und Messanschluss sind in einem bis zur Verteilerdose zu führen. Referenzelektrode, Messanschluss, Anschlusskabel sowie deren Verlegung bis zur Verteilerdose sind in diese Position einzukalkulieren.</span>
+              <br/>
+              <span>An die Bewehrungsstäbe müssen pro Referenzelektrode mindestens eine Kabelverbindung für den stromfreien Messanschluss mit Mindestquerschnitt 1 x 2,5 mm², durch Schweißen angebracht werden. Der Anschlusspunkt (Schweißverbindung) muss durch ionendichtes Epoxidharz elektrisch isoliert werden. Die Kabelverbindung muss mechanisch belastbar sein und einen ausreichenden dauerhaft elektrischen Kontakt gewährleisten. Nach Herstellen des Bewehrungsanschlusses ist die Betonoberfläche wieder mit einem hydraulisch abbindenden Mörtel zu reprofilieren. Der Mörtel muss den Anforderungen der DIN EN 12696, Abs. 5.10, genügen.</span>
+              <br/>
+              <span>Mantelleitung, flexibel, einadrig 2,5 mm²; feindrahtige, blanke Kupferlitzen (min. 7 Litzen); Aderisolierung und Außenmantel aus PVC nach IEC 60502 und DIN EN 12696; Außendurchmesser mindestens 5 mm; Mantelfalbe grau.</span>
+              <br/>
+              <span>Diese Position beinhaltet zusätzlich:</span>
+              <br/>
+              <span>- Orten der Bewehrung,</span>
+              <br/>
+              <span>- Bewehrung freilegen,</span>
+              <br/>
+              <span>- Stromlosen Anschluss montieren,</span>
+              <br/>
+              <span>- Liefern und Verlegen des Kabels zwischen stromlosem Anschluss und Vertei-     lerdose (max. 10,0 m),</span>
+              <br/>
+              <span>- Anschuss an der Verteilerdose mit beidseitiger Kabelbeschriftung.</span>
+              <br/>
+              <span>Die Positionierung der Referenzelektroden ist baubegleitend in Abstimmung mit dem planenden Ingenieurbüro festzulegen. An den Referenzelektroden ist eine Eingangs- und Einbaukontrolle durchzuführen. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+              <br/>
+              <span>Material:		Protector ERE-20</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span>Inkl. Geräte, Material, Transport und Leistungen</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Referenzelektroden</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_544109" RNoPart="10">
+          <Qty>10.000</Qty>
+          <QU>St</QU>
+          <Description ID="d7b95e20-31e0-488f-aac6-6396b2b53ad1">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern, montieren bzw. einbauen und anschließen eines Messknotens zur Spannungsmessung der Referenzelektroden in Verteilerdose, einschließlich dem Anschluss der BUS-Datenleitung an das Modul. Anforderungen gemäß DIN EN 12696.</span>
+              <br/>
+              <span>Messbereich: +/- 2 V</span>
+              <br/>
+              <span>Auflösung: 0,1 mV</span>
+              <br/>
+              <span>Impedanz &#x3e;50 MOhm, mit Kalibrierungszertifikat.</span>
+              <br/>
+              <span>Material:		Protector CAMUR P</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Messknoten für Referenzelektroden</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_469268" RNoPart="11">
+          <Qty>2.000</Qty>
+          <QU>St</QU>
+          <Description ID="108b2d47-447f-4192-90a0-301614644e7a">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern und montieren von Haupt-Verteilerdosen für die Verteilung des Schutzstroms. Die Haupt-Verteilerdosen müssen nach der Installation frei zugänglich sein, d.h. sie dürfen nicht in die Stahlbetondecke integriert werden.</span>
+              <br/>
+              <span>An jeder Schutzzone ist eine Haupt-Verteilerdose mit verschraubbarem Deckel, Schutzart mindestens IP 65, fachgerecht anzubringen. Die Befestigung der Haupt-Verteilerdosen ist mit Kunststoffteilen auszuführen. Die Befestigungsschrauben in der Haupt-Verteilerdose müssen abgedeckt werden. Die Haupt-Verteilerdosen sind ausreichend groß für die Verklemmung von Zuleitung, Senseleitung, Leitung zu den Neben-Verteilerdosen sowie Anoden- und Kathodenanschlussleitungen auszulegen.</span>
+              <br/>
+              <span>Die Position der Haupt-Verteilerdosen ist im Zuge der Werkstattplanung festzulegen. Die Positionierung der Haupt-Verteilerdosen ist so zu wählen, dass diese nicht durch anfahrende Fahrzeuge beschädigt werden können.</span>
+              <br/>
+              <span>Die Zuleitung der jeweiligen Schutzzone ist in der Haupt-Verteilerdosen aufzulegen. Von der Haupt-Verteilerdosen aus sind die Neben-Verteilerdosen der jeweiligen Schutzzone anzufahren. Einschließlich Anschluss aller Zu- und Ableitungen. Zuleitung siehe separate Position.</span>
+              <br/>
+              <span>Die ordnungsgemäße Verdrahtung der Haupt-Verteilerdosen ist zu überprüfen. Die Mess- bzw. Prüforte und -ergebnisse sind zu protokollieren und im QM-Ordner abzulegen.</span>
+              <br/>
+              <span>Die Abrechnung erfolgt je Stück Schutzzone.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Produkt:</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Hauptverteilerdosen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_469270" RNoPart="12">
+          <Qty>20.000</Qty>
+          <QU>St</QU>
+          <Description ID="01c5672e-b36a-4d36-8478-4b57d04d4531">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern und Montieren von Neben-Verteilerdosen für die Schutzstromeinspeisung und die Auswerteelektronik inklusive Klemmen und Anbauverschraubungen. An jeder Schutzzone sind Verteilerdosen mit verschraubbarem Deckel, die mindestens IP65 ausgeführt sind, fachgerecht anzubringen. Die Verteilerdosen müssen nach der Installation frei zugänglich sein, d.h. sie dürfen nicht in die Deckenplatte integriert werden. Die Befestigung der Verteilerdosen ist mit Kunststoffteilen auszuführen. Die Befestigungsschrauben in der Verteilerdose müssen abgedeckt werden.</span>
+              <br/>
+              <span>Die Lage der Verteilerdosen ist im Rahmen der Werkstattplanung  festzulegen.</span>
+              <br/>
+              <span>Die ordnungsgemäße Verdrahtung der Verteilerdosen ist zu überprüfen.</span>
+              <br/>
+              <span>Einschließlich Anschluss aller Zu- und Ableitungen. Zuleitung und Beschriftung siehe separate Position. Die ordnungsgemäße Verdrahtung der Neben-Verteilerdosen ist auf Funktion und Richtigkeit zu überprüfen.</span>
+              <br/>
+              <span>Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Produkt:</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span>Inklusive Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Nebenverteilerdosen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="GW_473775" RNoPart="3">
+       <LblTx>
+        <span>KKS Installation und Überwachungssystem Bodenflächen</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="GW_473789" RNoPart="01">
+          <Qty>4.000</Qty>
+          <QU>St</QU>
+          <Description ID="ef6a4f8f-6bb1-4447-ab7c-566603dea4f3">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Herstellen von Kathodenanschlüssen gemäß DIN EN 12696. Einschließlich Lieferung und Einbau des Kabels zwischen Kathodenanschluss und der jeweiligen Verteilerdose.</span>
+              <br/>
+              <span>An die Bewehrungsstäbe müssen Kabelverbindungen für die Stromrückführung mit Mindestquerschnitt 1 x 4 mm², durch Schweißen angebracht werden. Der Anschlusspunkt (z.B. Schweiß- oder Schraubverbindung) muss durch ionendichtes Epoxidharz elektrisch isoliert werden. Das Epoxidharz ist mit feuergetrocknetem Quarzsand abzusanden. Die Kabelverbindung muss mechanisch belastbar sein und einen ausreichenden elektrischen Kontakt dauerhaft gewährleisten.</span>
+              <br/>
+              <span>Nach Herstellen des Bewehrungsanschlusses ist die Betonoberfläche wieder mit einem hydraulisch abbindenden Mörtel zu reprofilieren. Der Mörtel muss den Anforderungen der DIN EN ISO 12696, Abs. 5.10, genügen.</span>
+              <br/>
+              <span>Mantelleitung, flexibel, einadrig 4 mm²; feindrahtige, blanke Kupferlitzen (min. 7 Litzen); Aderisolierung und Außenmantel aus PVC nach IEC 60502 und DIN EN 12696; Außendurchmesser mindestens 5 mm; Mantelfarbe schwarz.</span>
+              <br/>
+              <span>An den Kathodenanschlüssen ist eine Einbaukontrolle in Form von elektrischen Widerstandsmessungen durchzuführen. Die Messungen sind zu protokollieren und im QM-Ordner abzulegen.</span>
+              <br/>
+              <span>Diese Postion beinhaltet zusätzlich:</span>
+              <br/>
+              <span>- Orten der Bewehrung,</span>
+              <br/>
+              <span>- Bewehrung freilegen,</span>
+              <br/>
+              <span>- Kathodenanschluss montieren,</span>
+              <br/>
+              <span>- Liefern und Verlegen des Kabels zwischen Kathodenanschluss und der jeweili-   gen Verteilerdose (bis ca. 10,0 m),</span>
+              <br/>
+              <span>- Anschluss an der Verteilerdose mit beidseitiger Kabelbeschriftung.</span>
+              <br/>
+              <span>Inklusive Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span>Bauteil: Bodenfläche (Zwischendecke)</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Kathodenanschlüsse</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_544110" RNoPart="02">
+          <Qty>150.000</Qty>
+          <QU>m</QU>
+          <Description ID="66546803-b7e5-420c-a354-286bd728a01b">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern, zuschneiden und verlegen von Anodenbänder auf Titanbasis mit Metalloxidbeschichtung in die zuvor erstellten Anodenschlitze. Die gewellten Titanbänder müssen mit geeigneten Maßnahmen lagesicher temporär im Schlitz fixiert und gegen aufschwimmen gesichert werden. Ein Abstand von mindestens 10 mm ab Oberkante Beton bis zum Titanband muss hierbei eingehalten sein.</span>
+              <br/>
+              <span>Bauteil: Bodenfläche (Zwischendecke). Je Riss senkrecht zur Hauptspannrichtung werden 2 Titanbänder eingebaut.</span>
+              <br/>
+              <span>Anforderung an das Material:</span>
+              <br/>
+              <span>- Titanbandanode Sawtooth Titanband Force, 3,15 mA/lfm bei FHWA Grenz-</span>
+              <br/>
+              <span>  wert: 110mA/m²</span>
+              <br/>
+              <span>- Maximaler Widerstand von 0,182 Ohm / lfm</span>
+              <br/>
+              <span>- Minimale Lebensdauer von 50 Jahren</span>
+              <br/>
+              <span>- Prüfzeugnis nach NACE TM 0294</span>
+              <br/>
+              <span>Höhe im Schlitz stehend 6,35 mm, Breite 3 mm, Oberfläche 0,0287 m² / lfm.</span>
+              <br/>
+              <span>Bezugsquelle: Protector KKS GmbH, Affalterbach</span>
+              <br/>
+              <span>Fachgerechte Entsorgung der Titanreste. Notwendige Ausschnitte bei Einbauteilen sind im EP einzukalkulieren. Titanabfall bei Ausschnitten etc. wird nicht gesondert vergütet.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span>Die Anodenschlitze sind vor Einbau des Vergussmaterials zu reinigen und vorzunässen. Hohlraumfreies Verfüllen der Anodenschlitze mit geeignetem Einbettungsmörtel zur Einbettung von Anodensystemen. Der Einbettungsmörtel muss kompatibel mit der verwendeten Bandanode sein und den Anforderungen nach DIN EN ISO 12696:2016 entsprechen. Der Zementmörtel muss frosttausalzbeständig sein und soll ein geringes Schwindverhalten aufweisen. Die Herstellerangaben sind zu berücksichtigen.</span>
+              <br/>
+              <span>Nach dem Verfüllen der Schlitze dürfen sich die Schnitte nicht so stark in der Oberfläche des Bodens abzeichnen, dass Rautiefen entstehen, die gesondert egalisiert werden müssen. Der Verfüllmörtel ist entsprechend nachzuarbeiten und in der Position entsprechend einzurechnen.</span>
+              <br/>
+              <span>Der Auftragnehmer hat unaufgefordert alle Nachweise zur Eignung des Anodenmaterials und des Anodeneinbettungsmaterials vorzulegen.</span>
+              <br/>
+              <span>Der nach DIN EN ISO 12696:2016 geforderte Mindestabstand von 15 mm zwischen Anode und Bewehrung muss eingehalten werden.</span>
+              <br/>
+              <span>Material: CP Durinject grout (Fa. Force) </span>
+              <br/>
+              <span>Bezugsquelle: Protector KKS GmbH, Affalterbach</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span>Abrechnung je lfm. verlegte und verfüllte Sekundäranode.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Einbau Sekundäranode</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_473794" RNoPart="03">
+          <Qty>8.000</Qty>
+          <QU>m</QU>
+          <Description ID="88ac39d2-f741-4166-b734-1e1e2aff1f21">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern, zuschneiden und verlegen von Primär-Anodenbänder auf Titanbasis mit Metalloxidbeschichtung in die zuvor erstellten Anodenschlitze. Die Titanbänder müssen mit geeigneten Maßnahmen lagesicher temporär im Schlitz fixiert und gegen aufschwimmen gesichert werden. Ein Abstand von mindestens 10 mm ab Oberkante Beton bis zum Titanband muss hierbei eingehalten sein.</span>
+              <br/>
+              <span>Bauteil: Bodenfläche (Zwischendecke), In Rissbereichen senkrecht zur Hauptspannrichtung der Decke</span>
+              <br/>
+              <span>Material: HISEO 3mm primary anode wire</span>
+              <br/>
+              <span>Bezugsquelle: Protector KKS GmbH, Affalterbach</span>
+              <br/>
+              <span>Fachgerechte Entsorgung der Titanreste. Notwendige Ausschnitte bei Einbauteilen sind im EP einzukalkulieren. Titanabfall bei Ausschnitten etc. wird nicht gesondert vergütet.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span>Hohlraumfreies Verfüllen der Schlitze mit geeignetem Einbettungsmörtel zur Einbettung von Anodensystemen. Der Einbettungsmörtel muss kompatibel mit der verwendeten Bandanode sein und den Anforderungen nach DIN EN ISO 12696 entsprechen. Der Zementmörtel muss frosttausalzbeständig sein und soll ein geringes Schwindverhalten aufweisen.</span>
+              <br/>
+              <span>Die Anodenschlitze sind vor Einbau des Vergussmaterials zu reinigen und vorzunässen. Hohlraumfreies Verfüllen der Anodenschlitze mit geeignetem Einbettungsmörtel zur Einbettung von Anodensystemen. Der Einbettungsmörtel muss kompatibel mit der verwendeten Bandanode sein und den Anforderungen nach DIN EN ISO 12696 entsprechen. Der Zementmörtel muss frosttausalzbeständig sein und soll ein geringes Schwindverhalten aufweisen. Die Herstellerangaben sind zu berücksichtigen.</span>
+              <br/>
+              <span>Nach dem Verfüllen der Schlitze dürfen sich die Schnitte nicht so stark in der Oberfläche des Bodens abzeichnen, dass Rautiefen entstehen, die gesondert egalisiert werden müssen. Der Verfüllmörtel ist entsprechend nachzuarbeiten und in der Position entsprechend einzurechnen.</span>
+              <br/>
+              <span>Der Auftragnehmer hat unaufgefordert alle Nachweise zur Eignung des Anodenmaterials und des Anodeneinbettungsmaterials vorzulegen.</span>
+              <br/>
+              <span>Der nach DIN EN ISO 12696 geforderte Mindestabstand von 15 mm zwischen Anode und Bewehrung muss eingehalten werden.</span>
+              <br/>
+              <span>Material: CP Durinject grout (Fa. Force) </span>
+              <br/>
+              <span>Bezugsquelle: Protector KKS GmbH, Affalterbach</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span>Abrechnung je lfm. verlegte und verfüllte Primäranode.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Einbau Primäranode</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_473795" RNoPart="04">
+          <Qty>18.000</Qty>
+          <QU>St</QU>
+          <Description ID="8a838f73-d8a2-43d5-a510-1f49cbb3a27b">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Herstellen der Anodenanschlüsse gemäß DIN EN 12696 an die Primäranode. Einschließlich Lieferung und Einbau des Kabels zwischen Anodenanschluss und der jeweiligen Verteilerdose. Verlängerung der Titandrahtanschlüsse bis zur Stromversorgung (bis ca. 10,0 m).</span>
+              <br/>
+              <span>Mantelleitung, flexibel, einadrig 4 mm²; feindrahtige, blanke Kupferlitzen (min. 7 Litzen); Aderisolierung und Außenmantel aus PVC nach IEC 60502 und DIN EN 12696; Außendurchmesser mindestens 5 mm; Mantelfarbe Braun oder Rot.</span>
+              <br/>
+              <span>Der Anodenanschluss ist durch einen mechanischen Quetschverbinder herzustellen. Der Anschlusspunkt (Quetsch- oder Schweißverbindung) muss vor Feuchtigkeit geschützt werden. Die Kabelverbindung muss mechanisch belastbar sein. Die Verbindung muss einen ausreichenden elektrisch leitenden Kontakt (&#x3c; 0,1 Ohm) dauerhaft gewährleisten.</span>
+              <br/>
+              <span>An den Anodenanschlüssen ist eine Einbaukontrolle in Form von elektrischen Widerstandsmessungen durchzuführen. Die Mess- bzw. Prüforte und -Ergebnisse sind zu protokollieren und im QM-Ordner abzulegen.</span>
+              <br/>
+              <span>Bauteil: Bodenfläche (Zwischendecke)</span>
+              <br/>
+              <span>Inklusive Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Anodenanschlüsse</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_473797" RNoPart="05">
+          <Qty>5.000</Qty>
+          <QU>St</QU>
+          <Description ID="153f18ef-198a-4db3-aaf2-80090d20f6ba">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern und Montieren von MnO2-Referenzelektroden inkl. der notwendigen Kabellänge für das Verlegen bis zur dafür vorgesehenen Verteilerdose. Die Referenzelektroden gemäß DIN EN ISO 12696 sind seitlich neben der Bewehrung anzubringen, wobei ein Kontakt zu vermeiden ist. Altbeton rund um die zu messende Bewehrung soll bestehen bleiben. Der Abstand zum Überwachungssensor sollte ca. 1 cm betragen.</span>
+              <br/>
+              <span>Der Überwachungssensor wird vorzugsweise seitlich des Bewehrungsstahls in einen Schlitz eingebettet. In etwa 50 cm Abstand von der Messstelle ist der Messanschluss an der gleichen Bewehrung anzubringen,</span>
+              <br/>
+              <span>Referenzelektroden sind nicht in den instand gesetzten Beton einzubauen. Für das Einbetten der Überwachungselemente bzw. für das Verschließen der Öffnungen darf nur KKS-tauglicher Zementmörtel mit möglichst ähnlichen Eigenschaften wie der Altbeton verwendet werden. Die Anschlusskabel für Referenzelektrode und Messanschluss sind in einem bis zur Verteilerdose zu führen. Referenzelektrode, Messanschluss, Anschlusskabel sowie deren Verlegung bis zur Verteilerdose sind in diese Position einzukalkulieren.</span>
+              <br/>
+              <span>An die Bewehrungsstäbe müssen pro Referenzelektrode mindestens eine Kabelverbindung für den stromfreien Messanschluss mit Mindestquerschnitt 1 x 2,5 mm², durch Schweißen angebracht werden. Der Anschlusspunkt (Schweißverbindung) muss durch ionendichtes Epoxidharz elektrisch isoliert werden. Die Kabelverbindung muss mechanisch belastbar sein und einen ausreichenden dauerhaft elektrischen Kontakt gewährleisten. Nach Herstellen des Bewehrungsanschlusses ist die Betonoberfläche wieder mit einem hydraulisch abbindenden Mörtel zu reprofilieren. Der Mörtel muss den Anforderungen der DIN EN 12696, Abs. 5.10, genügen.</span>
+              <br/>
+              <span>Mantelleitung, flexibel, einadrig 2,5 mm²; feindrahtige, blanke Kupferlitzen (min. 7 Litzen); Aderisolierung und Außenmantel aus PVC nach IEC 60502 und DIN EN 12696; Außendurchmesser mindestens 5 mm; Mantelfalbe grau.</span>
+              <br/>
+              <span>Diese Position beinhaltet zusätzlich:</span>
+              <br/>
+              <span>- Orten der Bewehrung,</span>
+              <br/>
+              <span>- Bewehrung freilegen,</span>
+              <br/>
+              <span>- Stromlosen Anschluss montieren,</span>
+              <br/>
+              <span>- Liefern und Verlegen des Kabels zwischen stromlosem Anschluss und Vertei-     lerdose (max. 10,0 m),</span>
+              <br/>
+              <span>- Anschuss an der Verteilerdose mit beidseitiger Kabelbeschriftung.</span>
+              <br/>
+              <span>Die Positionierung der Referenzelektroden ist baubegleitend in Abstimmung mit dem planenden Ingenieurbüro festzulegen. An den Referenzelektroden ist eine Eingangs- und Einbaukontrolle durchzuführen. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+              <br/>
+              <span>Material:		Protector ERE-20</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span>Inkl. Geräte, Material, Transport und Leistungen</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Referenzelektroden</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_544112" RNoPart="06">
+          <Qty>5.000</Qty>
+          <QU>St</QU>
+          <Description ID="230ec851-9f9b-45e5-aac8-88bbc8beca91">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern, montieren bzw. einbauen und anschließen eines Messknotens zur Spannungsmessung der Referenzelektroden in Verteilerdose, einschließlich dem Anschluss der BUS-Datenleitung an das Modul. Anforderungen gemäß DIN EN 12696.</span>
+              <br/>
+              <span>Messbereich: +/- 2 V</span>
+              <br/>
+              <span>Auflösung: 0,1 mV</span>
+              <br/>
+              <span>Impedanz &#x3e;50 MOhm, mit Kalibrierungszertifikat.</span>
+              <br/>
+              <span>Material:		Protector CAMUR P</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Messknoten für Referenzelektroden</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_473799" RNoPart="07">
+          <Qty>1.000</Qty>
+          <QU>St</QU>
+          <Description ID="2dbdf393-aa9a-4173-b5ff-7b88c737b489">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern und montieren von Haupt-Verteilerdosen für die Verteilung des Schutzstroms. Die Haupt-Verteilerdosen müssen nach der Installation frei zugänglich sein, d.h. sie dürfen nicht in die Stahlbetondecke integriert werden.</span>
+              <br/>
+              <span>An jeder Schutzzone ist eine Haupt-Verteilerdose mit verschraubbarem Deckel, Schutzart mindestens IP 65, fachgerecht anzubringen. Die Befestigung der Haupt-Verteilerdosen ist mit Kunststoffteilen auszuführen. Die Befestigungsschrauben in der Haupt-Verteilerdose müssen abgedeckt werden. Die Haupt-Verteilerdosen sind ausreichend groß für die Verklemmung von Zuleitung, Senseleitung, Leitung zu den Neben-Verteilerdosen sowie Anoden- und Kathodenanschlussleitungen auszulegen.</span>
+              <br/>
+              <span>Die Position der Haupt-Verteilerdosen ist im Zuge der Werkstattplanung festzulegen. Die Positionierung der Haupt-Verteilerdosen ist so zu wählen, dass diese nicht durch anfahrende Fahrzeuge beschädigt werden können.</span>
+              <br/>
+              <span>Die Zuleitung der jeweiligen Schutzzone ist in der Haupt-Verteilerdosen aufzulegen. Von der Haupt-Verteilerdosen aus sind die Neben-Verteilerdosen der jeweiligen Schutzzone anzufahren. Einschließlich Anschluss aller Zu- und Ableitungen. Zuleitung siehe separate Position.</span>
+              <br/>
+              <span>Die ordnungsgemäße Verdrahtung der Haupt-Verteilerdosen ist zu überprüfen. Die Mess- bzw. Prüforte und -ergebnisse sind zu protokollieren und im QM-Ordner abzulegen.</span>
+              <br/>
+              <span>Die Abrechnung erfolgt je Stück Schutzzone.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Produkt:</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Hauptverteilerdose</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_473801" RNoPart="08">
+          <Qty>4.000</Qty>
+          <QU>St</QU>
+          <Description ID="87f6c038-7147-44a4-874b-3d38433907b2">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern und Montieren von Neben-Verteilerdosen für die Schutzstromeinspeisung und die Auswerteelektronik inklusive Klemmen und Anbauverschraubungen. An jeder Schutzzone sind Verteilerdosen mit verschraubbarem Deckel, die mindestens IP65 ausgeführt sind, fachgerecht anzubringen. Die Verteilerdosen müssen nach der Installation frei zugänglich sein, d.h. sie dürfen nicht in die Deckenplatte integriert werden. Die Befestigung der Verteilerdosen ist mit Kunststoffteilen auszuführen. Die Befestigungsschrauben in der Verteilerdose müssen abgedeckt werden.</span>
+              <br/>
+              <span>Die Lage der Verteilerdosen ist im Rahmen der Werkstattplanung  festzulegen.</span>
+              <br/>
+              <span>Die ordnungsgemäße Verdrahtung der Verteilerdosen ist zu überprüfen.</span>
+              <br/>
+              <span>Einschließlich Anschluss aller Zu- und Ableitungen. Zuleitung und Beschriftung siehe separate Position. Die ordnungsgemäße Verdrahtung der Neben-Verteilerdosen ist auf Funktion und Richtigkeit zu überprüfen.</span>
+              <br/>
+              <span>Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Produkt:</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span>Inklusive Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Nebenverteilerdosen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="GW_469274" RNoPart="4">
+       <LblTx>
+        <span>KKS Module Elektrotechnik</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="GW_412310" RNoPart="01">
+          <Qty>1.000</Qty>
+          <QU>St</QU>
+          <Description ID="0b25c1e9-636a-4021-8ad8-edcaf741a0fb">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Lieferung und Montage eines abschließbaren Schaltschranks inkl. interner Verkabelung und aller erforderlicher Komponenten für die Versorgung des KKS- und Monitoring- Systems. Der Schrank muss nach den gängigen Richtlinien der Elektrotechnik aufgebaut und geprüft sein. Im Inneren muss durch den Aufbau eine gleichmäßige Kühlung der Gleichrichtermodule möglich sein. Bei hohen zu erwartenden Temperaturen muss eine Kühlung vorgesehen werden. Es ist neben einem Leitungsschutzschalter mindestens eine Revisionssteckdose und eine Beleuchtung vorzusehen. Der Schaltschrank ist für das Anschließen der 3 Schutzzonen und damit der Einbau von bis zu 3 Gleichrichter zur Schutzstromversorgung vorzusehen.</span>
+              <br/>
+              <span>Die Position beinhaltet sämtliche Installationsleistungen, sowie Prüfungen. Inkl. Geräte, Material, Transport und Leistungen. Der KKS-Schaltschrank ist im 1. Untergeschoss in Abstimmung mit dem AG und der Bauüberwachung zu installieren.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Produkt:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span>Stromanschlüsse werden bauseits zu Verfügung gestellt.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>KKS-Schaltschrank</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412312" RNoPart="02">
+          <Qty>1.000</Qty>
+          <QU>St</QU>
+          <Description ID="c06e63d8-56ce-49f1-b1d4-adf197128379">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern und Montieren von Datenspeichermodulen und der Kontrolleinheit gemäß den Anforderungen der DIN EN ISO 12696 Abs. 6.4.3.1 und 6.4.3.3.</span>
+              <br/>
+              <span>Die Kontrolleinheit soll über eine direkte Verbindung zu einem cloud-basierten Speicher verfügen. Durch das System, sind die Daten in redundanter Form abgesichert, es können Berechtigungen zum Auslesen der erhobenen Daten vergeben werden.</span>
+              <br/>
+              <span>Die Kontrolleinheit soll die Gleichrichter steuern und folgende Daten aufzeichnen können:</span>
+              <br/>
+              <span>- Ruhepotential,</span>
+              <br/>
+              <span>- Ausgangsspannung,</span>
+              <br/>
+              <span>- Ausgangsstrom,</span>
+              <br/>
+              <span>- Einschaltpotential,</span>
+              <br/>
+              <span>- Ausschaltpotential,</span>
+              <br/>
+              <span>- Depolarisationsdaten,</span>
+              <br/>
+              <span>- Temperatur.</span>
+              <br/>
+              <span>Die Datenspeicherungssysteme müssen so dimensioniert sein, dass sämtliche Messdaten, die von der Datenmesseinrichtung erfasst werden und gespeichert werden können (für einen Zeitraum von 12 Monaten bei stündlicher Datenerfassung).</span>
+              <br/>
+              <span>Alle elektronischen Geräte und Messausrüstungen müssen in Übereinstimmung mit den entsprechenden Normen konstruiert und mit gültigen Kalibrierzertifikaten versehen sein.</span>
+              <br/>
+              <span>Material:		Protector CAMUR Controller, Camur Workspace</span>
+              <br/>
+              <span>		oder gleichwertig</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Überwachungseinheit</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412314" RNoPart="03">
+          <Qty>3.000</Qty>
+          <QU>St</QU>
+          <Description ID="4f5c1fa9-c6f2-4295-9893-63ba42a776e0">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern und Montieren von vollautomatischen, elektronischen Gleichrichtereinheiten gemäß den Anforderungen der DIN EN ISO 12696 Abs. 6.9.</span>
+              <br/>
+              <span>Eine Gleichrichtereinheit besteht aus: Gleichrichter, Schutztrafo, Steuermodule, o. ä., Verkabelung und Schaltschrankanteil.</span>
+              <br/>
+              <span>Die vollautomatischen Gleichrichter, die zur Stromversorgung der Schutzzonen dienen, müssen folgende Eigenschaften aufweisen:</span>
+              <br/>
+              <span>- Die Gleichrichter müssen den Schutzstrombedarf der einzelnen Schutzzonen abdecken können.</span>
+              <br/>
+              <span>- Eine Kontrolle und Regulierung der Spannungen bzw. Ströme in Stufen muss möglich sein.</span>
+              <br/>
+              <span>- Die max. Gleichspannung darf 40 V nicht überschreiten.</span>
+              <br/>
+              <span>- Die Einstellungen müssen begrenzbar sein und als Konstantwerte betrieben werden können.</span>
+              <br/>
+              <span>- Die Depolarisationsmessung erfordert ein automatisches Ein- und Ausschalten des Schutzstroms.</span>
+              <br/>
+              <span>- Die Gleichrichter müssen auf Dauerbetrieb bemessen werden, im Bedarfsfall ist eine Kühlung vorzusehen.</span>
+              <br/>
+              <span>Diese Position enthält die Verdrahtungsprüfung der Gleichrichter. Die Mess- bzw. Prüforte und -ergebnisse sind zu protokollieren und im QM-Ordner abzulegen. Inkl. Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span>Die Anzahl der Schutzzonen der Stützen wurde mit  2 Schutzzonen angenommen. Auf der Bodenfläche ist eine Schutzzone vorgesehen. Die tatsächliche Anzahl kann von der Positionsmenge abweichen. Nachfolgende kleinere Gleichrichter sind heranzuziehen, wenn wirtschaftlich sinnvoll.</span>
+              <br/>
+              <span>Material:		Protector CAMUR FixVolt 3</span>
+              <br/>
+              <span>		oder gleichwertig</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Gleichrichter</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_472576" RNoPart="04">
+          <Provis>WithTotal</Provis>
+          <Qty>6.000</Qty>
+          <QU>St</QU>
+          <Description ID="f505df7c-634e-4f78-b1e0-07ac4db029af">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern und Einbau von Ringstellwiderständen zur Feineinstellung in Anlehnung an die durchzuführende Werkstattplanung.</span>
+              <br/>
+              <span>Einschließlich Montage, Verdrahtung, Eintrag in Plan/Pläne, Dokumentation, Einbau in Neben-Verteilerdosen, Klemmen, etc..</span>
+              <br/>
+              <span>Die Drahtpotentiometer sind ausschließlich in Abstimmung mit dem planenden Ingenieurbüro einzubauen.</span>
+              <br/>
+              <span>Anforderungen an das Potentiometer: Leistung mind. 5 W, Widerstand mind. 100 Ohm, max. Toleranz +/- 5%.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Produkt Hersteller und Typ: </span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Einbau von Drahtpotentiometer</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NMN -->
+         </Item>
+         <Item ID="GW_412316" RNoPart="05">
+          <Qty>70.000</Qty>
+          <QU>m</QU>
+          <Description ID="68ca97f3-8e9a-437a-ba53-28ffcfe7ed70">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Für die Reduktion des Spannungsabfall notwendiges Sense-Kabel liefern, fachgerecht verlegen und anschließen.</span>
+              <br/>
+              <span>Anforderungen an das Kabel: Zwei Leiter aus Feinlitzen, Querschnitt 2 x 0,5 mm².</span>
+              <br/>
+              <span>Kabelleitung: YSLY-JZ 2x1,5 mm², YSLY-OZ 2x1,5mm² oder gleichwertig.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotene Kabelleitung Hersteller und Typ:</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Senseleitungen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412317" RNoPart="06">
+          <Qty>310.000</Qty>
+          <QU>m</QU>
+          <Description ID="846f90ec-faaf-40ba-ba58-7092fefe2936">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Liefern und Verlegen sowie Anschließen der Zuleitungskabel, die entsprechend den jeweiligen gültigen Errichtungsvorschriften geeignet sind, vom Schaltschrank zu den einzelnen Verteilerdosen (Haupt- und Nebenverteilerdosen) für die Stromzuführung bzw. Stromableitung (Anode, Kathode und Mess-Com etc.). In diesen EP sind alle dafür erforderlichen Kabel einzurechnen. Die Farbkodierung der EN ISO 12696 ist einzuhalten.</span>
+              <br/>
+              <span>Doppelisoliertes Kupferlitzenkabel gemäß DIN EN ISO 12696</span>
+              <br/>
+              <span>Querschnitt mindestens 4 mm².</span>
+              <br/>
+              <span>Sämtliche Zuleitungen sind auf Funktion und Richtigkeit zu überprüfen. Die Leitungen müssen Schutzzonenweise beschriftet werden, um das spätere Anschließen der Steuereinheit des KKS-Systems zu ermöglichen.</span>
+              <br/>
+              <span>Inkl. Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Schutzstromführende Leitungen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412318" RNoPart="07">
+          <Qty>180.000</Qty>
+          <QU>m</QU>
+          <Description ID="80322f6e-7fb4-431f-ba8e-35cf00c4032a">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>BUS-Leitungskabel (Steuerkabel) liefern, fachgerecht verlegen und anschließen.</span>
+              <br/>
+              <span>Anforderung an die Kabelleitung: Aufbau Bus + 2 Adern zur Stromversorgung, Mantel PVC violett aus verzinnten Kupferlitzenleitern, Temperaturbereich: -40 bis + 80°C, Prüfspannung: 600 V, Nennspannung: 100 V, Isolationswiderstand der Adern zur Datenübertragung mindestens 5 GO x km, Isolationswiderstand der Adern zur Stromversorgung mindestens 20 MO x km.</span>
+              <br/>
+              <span>Adern für BUS-Signal mindestens 1 x 2 x 0,34mm², 7 Litzen, Adernfarbe weiß und braun nach DIN 47100, Schirmung verzinntes Kupferdrahtgeflecht, Deckung 85 Prozent.</span>
+              <br/>
+              <span>Adern für Stromversorgung 2 x 1,0 mm², mehradriges Kupferkabel der Klasse 5 nach VDE 0295, Nenndurchmesser 2,0 mm, Nennspannung 250 V, Farbe grün und gelb.</span>
+              <br/>
+              <span>Typ:    CAMUR IBuskabel, Protector KKS GmbH</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="63" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotene Kabelleitung Hersteller und Typ:</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>BUS-Leitungskabel</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412319" RNoPart="08">
+          <Qty>175.000</Qty>
+          <QU>m</QU>
+          <Description ID="9dbc4c89-8f4e-45bf-b2e5-863cd3160145">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern und Montieren von Kabelkanälen aus Kunststoff zur Leitungsführung. Wand und Deckenmontage, schlagfest, Unterteil mit Bodenlochung und aufsteckbarem Oberteil, halogenfrei, Kabelklemmen. Es sind die einschlägigen Richtlinien und Vorschriften einzuhalten.</span>
+              <br/>
+              <span>Die Führung und Abmessungen der Kanäle sind im Rahmen der Werkstattplanung unter Beachtung der Wirtschaftlichkeit festzulegen. Die Kabelkanäle sind an der Decke zwischen den Verteilerdosen und zum KKS-Schaltschrank hin zu verlegen.</span>
+              <br/>
+              <span>Farbe: nach Wahl des AG.</span>
+              <br/>
+              <span>Liefern und montieren bis in den Monitoringraum.</span>
+              <br/>
+              <span>Inkl. Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Material:	</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Kabelkanäle</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412320" RNoPart="09">
+          <Qty>18.000</Qty>
+          <QU>St</QU>
+          <Description ID="96677a75-9200-4469-8711-352d5a2e7edd">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Form- und Endstück für vorgenannten Leitungsführungskanal liefern und montieren.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Form- und Endstück für Kabelkanal</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412321" RNoPart="10">
+          <Qty>95.000</Qty>
+          <QU>m</QU>
+          <Description ID="f35d741e-73f4-48d3-b58a-ed2955842ad7">
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <span>Liefern und Montieren von halogenfreien Kunststoff-Schutzrohren nach EN 61386 (nicht flexibel, inkl. Befestigungselemente), für die einzelnen Zuleitungen. Die Verlegung der Schutzrohre erfolgt auf der Betonoberfläche (Stützen, Wände, Decken).</span>
+              <br/>
+              <span>Die Querschnitte der Schutzrohre müssen auf die Zuleitungskabel abgestimmt sein. Der Abstand der Befestigungsschellen des Schutzrohres soll bei vertikaler und horizontaler Verlegung 0,5 m nicht überschreiten. Es sind die einschlägigen Richtlinien und Vorschriften einzuhalten.</span>
+              <br/>
+              <span>Die Führung der Schutzrohre ist im Rahmen der Werkstattplanung festzulegen. Die Schutzrohre sollen an aufgehenden Bauteilen sowie an der Decke zur Gleichrichtereinheit verlegt werden. Die Positionierung der Schutzrohre ist so zu wählen, dass diese nicht durch anfahrende Fahrzeuge beschädigt werden können.</span>
+              <br/>
+              <span>Inkl. Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span>Farbe: nach Wahl des AG</span>
+              <br/>
+              <span/>
+             </Text>
+             <TextComplement MarkLbl="60" Kind="Bidder">
+              <ComplCaption>
+               <span>Angebotenes Produkt:</span>
+               <br/>
+               <span/>
+              </ComplCaption>
+              <ComplBody>
+               <span>&#x27;........................................&#x27;</span>
+              </ComplBody>
+              <ComplTail>
+               <span/>
+               <br/>
+               <span/>
+              </ComplTail>
+             </TextComplement>
+             <Text>
+              <span/>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Kunststoffleerrohre</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_542541" RNoPart="11">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description ID="96aa216d-3b23-43b8-8fb2-11f15833c809">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Lieferung und Einbau eines LTE Routers für den Fernzugriff. Der Router soll im Schaltschrank Platz finden. Montageleistungen der Antenne und die SIM-Karte sind über gesonderte Positionen zu kalkulieren.</span>
+              <br/>
+              <span>Inklusive Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>LTE Router und Antenne liefern und einbauen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_542542" RNoPart="12">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description ID="db5e680b-085d-43b6-aeef-8dd1a84f1dc4">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Lieferung und Einbau Außenantenne für das LTE Modem, inkl. Richtschlüssel. In diese Position sind sämtliche Leistungen zur Verlegung der Antennenleitung zwischen dem Modem und der Außenantenne vorzusehen.</span>
+              <br/>
+              <span>Inklusive Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Antennenverlängerung Modem inkl. Richtschlüssel</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_542543" RNoPart="13">
+          <Qty>5.000</Qty>
+          <QU>Jr</QU>
+          <Description ID="b0544ef0-b663-4e4d-b00f-d84a6310940e">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Liefern und Einbau einer SIM-Karte mit Datentransferoption für insgesamt 5 Jahre.</span>
+              <br/>
+              <span>Mindestvolumen benötigt: 2GB/Monat.</span>
+              <br/>
+              <span>Inklusive Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>SIM-Karte mit Datentransferoption</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="GW_469275" RNoPart="5">
+       <LblTx>
+        <span>KKS Inbetriebnahme und Überwachung</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="GW_412329" RNoPart="01">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description ID="a4d8f703-d7da-42f7-b246-ce2a11bceb1c">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Diese Position umfasst die anfängliche Stromeinspeisung der Anfangseinstellung und die anfänglichen Funktionskontrollen nach DIN EN ISO 12696 Abs. 8.3 bis 8.5.</span>
+              <br/>
+              <span>Vor der Inbetriebnahme sind sämtliche Einrichtungen und Komponenten des KKS-Systems sorgfältig zu prüfen. Diese anfängliche Funktionskontrolle muss gemäß DIN EN ISO 12696 Abs. 8.5 folgendes beinhalten:</span>
+              <br/>
+              <span>- Messung der Austrittsspannung und -stromstärke aller Bereiche des kathodischen Schutzsystems,</span>
+              <br/>
+              <span>- Messung der Ausschaltpotentiale (IR-frei) mit allen dauerhaft installierten Referenzelektroden,</span>
+              <br/>
+              <span>- Messung des Potentialabfalls, während der Gleichrichter zum kathodischen Korrosionsschutzsystem ausgeschaltet bleibt,</span>
+              <br/>
+              <span>- Messung der Stahl-Potentiale unter Schutzstrom,</span>
+              <br/>
+              <span>- Kontrolle des Funkmodems sowie der Datenfernübertragungsfunktion</span>
+              <br/>
+              <span>- Probepolarisation inkl. anschließender Depolarisationsmessung.</span>
+              <br/>
+              <span>Falls die Auswertung der Funktionskontrolle zeigt, dass die Funktion einzelner Komponenten des KKS-Systems nicht gegeben ist, muss eine entsprechende Nacharbeitung erfolgen. Diese Nacharbeitung wird nicht gesondert vergütet.</span>
+              <br/>
+              <span>Nach ein bis zwei Monaten der Anfangsspeisung des Systems ist die Funktionskontrolle gemäß DIN EN ISO 12696 Abs. 8.5 erneut durchzuführen.</span>
+              <br/>
+              <span>Ein Protokoll der Funktionskontrollen ist gemäß den Anforderungen der DIN EN ISO 12696 Abs. 8.3 bis 8.5 anzufertigen. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Inbetriebnahme</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_541985" RNoPart="02">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description ID="20ebca08-089d-4d10-b04f-7d61df9c0ea8">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Die, entsprechend vorhergehender Positionen, erfassten Daten sind zu sichten und auszuwerten. Dabei müssen die Kriterien nach DIN EN ISO 12696 Abs. 8.6 oder solche Kriterien in Betracht gezogen werden, die den besonderen Anforderungen des Bauwerks, seiner Umgebung oder neuerer Sachkenntnisse entsprechen. Diese Kriterien sind jeweils mit dem planenden Ingenieurbüro abzustimmen.</span>
+              <br/>
+              <span>Falls die Auswertung der Leistungskontrolle zeigt, dass die Schutzkriterien nicht eingehalten werden, müssen Stromanpassungen gemäß DIN EN ISO 12696 Abs. 8.7 vorgenommen werden und eine Wiederholung der Performance Kontrolle durchgeführt werden.</span>
+              <br/>
+              <span>Ein Protokoll der Performance Kontrolle ist gemäß den Anforderungen der DIN EN ISO 12696 anzufertigen. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+              <br/>
+              <span>Einschließlich aller erforderlichen Arbeiten, Geräte und Materialien.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Abnahme und Leistungskontrolle</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_541986" RNoPart="03">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description ID="78e39888-8ec8-4e92-8e2a-b2585e96d3ee">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Vergütung für einen zusätzlich erforderlichen Ortstermin, um die Funktionskontrolle und die Performance Kontrolle nach erfolgter Nachregelung durchzuführen.</span>
+              <br/>
+              <span>Die Feststellungen, Messwerte und die durchgeführten Schritte und Nachjustierungen sind zu protokollieren.</span>
+              <br/>
+              <span>Einschließlich aller erforderlichen Arbeiten, Geräte und Materialien.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Nachregelung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412331" RNoPart="04">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description ID="8455327a-3543-480a-8615-acd21c96b393">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Erstellen von Berichten über den Einbau und die Inbetriebnahme des KKS-Systems. Diese Position beinhaltet alle erforderlichen Leistungen nach DIN EN ISO 12696 Abs. 9.1 und 9.2. In diesem Bericht müssen alle durchgeführten Maßnahmen im Rahmen der KKS Installation beschrieben werden. Detaillierte Angaben zu den verwendeten Produkten und Materialien und deren Verarbeitung.</span>
+              <br/>
+              <span>Zusätzlich dazu ist eine Ausführungsdokumentation zu erstellen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Systemaufzeichnung und Dokumentation</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412332" RNoPart="05">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description ID="b757f78b-1fbf-467d-95bb-4ef55b43f4db">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Handbuch für Betrieb, Überwachung und Instandhaltung des KKS-Systems gemäß DIN EN ISO 12696 Kap. 9.3 &#x22;Bedienungs- und Wartungshandbuch&#x22;.</span>
+              <br/>
+              <span>Dieses muss gemäß DIN EN 12696, Abs. 9.3 folgendes beinhalten:</span>
+              <br/>
+              <span>- Detaillierte Systembeschreibung</span>
+              <br/>
+              <span>- Ist-Zustandszeichnungen</span>
+              <br/>
+              <span>- Details der empfohlenen Routineinstandhaltung und Inspektionsintervalle sowie Verfahrensweisen</span>
+              <br/>
+              <span>- Empfohlene Intervalle und Verfahrensweisen für zukünftige Funktionsprüfungen und Performance Kontrollen</span>
+              <br/>
+              <span>- Messformulare für jede empfohlene Instandsetzungsroutine.</span>
+              <br/>
+              <span>Die einzelnen Messprotokolle müssen übersichtlich und verständlich gestaltet werden.</span>
+              <br/>
+              <span>Herstellen eines Handbuchs für Betrieb und Instandhaltung des KKS-Systems in dreifacher Papierform sowie digital als Pdf.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Handbuch für Betrieb und Instandhaltung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412333" RNoPart="06">
+          <Qty>1.000</Qty>
+          <QU>Jr</QU>
+          <Description ID="c3b7b57b-4c33-4bed-b34c-c235b1bd5def">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Funktionsprüfung und Datenauswertung des KKS-Systems muss gemäß DIN EN ISO 12696 Kap. 10.1 &#x22;Intervalle und Verfahren&#x22; erfolgen.</span>
+              <br/>
+              <span>Zeitintervalle:</span>
+              <br/>
+              <span>10.1 Intervalle und Verfahren: alle 1 bis 3 Monate</span>
+              <br/>
+              <span>Abrechnung: Erstes Jahr nach Abnahme.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Funktionsprüfung, Datenauswertung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_541987" RNoPart="07">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description ID="85b9e87e-730b-48fc-a00c-d39d764ec21b">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Eichrichtung eines dezentralen Datensicherungssystem der Anlage mit Zugängen für Planer und Bauherrn.</span>
+              <br/>
+              <span>Hierzu bspw. Einrichtung einer Cloud, in welcher alle Messdaten der verbauten Sensoren tagesaktuell automatisiert gespeichert und veröffentlicht werden bzw. direkten Zugriff auf die Datenbank.</span>
+              <br/>
+              <span>Die Daten sollen cloudseitig auswertbare sein und in einem nutzbaren downloadbaren Format (bspw. *.xls; *.csv) vorliegen.</span>
+              <br/>
+              <span>Hier ist explizit nicht die aktive Steuerung (Wartung) der Anlage gemeint, sondern ausschließlich der Zugriff auf die Messdaten.</span>
+              <br/>
+              <span>Datenspeicherung und Zugriff über die ersten 5 Betriebsjahre der Anlage sind in diese Position einzukalkulieren.</span>
+              <br/>
+              <span>Camur Workspace oder gleichwertig.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>WEB-Zugriff auf die Messdaten der Anlage</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+         <Item ID="GW_412334" RNoPart="08">
+          <Qty>5.000</Qty>
+          <QU>Jr</QU>
+          <Description ID="30f06bf5-bbbf-4c44-8ccf-1a7099574ab0">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <span>Wartungsvertrag für Betrieb und Instandhaltung mit dem Bauherrn für die Pflege, Überprüfung, Wartung und Messung der gesamten KKS-Anlage über die Dauer von 5 Jahren (Gewährleistungszeitraum) ab Zeitpunkt der Abnahme gemäß DIN EN ISO 12696 Abs. 10.</span>
+              <br/>
+              <span>Nach erfolgreicher Inbetriebnahme und Abnahme der Anlage sind die in DIN EN ISO 12696 Abs. 10 geforderten Funktionsüberprüfungen und -überwachungen sowie die Performance Kontrolle über die Dauer von 5 Jahren eigenverantwortlich durchzuführen. Diese Position beinhaltet alle erforderlichen Leistungen gemäß DIN EN ISO 12696 Abschnitte 10.1/ 10.2 und 10.3.</span>
+              <br/>
+              <span>Bei Angebotsabgabe hat der Bieter darzulegen, welche Intervalle und Verfahren bei der Betriebs- und Instandhaltungsinspektion sowie -prüfung angewandt werden.</span>
+              <br/>
+              <span>Die Intervalle der Funktionsprüfungen und der Performance Kontrolle ergeben sich nach DIN EN ISO 12696 Abs. 10.1.</span>
+              <br/>
+              <span>Im ersten Jahr nach der Inbetriebnahme sind Funktionsprüfungen und die Performance Kontrolle mindestens jeden Monat durchzuführen.</span>
+              <br/>
+              <span>In den Folgejahren können die Abstände unter Voraussetzung zufriedenstellender Ergebnisse auf max. 6 Monate verlängert werden. Die durchgeführten Kontrollen sind durch Protokolle und Berichte gemäß DIN EN ISO 12696 Abschnitt 10 zu dokumentieren.</span>
+              <br/>
+              <span>Eine Kopie dieser Protokolle ist jeweils dem Auftraggeber zu übergeben. Nach Ablauf des Wartungsvertrag ist die Software zur Datenaufzeichnung sowie zur Steuerung des KKS-Systems kostenlos an den Bauherrn zu übergeben.</span>
+              <br/>
+              <span>Sollten elektrische Einheiten in den ersten beiden Jahren nach Beginn der Gewährleistung ausfallen, sind diese von der ausführenden Firma kostenfrei zu</span>
+              <br/>
+              <span>ersetzen.</span>
+              <br/>
+              <span>Die ausführende Firma hat eine verbindliche Preisliste für elektrische Einheiten zu erstellen, die ab dem dritten Jahr nach Abnahme gültig ist.</span>
+              <br/>
+              <span>Inkl. Geräte, Material, Transport und Leistungen.</span>
+              <br/>
+              <span> </span>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Wartungsvertrag für Betrieb und Instandhaltung KKS</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <!-- BrzPoart: NNN -->
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+   </BoQBody>
+  </BoQ>
+ </Award>
+</GAEB>

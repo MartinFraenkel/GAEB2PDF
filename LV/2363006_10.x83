@@ -1,0 +1,1131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GXML Toolbox V3.3 R20201103;  http://www.gaeb-toolbox.de/ 
+ gtcConverter.dll used version 2018.09.27  -->
+<GAEB xmlns="http://www.gaeb.de/GAEB_DA_XML/DA83/3.2">
+ <GAEBInfo>
+  <Version>3.2</Version>
+  <VersDate>2013-10</VersDate>
+  <Date>2023-02-28</Date>
+  <Time>14:22:55</Time>
+  <ProgSystem>Bau für Windows / GXML Toolbox V3.3 R20201103</ProgSystem>
+  <ProgName>Bau für Windows</ProgName>
+ </GAEBInfo>
+ <PrjInfo>
+  <NamePrj>2363006</NamePrj>
+  <LblPrj>Parkhaus Hensoldt, Ulm</LblPrj>
+  <Cur>EUR</Cur>
+  <CurLbl>Euro</CurLbl>
+  <UPFracDig>2</UPFracDig>
+ </PrjInfo>
+ <Award>
+  <DP>83</DP>
+  <AwardInfo>
+   <Cur>EUR</Cur>
+   <CurLbl>Euro</CurLbl>
+  </AwardInfo>
+  <OWN>
+   <Address>
+    <Name1>Finanzamt Ludwigsburg</Name1>
+    <Name2/>
+    <Name3/>
+    <Name4/>
+    <Street>Alt-Württemberg-Allee 40</Street>
+    <PCode>71638</PCode>
+    <City>Ludwigsburg</City>
+    <Country>DE</Country>
+    <Contact/>
+    <Phone/>
+    <Fax/>
+    <Email/>
+    <VATID/>
+   </Address>
+  </OWN>
+  <BoQ ID="BFW00000">
+   <BoQInfo>
+    <Name>2363006</Name>
+    <LblBoQ>Parkhaus Hensoldt, Ulm</LblBoQ>
+    <Date>2023-02-28</Date>
+    <OutlCompl>AllTxt</OutlCompl>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Titel</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Bereich</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Item</Type>
+     <LblBoQBkdn/>
+     <Length>4</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Index</Type>
+     <LblBoQBkdn/>
+     <Length>1</Length>
+     <Num>No</Num>
+    </BoQBkdn>
+    <NoUPComps>0</NoUPComps>
+   </BoQInfo>
+   <BoQBody>
+    <BoQCtgy RNoPart="6" ID="BFW00001">
+     <LblTx>
+      <span>&#x3c;nicht vorhanden&#x3e;</span>
+     </LblTx>
+     <BoQBody>
+      <Itemlist>
+       <Item ID="BFW00003" RNoPart="1">
+        <LumpSumItem>Yes</LumpSumItem>
+        <Qty>1.000</Qty>
+        <QU>psch</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Baustelleneinrichtung für die Errichtung eines Monitoringsystems.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Stellung des für die Planung und Installation benötigten Personals und Geräts.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">In Anlehnung an die Personenzertifizierung nach ISO 15257 soll für die Planung mind. Level 3, sowie für die Installation min. Level 2 vorgehalten werden.</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Baustelleneinrichtung Errichtung Korrosionsmonitoring</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00004" RNoPart="2">
+        <LumpSumItem>Yes</LumpSumItem>
+        <Qty>1.000</Qty>
+        <QU>Psch</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Erstellung einer Werkstattplanung bzgl. der Lage der</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Sensoren, Elektroden, Verkabelung etc.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die gesamte Werkstattplanung ist in einem</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">übersichtlichen Plan darzustellen. Die</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Elektroverkabelungspläne müssen die Positionen der</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Verteilerkästen sowie den Verlauf der Kabel zeigen.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Werkstattplanung sind der Bauleitung zwei Wochen</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">vor Beginn der Installation des Monitoring-Systems in</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">einer nachvollziehbaren, prüffähigen Form zu</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">übergeben.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Desweiteren ist dies die Grundlage einer Abschlussdokumentation der durchgeführten Arbeiten.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Alle Materialien die zum Einbau der Sensoren verwendet ewrden sind freizugeben und zu dokumentieren.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Werkstattplanungen Monitoring</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00005" RNoPart="3">
+        <LumpSumItem>Yes</LumpSumItem>
+        <Qty>1.000</Qty>
+        <QU>Psch</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">In dieser Position werden sämtliche Messungen (mit</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Ausnahme der Messungen, die in nachfolgenden Positionen</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">gesondert aufgeführt sind) erfasst, die vor, während</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">und nach den Monitoring-Installationsarbeiten in</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">ausreichender Anzahl durchgeführt werden müssen.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Hierzu zählen:</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">- Messungen zur Feinpositionierung der Sensoren</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">- Kontrolle der Bewehrungs- und Messanschlüsse</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">- Einbaukontrolle der Bezugslektroden</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">- Kontrolle der Verteilerdosen,</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">- Funktionsprüfung der einzelnen Sensoren auf plausible Werte</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">- Überprüfung aller Messleitungen,</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">  Klemmen und Anschlüsse in/und zwischen Schaltschrank</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">  und Verteilerdosen.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Messungen sind zu protokollieren und in dem QM-</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Ordner abzuheften.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Inkl. Geräte, Material, Transport und Leistungen</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Messungen sind zu protokollieren und in dem QM-</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Ordner abzuheften.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Inkl. Geräte, Material, Transport und Leistungen</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Monitoring vorbereitende und begleitende Messungen</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00006" RNoPart="4">
+        <Qty>4.000</Qty>
+        <QU>Stk</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Korrosionsmonitoring</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Herstellen eines Makrokorrosionselements an der Bestandsbewehrung, gemäß Merkblatt B12 der DG</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Durch Trennen der Verbindung zwischen Bestandsbewehrung und einem Bewehrungseisen der oberen Bewehrungslage.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Das hergestellte Element (ca. 10cm Länge) wird mit einem dauerhaften Messanschluss versehen.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Ebenfalls ist ein Messanschluss an die Bewehrung vorzusehen.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">In diese Position sind ebenfalls alle Kosten zur Führung der Sensorleitungen bis zur zugehörigen Verteilerdose einzurechnen.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">In dieser Position ist die fachgerechte Reprofilierung aller Ausbruchstellen und Kabelschlitze einzukalkulieren.</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Herstellen von Makrokorrosionselementen für</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00007" RNoPart="5">
+        <Qty>12.000</Qty>
+        <QU>Stk</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Liefern und Einbauen von dauerhaften MnO2- Bezugselektroden.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Bezugselektroden sind nach Bewehrungsortung ca. 1 cm</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">seitlich neben der Bewehrung und auf deren Tiefe einzubauen.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Der Altbeton um den Bewehrungsstahl muss erhalten bleiben.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Ankopplung muss durch einen vom Hersteller der Bezugselektrode</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">freigegebenen Mörtel erfolgen.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Anschlussleitungen der Bezugselektrode sind bis zur</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">nächstgelegenen Verteilerdose einzukalkulieren.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Das Herstellen und Verschließen des Leitungsführungs-</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Schlitzes erfolgt in einer gesonderten Position.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Typ Bezugselektrode: ERE-20, Force Technology</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Inkl. Material, Geräte und Transport</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Liefern und Einbauen von Bezugselektroden</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00008" RNoPart="6">
+        <Qty>4.000</Qty>
+        <QU>Stk</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Liefern und Einbauen von dauerhaften Multiringelektroden zur tiefengestaffelten</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Widerstandsmessung. Beim Einbau ist die Anschlussleitung unbedingt so vorzusehen,</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">dass der Sensor mit einer festzustellenden Überdeckung zur Bauteiloberfläche abschließt.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Ankopplung muss durch einen vom Hersteller der Elektrode</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">freigegebenen Mörtel erfolgen.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Anschlussleitungen der Elektrode sind bis zur nächstgelegenen</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Verteilerdose einzukalkulieren.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Das Herstellen und Verschließen des Leitungsführungs- Schlitzes erfolgt in einer gesonderten Position.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Typ Multiringelektrode: MRE, Sensortec GmbH</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Inkl. Material, Geräte und Transport</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Liefern und Einbauen von Multiringelektroden</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00009" RNoPart="7">
+        <Qty>8.000</Qty>
+        <QU>Stk</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Widerstandsmessung</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Liefern und Einbauen von 2 definierten Stücken Titanbandanode als</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">dauerhafte Elektrode zur Impedanzmessung.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Elektroden sollen von gleicher Länge (10 cm) sein und sind auf Höhe der Bewehrungslage einzubauen.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Anschlussleitungen der Elektroden sind bis zur</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">nächstgelegenen Verteilerdose einzukalkulieren.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Das Herstellen und Verschließen des Leitungsführungs-</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Schlitzes erfolgt in einer gesonderten Position.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Titanbandanoden: Titanium ASTM B 265 grade 1</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Inkl. Material, Geräte und Transport</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Liefern und Einbauen von Elektroden zur</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00010" RNoPart="8">
+        <Qty>300.000</Qty>
+        <QU>m</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">vertikal</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Liefern und Einbauen von dauerhaften MnO2- Bezugselektroden.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Bezugselektroden sind nach Bewehrungsortung ca. 1cm</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">seitlich neben der Bewehrung und auf deren Tiefe eingebaut werden.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Der Altbeton um den Bewehrungsstahl soll erhalten bleiben.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Ankopplung muss durch einen vom Hersteller der Bezugselektrode</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">freigegebenen Mörtel erfolgen.</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Herstellen und Verschließen von Leitungsschlitzen-</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00011" RNoPart="9">
+        <Qty>300.000</Qty>
+        <QU>m</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">horizontal</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">für die Verkabelungsleitungen der einzelnen Sensoren sollen</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Schlitze im Wand/Stützensockel hergestellt werden.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Bis zu einer Höhe von 0,5m, von hier aus erfolgt die Verlegung im Leerrohr.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Abmessungen betragen maximal 30x30mm [BxT]</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Es sind Besfestigungsschellen für die Einzelleitungen vorzusehen.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Ebenfalls der Verguss der Schlitze und die fachgerechte</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Herstellung der Betonoberflläche.</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Herstellen und Verschließen von Leitungsschlitzen-</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00012" RNoPart="10">
+        <LumpSumItem>Yes</LumpSumItem>
+        <Qty>1.000</Qty>
+        <QU>Psch</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Erstellung eines Ordners, indem sämtliche Messungen</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">der Vorpositionen übersichtlich protokolliert sind.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Übergabe in digitaler Version im Rahmen der Inbetriebnahme und Dokumentation</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Erstellung QM-Ordner</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00013" RNoPart="11">
+        <Qty>1.000</Qty>
+        <QU>Stk</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Liefern und Montieren eines Stahlblech- Schaltschranks,</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">inkl. der für das Monitoring benötigten Datenaufzeichnugnseinheit.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Der Schaltschrank ist nach den gängigen Regeln der Elektrotechnik</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">aufzubauen. Der Schaltschrank muss abschließbar gestaltet sein.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Bauseits erfolgt die Stellung eines 230V-AC Anschlusses.</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Schaltschrank und Datenaufzeichnungseinheit</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00014" RNoPart="12">
+        <Qty>1.000</Qty>
+        <QU>Stk</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Mobilfunk</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Für den Fernzugriff wird ein bauseitiger DSL Anschluss angestrebt.</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Sollte dieser technisch nicht möglich sein, soll über diese Position die</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Installation einer Außenantenne inkl. Leitungen und des Mobil-</span>
+            </p>
+            <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">funk Router abgedeckt werden.</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>LTE Router inkl. Außenantenne für Fernzugriff über</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00015" RNoPart="13">
+        <Qty>4.000</Qty>
+        <QU>Stk</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Liefern und Einbauen von digitalen Messwandlern.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Durch die Installation soll mittels ZRA Verfahren der Elementstrom</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">am hergestellten Makrokorrosionselement ermittelt werden.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Ebenfalls ist ein digital steuerbarer Schalter für die</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">vollautomatische Auftrennung der elektrischen Verbindung</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">vorzusehen.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Typ Elementstrommessung: Camur ZRA</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Inkl. Material, Geräte und Transport</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Auswerteelektronik Elementstrommessung</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00016" RNoPart="14">
+        <Qty>16.000</Qty>
+        <QU>Stk</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Liefern und Einbauen von digitalen Messumwandlern</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">für die Darstellungen der Potentiale gegen die Bezugseleketroden.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Je Makroelement sollen 2 Messungen durchgeführt werden.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">(Makrokelement vs. MnO2 und Bewehrung vs. MnO2)</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Potentiale sollen dauerhaft im Kurzschluss oder getrennt</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">aufgezeichnet werden können.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Typ Elementstrommessung: Camur ZRA</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Inkl. Material, Geräte und Transport</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Auswerteelektronik Potentialmessung</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00017" RNoPart="15">
+        <Qty>4.000</Qty>
+        <QU>Stk</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Liefern und Einbauen von digitalen Messumwandlern</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">für die Darstellungen Multiringelektrode</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Aufzeichnung der Impedanz zwischen 8 Edestahlringen und</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Temperatur am PT1000 Element.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Typ Multiringelektrode: Camur MRE</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Inkl. Material, Geräte und Transport</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Auswerteelektronik Multiringelektrode</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00018" RNoPart="16">
+        <Qty>8.000</Qty>
+        <QU>Stk</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Liefern und Einbauen von digitalen Messumwandlern</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">für die Darstellungen der Impedanzmessung.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Durchführung mit 120Hz bzw. 1kHz zwischen den</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">eingebauten Elektroden.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Typ Widerstandmessung: Camur ResMes</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Inkl. Material, Geräte und Transport</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Auswerteelektronik Widerstandsmessung</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00019" RNoPart="17">
+        <Qty>12.000</Qty>
+        <QU>Stk</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Liefern und Montieren von Verteilerdosen</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">für die Installation der Auswerteelektronik.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Je Messstelle soll 1 Dose verwendet werden.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Diese muss Platz für bis zu 5 Messumwandler bieten.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Die Verkabelung im inneren muss übersichtlich</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">aufgebaut sein, es sind Anschlussklemmen zu verwenden.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Einführungen zur Dose sind fachgerecht über</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Verschraubungen auszuführen.</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Installation von Verteilerdosen für Auswerteelktronik</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00020" RNoPart="18">
+        <Qty>500.000</Qty>
+        <QU>m</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Für die Verkabelung außerhalb des Betons sollen</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Kunststoff-Leerrohre verwendet werden.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Der Durchmesser ist bis 25mm zu wählen,</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">inklusive aller benötigten Befestigungselemente.</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Installation von Leerverrohrung</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00021" RNoPart="19">
+        <Qty>500.000</Qty>
+        <QU>m</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Für die Verkabelung zwischen den einzelnen</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Verteilerdosen und dem Schaltschrank muss eine</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Busleitung verlegt werden. Diese ist entsprechend den</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Elektronik M;odulen zu wählen und in den Leerrohren</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">auf kürzesten Wegen zu verlegen.</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Verlegung der Busleitung</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00022" RNoPart="20">
+        <LumpSumItem>Yes</LumpSumItem>
+        <Qty>1.000</Qty>
+        <QU>psch</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Inbetriebnahme der Monitoringanlage.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Durch diese Position soll die gesonderte Dokumentation nach Fertigstellung um ein Inbetriebnahmeprotokoll ergänzt werden.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Aus diesem muss die Funktion aller Sensoren hervorgehen. Die Parameter zum Zeitpunkt der Inbetriebnahme müssen festgehalten werden.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">In diese Position sind die Berichtserstellung an den sachkundigen Planer und Nacharbeiten einzukalkulieren.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Inbetriebnahme und Dokumentation der Monitoringanlage</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00023" RNoPart="21">
+        <Provis>WithTotal</Provis>
+        <Qty>1.000</Qty>
+        <QU>Stk</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Optionale Mobilfunk Datenkarte falls ein DSL Anschluss</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">nicht gestellt werden kann.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Datenkarte bei Zugriff über Mobilfunk pro Jahr</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00024" RNoPart="22">
+        <LumpSumItem>Yes</LumpSumItem>
+        <Qty>1.000</Qty>
+        <QU>psch</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Datenauswertung des gesamten Monitoringsystems.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Jedes Betriebsjahr wird mit einem Bericht an den sachkundigen Planer geschlossen. Ausfälle und Defekte in dieser Zeit sind durch den Unternehmer kostenfrei zu beheben.</span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;"> </span>
+            </p>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Für den sachkundigen Planer und den Auftraggeber sind darüberhinaus kostenfreie Zugänge für die Messdaten vorzusehen (Web- oder App-basiert).</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Datenauswertung in Berichtsform für 5 Jahre</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+       <Item ID="BFW00025" RNoPart="23">
+        <LumpSumItem>Yes</LumpSumItem>
+        <Qty>1.000</Qty>
+        <QU>psch</QU>
+        <Description>
+         <CompleteText>
+          <DetailTxt>
+           <Text>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span style="font-family:Arial;font-size:10pt;">Zur besseren Interpretation der durch das Monitoring ermittelten Werte, soll nach 5 jähriger Betriebszeit eine gutachterliche Stellungnahme vorgesehen werden.</span>
+            </p>
+           </Text>
+          </DetailTxt>
+          <OutlineText>
+           <OutlTxt>
+            <TextOutlTxt>
+             <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+              <span>Gutachterliche Stellungnahme nach 5 Jahren</span>
+             </p>
+            </TextOutlTxt>
+           </OutlTxt>
+          </OutlineText>
+         </CompleteText>
+        </Description>
+       </Item>
+      </Itemlist>
+     </BoQBody>
+    </BoQCtgy>
+   </BoQBody>
+  </BoQ>
+ </Award>
+</GAEB>

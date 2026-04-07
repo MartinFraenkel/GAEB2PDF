@@ -1,0 +1,3940 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GXML Toolbox V3.3 R20210630;  http://www.gaeb-toolbox.de/ 
+ gtcConverter.dll used version 2023.11.21  -->
+<GAEB xmlns="http://www.gaeb.de/GAEB_DA_XML/DA81/3.2">
+ <GAEBInfo>
+  <Version>3.2</Version>
+  <VersDate>2013-10</VersDate>
+  <Date>2024-04-29</Date>
+  <Time>18:25:32</Time>
+  <ProgSystem>/ GXML Toolbox V3.3 R20210630</ProgSystem>
+  <ProgName>iTWO_64 V12.0.618</ProgName>
+ </GAEBInfo>
+ <PrjInfo>
+  <NamePrj>2024_04_24</NamePrj>
+  <LblPrj>Lindau Lindaupark</LblPrj>
+  <Cur>EUR</Cur>
+  <CurLbl>Euro</CurLbl>
+  <AlterBidPerm>Yes</AlterBidPerm>
+ </PrjInfo>
+ <Award>
+  <DP>81</DP>
+  <AwardInfo>
+   <Cur>EUR</Cur>
+   <CurLbl>Euro</CurLbl>
+  </AwardInfo>
+  <AddText>
+   <OutlineAddText>
+    <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+     <span>Allgemeine Vorbemerkungen Projekte</span>
+    </p>
+   </OutlineAddText>
+   <DetailAddText>
+    <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+     <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Allgemeine Vorbemerkungen Projekte</span>
+    </p>
+   </DetailAddText>
+  </AddText>
+  <BoQ ID="AAAAAAAAIBECAAAA">
+   <BoQInfo>
+    <Name>01</Name>
+    <LblBoQ>KKS</LblBoQ>
+    <Date>2024-04-29</Date>
+    <OutlCompl>AllTxt</OutlCompl>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Bereich</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Abschnitt</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Item</Type>
+     <Length>4</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Index</Type>
+     <Length>1</Length>
+     <Num>No</Num>
+     <Alignment>left</Alignment>
+    </BoQBkdn>
+   </BoQInfo>
+   <BoQBody>
+    <BoQCtgy ID="AAAAAAAAIBMEBCOI" RNoPart="1">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Baustelleneinrichtung</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="AAAAAAAAIBGELCEI" RNoPart="1">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Einrichten der Baustelle</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBGEMDFA" RNoPart="10">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240305145918091000005">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustelleneinrichtung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Baustelleneinrichtung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMLAAPI" RNoPart="20">
+          <Qty>16.000</Qty>
+          <PredQty>16.000</PredQty>
+          <QU>Wo</QU>
+          <Description ID="R20240429125322663000013">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustelleneinrichtung vorhalten</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Baustelleneinrichtung vorhalten</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGGIAAA" RNoPart="30">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429125110325000008">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustellen WC</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Baustellen WC</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGGJAAA" RNoPart="40">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429125122327000009">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustromanschluss</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Baustromanschluss</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGGKAAA" RNoPart="50">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429125130133000010">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wasseranschluss</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Wasseranschluss</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMLCAAA" RNoPart="60">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429125437410000014">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wasseranschluss HDW</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Wasseranschluss HDW</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMLDGMI" RNoPart="70">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429125603733000015">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Absetzbecken für HDW-Arbeiten</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Absetzbecken für HDW-Arbeiten</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGGLAMA" RNoPart="80">
+          <Qty>1000.000</Qty>
+          <PredQty>1000.000</PredQty>
+          <QU>m2</QU>
+          <Description ID="R20240429125136918000011">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Staubschutzwand</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Staubschutzwand</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMLFBII" RNoPart="90">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429125627825000016">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beweissicherung, Fotodokumentation</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Beweissicherung, Fotodokumentation</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGGOFNI" RNoPart="100">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429125248111000012">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Fremdüberwachung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Fremdüberwachung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMLHAAA" RNoPart="110">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429125807099000017">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustelle räumen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Baustelle räumen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+    <BoQCtgy ID="AAAAAAAAIBMMAAAA" RNoPart="2">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Schutzmaßnahmen</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="AAAAAAAAIBMMBCOI" RNoPart="1">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Schutzmaßnahmen</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBMMCFAI" RNoPart="10">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429130320321000022">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Holzverschlag an TG Ein- und Ausfahrten</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Holzverschlag an TG Ein- und Ausfahrten</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMMDGHI" RNoPart="20">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429130323389000023">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schutz des TG-Einfahrtstors</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Schutz des TG-Einfahrtstors</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMMEIDI" RNoPart="30">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429130324136000024">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schutz Elektroschaltkästen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Schutz Elektroschaltkästen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMMGAAA" RNoPart="40">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429130324693000025">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schutz elektrischer Kleinteile</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Schutz elektrischer Kleinteile</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMMHAAA" RNoPart="50">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429130325019000026">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schutz Decken- und Wandleuchten</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Schutz Decken- und Wandleuchten</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMMIAAA" RNoPart="60">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429130325314000027">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schutz Rohrleitungen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Schutz Rohrleitungen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMMJAOA" RNoPart="70">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429130540432000028">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Verschluss Bodenabläufe</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Verschluss Bodenabläufe</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+    <BoQCtgy ID="AAAAAAAAIBNAAAAA" RNoPart="3">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Gerüste, Leitern, Absturzsicherung</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="AAAAAAAAIBNABCOI" RNoPart="1">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Gerüste, Leitern, Absturzsicherung</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBNACFAI" RNoPart="10">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429132128813000043">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Leitern, Arbeitsbühnen, Rollgerüste 2,5 m bis 5,5 m Arbeitshöhe</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Leitern, Arbeitsbühnen, Rollgerüste 2,5 m bis 5,5 m Arbeitshöhe</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+    <BoQCtgy ID="AAAAAAAAIBMNAAAA" RNoPart="4">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Voruntersuchungen</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="AAAAAAAAIBMNBCOI" RNoPart="1">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Voruntersuchungen Wandsockel und Umlauf Boden</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBMNCFAI" RNoPart="10">
+          <Qty>10.000</Qty>
+          <PredQty>10.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240429130733859000033">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Chloridgehalt durch die Entnahme von Bohrmehl</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Chloridgehalt durch die Entnahme von Bohrmehl</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIANKBI" RNoPart="20">
+          <Qty>5.000</Qty>
+          <PredQty>5.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240306130151657000003">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ermittlung der Karbonatisierungstiefe</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Ermittlung der Karbonatisierungstiefe</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIGLIII" RNoPart="30">
+          <Qty>25.000</Qty>
+          <PredQty>25.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305163935270000052">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kontinuitätsmessung der Bewehrung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kontinuitätsmessung der Bewehrung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIAPEKI" RNoPart="40">
+          <Qty>640.000</Qty>
+          <PredQty>640.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240305163935260000047">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Potentialfeldmessung Wandsockel und Umlauf</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Potentialfeldmessung Wandsockel und Umlauf</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIGBBAI" RNoPart="50">
+          <Qty>640.000</Qty>
+          <PredQty>640.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240305163935260000048">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Betonüberdeckungsmessung Wandsockel und Umlauf</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Betonüberdeckungsmessung Wandsockel und Umlauf</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIGEJDI" RNoPart="60">
+          <Qty>20.000</Qty>
+          <PredQty>20.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305163935270000050">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Oberflächenwiderstandsmessung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Oberflächenwiderstandsmessung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIGGEFI" RNoPart="70">
+          <Qty>640.000</Qty>
+          <PredQty>640.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240305163935270000051">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Feststellung von Kurzschlussgefahrstellen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Feststellung von Kurzschlussgefahrstellen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBMNFFCA" RNoPart="2">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Voruntersuchungen Stüzensockel</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBIEAAAA" RNoPart="10">
+          <Qty>10.000</Qty>
+          <PredQty>10.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425114727297000007">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Chloridgehalt durch die Entnahme von Bohrmehl</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Chloridgehalt durch die Entnahme von Bohrmehl</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIEBDOI" RNoPart="20">
+          <Qty>5.000</Qty>
+          <PredQty>5.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425114727303000008">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ermittlung der Karbonatisierungstiefe</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Ermittlung der Karbonatisierungstiefe</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIEPBMI" RNoPart="30">
+          <Qty>25.000</Qty>
+          <PredQty>25.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425114727313000016">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kontinuitätsmessung der Bewehrung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kontinuitätsmessung der Bewehrung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIECOLI" RNoPart="40">
+          <Qty>370.000</Qty>
+          <PredQty>370.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240425114727303000009">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Potentialfeldmessung Stützensockel und Umlauf</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Potentialfeldmessung Stützensockel und Umlauf</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIEEKOI" RNoPart="50">
+          <Qty>370.000</Qty>
+          <PredQty>370.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240425114727303000010">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Betonüberdeckung Stützensockel und Umlauf</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Betonüberdeckung Stützensockel und Umlauf</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIEIDAI" RNoPart="60">
+          <Qty>20.000</Qty>
+          <PredQty>20.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425114727303000012">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Oberflächenwiderstandsmessung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Oberflächenwiderstandsmessung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIEJOCI" RNoPart="70">
+          <Qty>370.000</Qty>
+          <PredQty>370.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240425114727313000013">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Feststellung von Kurzschlussgefahrstellen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Feststellung von Kurzschlussgefahrstellen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBMNHAAA" RNoPart="3">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Voruntersuchungen Bodenfläche</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBFMAPII" RNoPart="10">
+          <Provis>WithoutTotal</Provis>
+          <Qty>15.000</Qty>
+          <PredQty>15.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305095100386000066">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Chloridgehalt durch die Entnahme von Bohrmehl</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Chloridgehalt durch die Entnahme von Bohrmehl</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBFMCPGI" RNoPart="20">
+          <Provis>WithoutTotal</Provis>
+          <Qty>5.000</Qty>
+          <PredQty>5.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305095100428000068">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ermittlung der Karbonatisierungstiefe</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Ermittlung der Karbonatisierungstiefe</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBFMEKGI" RNoPart="30">
+          <Provis>WithoutTotal</Provis>
+          <Qty>9400.000</Qty>
+          <PredQty>9400.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240305151507516000016">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Potentialfeldmessung Bodenfläche</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Potentialfeldmessung Bodenfläche</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBFMJPCI" RNoPart="40">
+          <Provis>WithoutTotal</Provis>
+          <Qty>30.000</Qty>
+          <PredQty>30.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305095101067000095">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Oberflächenwiderstandsmessung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Oberflächenwiderstandsmessung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBFMGGLI" RNoPart="50">
+          <Provis>WithoutTotal</Provis>
+          <Qty>9400.000</Qty>
+          <PredQty>9400.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240305095101114000097">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Betonüberdeckungsmessung Bodenfläche</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Betonüberdeckungsmessung Bodenfläche</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBFMLKCI" RNoPart="60">
+          <Provis>WithoutTotal</Provis>
+          <Qty>9400.000</Qty>
+          <PredQty>9400.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240305095101091000096">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Feststellung von Kurzschlussgefahrstellen Boden</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Feststellung von Kurzschlussgefahrstellen Boden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBHMAPIA" RNoPart="70">
+          <Provis>WithoutTotal</Provis>
+          <Qty>25.000</Qty>
+          <PredQty>25.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305095101140000098">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kontinuitätsmessung der Bewehrung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kontinuitätsmessung der Bewehrung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+    <BoQCtgy ID="AAAAAAAAIBMGAAAA" RNoPart="5">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Vorbereitende Arbeiten</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="AAAAAAAAIBMGLBFI" RNoPart="1">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>HDW-/NDW-/ Feuchtstrahl-Arbeiten</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBMGMFPA" RNoPart="10">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429132832127000050">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sammeln, Aufbereiten und Entsorgen von Strahlwasser und Strahlschlamm</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Sammeln, Aufbereiten und Entsorgen von Strahlwasser und Strahlschlamm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMGOBMA" RNoPart="20">
+          <Qty>200.000</Qty>
+          <PredQty>200.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240429132846533000051">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Entfernen Fremdkörper</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Entfernen Fremdkörper</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBNEAAAA" RNoPart="30">
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240429132903457000052">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einrichtung HDWS</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Einrichtung HDWS</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBMGBCOI" RNoPart="2">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Vorbereitende Arbeiten Wandsockel und Umlauf</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBGFHAAA" RNoPart="10">
+          <Qty>610.000</Qty>
+          <PredQty>610.000</PredQty>
+          <QU>lfm</QU>
+          <Description ID="R20240425115359037000030">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Trennschnitt Asphalt</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Trennschnitt Asphalt</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGFJAAA" RNoPart="20">
+          <Qty>40.000</Qty>
+          <PredQty>40.000</PredQty>
+          <QU>to</QU>
+          <Description ID="R20240425115441962000031">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Abbrucharbeit Asphalt, T = 60 mm, B = 50 cm</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Abbrucharbeit Asphalt, T = 60 mm, B = 50 cm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMGFAAA" RNoPart="30">
+          <Qty>40.000</Qty>
+          <PredQty>40.000</PredQty>
+          <QU>to</QU>
+          <Description ID="R20240429132447330000044">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Entsorgung Asphalt</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Entsorgung Asphalt</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIGCMBI" RNoPart="40">
+          <Provis>WithoutTotal</Provis>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240305163935270000049">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Betondeckungserhöhung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Betondeckungserhöhung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBICAOMI" RNoPart="50">
+          <Qty>640.000</Qty>
+          <PredQty>640.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240305163935280000055">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Untergrundvorbereitung Wandsockel und Umlauf</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Untergrundvorbereitung Wandsockel und Umlauf</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBMGCFAI" RNoPart="3">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Vorbereitende Arbeiten Stützensockel und Umlauf</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBGFKGMI" RNoPart="10">
+          <Qty>700.000</Qty>
+          <PredQty>700.000</PredQty>
+          <QU>lfm</QU>
+          <Description ID="R20240425115754442000032">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Trennschnitt Asphalt</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Trennschnitt Asphalt</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGFMDCI" RNoPart="20">
+          <Qty>366.000</Qty>
+          <PredQty>366.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240425115754442000033">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abbrucharbeit Asphalt, T = 60 mm, B = 50 cm</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Abbrucharbeit Asphalt, T = 60 mm, B = 50 cm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMGGIEI" RNoPart="30">
+          <Qty>41.000</Qty>
+          <PredQty>41.000</PredQty>
+          <QU>to</QU>
+          <Description ID="R20240429132513221000045">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Entsorgung Asphalt</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Entsorgung Asphalt</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIEGFOI" RNoPart="40">
+          <Provis>WithoutTotal</Provis>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240425114727303000011">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Betondeckungserhöhung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Betondeckungserhöhung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIDEHAI" RNoPart="50">
+          <Qty>366.000</Qty>
+          <PredQty>366.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240425114727313000019">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Untergrundvorbereitung Stützensockel und Umlauf</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Untergrundvorbereitung Stützensockel und Umlauf</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBMGDHBI" RNoPart="4">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Vorbereitende Arbeiten Bodenfläche</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBHMGLAI" RNoPart="10">
+          <Provis>WithoutTotal</Provis>
+          <Qty>9400.000</Qty>
+          <PredQty>9400.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240305095100236000059">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abbrucharbeit Asphalt inkl. notwendiger Trennschnitte, T = 60 mm</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Abbrucharbeit Asphalt inkl. notwendiger Trennschnitte, T = 60 mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMGIDPI" RNoPart="20">
+          <Provis>WithoutTotal</Provis>
+          <Qty>1074.000</Qty>
+          <PredQty>1074.000</PredQty>
+          <QU>to</QU>
+          <Description ID="R20240429132550628000046">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Entsorgung Asphalt</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Entsorgung Asphalt</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBFMIBLI" RNoPart="30">
+          <Provis>WithoutTotal</Provis>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240305152001994000017">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Betondeckungserhöhung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Betondeckungserhöhung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBHMIGNI" RNoPart="40">
+          <Provis>WithoutTotal</Provis>
+          <Qty>9400.000</Qty>
+          <PredQty>9400.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240305095100658000078">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Untergrundvorbereitung Bodenfläche</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Untergrundvorbereitung Bodenfläche</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+    <BoQCtgy ID="AAAAAAAAIBNDAAAA" RNoPart="6">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Reprofilieren</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <Itemlist/>
+     </BoQBody>
+    </BoQCtgy>
+    <BoQCtgy ID="AAAAAAAAIBFLLOKI" RNoPart="7">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>KKS Kathodischer Korrosionsschutz</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <Remark ID="AAAAAAAAIBFLNCHI">
+       <Description ID="R20240307093738261000004">
+        <CompleteText>
+         <DetailTxt>
+          <Text>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">HInweis Kathodischer Korrosionschutz</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Für kathodischen Korrosionsschutz im Stahlbetonbau gelten neben üblichen Normen folgende spezifische Dokumente: </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">DIN EN ISO 12696 &#x22;Kathodischer Korrosionsschutz von Stahl in Beton&#x22;</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">DIN EN ISO 15257 &#x22;Kathodischer Korrosionsschutz - Qualifikationsgrade von mit kathodischen Korrosionsschutz befassten Personen - Grundlage für ein Zertifizierungverfahren&#x22;</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">TR 231 &#x22;Inbetriebnahme, Betrieb und Instandhaltung von KKS-Anlagen im Stahl- und Spannbetonbau</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Ausführende müssen hohe Qualitätsstandards erfüllen und zertifiziertes Personal für die Installation des KKS-Systems einsetzen. Die Qualifikationen Grad 2 (KKS-Techniker) und Grad 3 (KKS-Chef-Techniker) müssen nachgewiesen werden. </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <br/>
+            <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Alle KKS-Arbeiten müssen durch zertifiziertes Fachpersonal oder unter deren Anleitung gemäß DIN EN ISO 15257 durchgeführt werden.</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:14.90mm 34.90mm 54.90mm 74.90mm;">
+            <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);"> Die Wartung und Inbetriebnahme der Anlage erfordert mindestens eine mit Grad 3 zertifizierte Person.</span>
+            <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+            <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);"/>
+           </p>
+          </Text>
+         </DetailTxt>
+         <OutlineText>
+          <OutlTxt>
+           <TextOutlTxt>
+            <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+             <span>Allgemeines zum KKS-System</span>
+            </p>
+           </TextOutlTxt>
+          </OutlTxt>
+         </OutlineText>
+        </CompleteText>
+       </Description>
+      </Remark>
+      <BoQCtgy ID="AAAAAAAAIBGGGAAA" RNoPart="1">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Einrichten der Baustelle</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBGGGPNA" RNoPart="10">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429124944395000007">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">KKS spezifische Baustelleneinrichtung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>KKS spezifische Baustelleneinrichtung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBFLOCJI" RNoPart="2">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Systemlayout, QM und Prüfungen</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBGEBBEI" RNoPart="10">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240305095100873000087">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Systemlayout, Regelplanung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Systemlayout, Regelplanung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMLIGMI" RNoPart="20">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240429133141029000053">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Werksplanung, Ausführungsplanung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Werksplanung, Ausführungsplanung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGECPBI" RNoPart="30">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240305144245264000001">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baubegleitende Messungen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Baubegleitende Messungen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBFLPDKA" RNoPart="40">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240305095100987000091">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Erstellung QM-Ordner (auch digital)</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Erstellung QM-Ordner (auch digital)</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBIAKNKI" RNoPart="3">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Vorbereitende Arbeiten Wandsockel und Umlauf Boden</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBIGNECI" RNoPart="10">
+          <Qty>30.000</Qty>
+          <PredQty>30.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305163935270000053">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Herstellen der elektr. Kontinuität</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Herstellen der elektr. Kontinuität</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIGHOPI" RNoPart="20">
+          <Qty>30.000</Qty>
+          <PredQty>30.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240306144101961000007">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kleineisenteile isolieren</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kleineisenteile isolieren</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIGJLMA" RNoPart="30">
+          <Qty>30.000</Qty>
+          <PredQty>30.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240306144240013000008">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kleineisenteile entfernen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kleineisenteile entfernen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBMLLAPI" RNoPart="40">
+          <Qty>20.000</Qty>
+          <PredQty>20.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240429134202341000055">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Metallische Einbauteile einbinden</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Metallische Einbauteile einbinden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBHMEAAA" RNoPart="4">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Installationsarbeiten Bandanoden Wandsockel und Umlauf Boden</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Remark ID="AAAAAAAAIBIDHHDI">
+          <Description ID="R20240425114741055000021">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:14.90mm 34.90mm 54.90mm 74.90mm 94.80mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Außenwand</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">390</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">              </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">lfm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wand Rampe</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">              </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">70</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">               </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">lfm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Innenwände beidseitig (doppelt gezählt)</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">60</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">lfm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Innenwände einseitig</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">90</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">lfm</span>
+               <br/>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Summe</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">610</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">              </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">lfm</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:14.90mm 34.90mm 54.90mm 74.90mm 94.80mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schutzzonen</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">              </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">5</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bänder</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:14.90mm 34.90mm 54.90mm 74.90mm 94.80mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wandsockel</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">               </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">2440 m</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:14.90mm 34.90mm 54.90mm 74.90mm 94.80mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Umlauf Boden</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">             </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">1830m</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:14.90mm 34.90mm 54.90mm 74.90mm 94.80mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Summe</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">4270 m</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Beschreibung Installation</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Item ID="AAAAAAAAIBIDKBGI" RNoPart="10">
+          <Qty>15.000</Qty>
+          <PredQty>15.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425114741060000023">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kathodenanschlüsse</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kathodenanschlüsse</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIDLMDI" RNoPart="20">
+          <Qty>15.000</Qty>
+          <PredQty>15.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425114741060000024">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Pro Schutzzone 3 Refs</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Liefern und Montieren Referenzelektroden inkl. Messanschlüsse, Messmodul</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIDNLDI" RNoPart="30">
+          <Qty>3.000</Qty>
+          <PredQty>3.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425114741062000025">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von Makroelementsensoren inkl. Messanschlüsse und Messmodul</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Liefern und Montieren von Makroelementsensoren inkl. Messanschlüsse und Messmodul</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGFAAAA" RNoPart="40">
+          <Qty>4270.000</Qty>
+          <PredQty>4270.000</PredQty>
+          <QU>lfm</QU>
+          <Description ID="R20240425114741062000026">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anodenband 20 mm liefern und montieren</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Anodenband 20 mm liefern und montieren</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGFBINI" RNoPart="50">
+          <Qty>100.000</Qty>
+          <PredQty>100.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20240425114741070000027">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einbau der Primäranode</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Einbau der Primäranode</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGFDELI" RNoPart="60">
+          <Qty>100.000</Qty>
+          <PredQty>100.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425114741070000028">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anodenanschlüsse</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Anodenanschlüsse</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGFFAEA" RNoPart="70">
+          <Qty>640.000</Qty>
+          <PredQty>640.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240425114741070000029">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einbetten Wandsockel und Umlauf</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Einbetten Wandsockel und Umlauf</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBIBPAAA" RNoPart="5">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Vorbereitende Arbeiten Stützensockel KKS</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBIDAPKI" RNoPart="10">
+          <Qty>10.000</Qty>
+          <PredQty>10.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425114727313000017">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Herstellen der elektr. Kontinuität</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Herstellen der elektr. Kontinuität</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIELINI" RNoPart="20">
+          <Qty>10.000</Qty>
+          <PredQty>10.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425114727313000014">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kleineisenteile isolieren</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kleineisenteile isolieren</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIENFDA" RNoPart="30">
+          <Qty>10.000</Qty>
+          <PredQty>10.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425114727313000015">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kleineisenteile entfernen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kleineisenteile entfernen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIDCMGI" RNoPart="40">
+          <Qty>10.000</Qty>
+          <PredQty>10.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425114727313000018">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Metallische Einbauteile einbinden</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Metallische Einbauteile einbinden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBICCMDI" RNoPart="6">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Installationsarbeiten Bandanoden Stützensockel</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Remark ID="AAAAAAAAIBICDNEI">
+          <Description ID="R20240305163935280000057">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:14.90mm 34.90mm 54.90mm 74.90mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schutzzonen</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">              </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">5</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bänder</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:14.90mm 34.90mm 54.90mm 74.90mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wandsockel</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">               </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">2440 m</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:14.90mm 34.90mm 54.90mm 74.90mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Umlauf Boden</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">             </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">1830m</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:14.90mm 34.90mm 54.90mm 74.90mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Summe</span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">4270 m</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Beschreibung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Item ID="AAAAAAAAIBICEMPI" RNoPart="10">
+          <Qty>10.000</Qty>
+          <PredQty>10.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305163935280000058">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kathodenanschlüsse</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kathodenanschlüsse</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBICGGOI" RNoPart="20">
+          <Qty>15.000</Qty>
+          <PredQty>15.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305163935280000059">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren Referenzelektroden, Messanschlüsse, Messmodul</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Liefern und Montieren Referenzelektroden, Messanschlüsse, Messmodul</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBICIFNI" RNoPart="30">
+          <Qty>3.000</Qty>
+          <PredQty>3.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305163935280000060">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von Makroelementsensoren inkl Messmodul</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Liefern und Montieren von Makroelementsensoren inkl Messmodul</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBICKGDI" RNoPart="40">
+          <Qty>1300.000</Qty>
+          <PredQty>1300.000</PredQty>
+          <QU>lfm</QU>
+          <Description ID="R20240305163935290000061">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anodenband 20 mm liefern und montieren</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Anodenband 20 mm liefern und montieren</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBICMDBI" RNoPart="50">
+          <Qty>200.000</Qty>
+          <PredQty>200.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20240305163935290000062">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einbau der Primäranode</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Einbau der Primäranode</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBICNPEI" RNoPart="60">
+          <Qty>200.000</Qty>
+          <PredQty>200.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305163935290000064">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anodenanschlüsse</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Anodenanschlüsse</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBHODBBI" RNoPart="70">
+          <Qty>370.000</Qty>
+          <PredQty>370.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240305163935300000066">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einbetten Stützensockel und Umlauf Boden</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Einbetten Stützensockel und Umlauf Boden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBGEOCAA" RNoPart="7">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Vorbereitende Arbeiten Bodenfläche präventiv KKS</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBFMNFDA" RNoPart="10">
+          <Provis>WithoutTotal</Provis>
+          <Qty>90.000</Qty>
+          <PredQty>90.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240306143359568000005">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kleineisenteile isolieren</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kleineisenteile isolieren</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBFMPBMI" RNoPart="20">
+          <Provis>WithoutTotal</Provis>
+          <Qty>90.000</Qty>
+          <PredQty>90.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240306143410484000006">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kleineisenteile entfernen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kleineisenteile entfernen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBHMCLII" RNoPart="30">
+          <Provis>WithoutTotal</Provis>
+          <Qty>10.000</Qty>
+          <PredQty>10.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305154500410000018">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Herstellen der elektr. Kontinuität</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Herstellen der elektr. Kontinuität</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBHMEPNI" RNoPart="40">
+          <Provis>WithoutTotal</Provis>
+          <Qty>30.000</Qty>
+          <PredQty>30.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305154541934000019">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Metallische Einbauteile einbinden</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Metallische Einbauteile einbinden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBHMKDHI" RNoPart="8">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Installationsarbeiten Bodenfläche</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Remark ID="AAAAAAAAIBHMLEIA">
+          <Description ID="R20240305162442787000036">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beschreibung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Beschreibung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Item ID="AAAAAAAAIBHMMDMI" RNoPart="10">
+          <Provis>WithoutTotal</Provis>
+          <Qty>32.000</Qty>
+          <PredQty>32.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305095101394000110">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kathodenanschlüsse</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kathodenanschlüsse</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBHMOAOI" RNoPart="20">
+          <Provis>WithoutTotal</Provis>
+          <Qty>96.000</Qty>
+          <PredQty>96.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305161512421000032">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren Referenzelektroden, Messanschlüsse, Messmodul</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Liefern und Montieren Referenzelektroden, Messanschlüsse, Messmodul</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIAAAAA" RNoPart="30">
+          <Provis>WithoutTotal</Provis>
+          <Qty>16.000</Qty>
+          <PredQty>16.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305161532362000033">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von Makroelementsensoren inkl Messmodul</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Liefern und Montieren von Makroelementsensoren inkl Messmodul</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIBNAAA" RNoPart="40">
+          <Provis>WithoutTotal</Provis>
+          <Qty>9400.000</Qty>
+          <PredQty>9400.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240425082328911000005">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Titannetz CNT15 liefern und montieren</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Titannetz CNT15 liefern und montieren</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIADNAI" RNoPart="50">
+          <Provis>WithoutTotal</Provis>
+          <Qty>1200.000</Qty>
+          <PredQty>1200.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20240305095101346000108">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einbau der Primäranode</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Einbau der Primäranode</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIAFJEI" RNoPart="60">
+          <Provis>WithoutTotal</Provis>
+          <Qty>192.000</Qty>
+          <PredQty>192.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305095101370000109">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anodenanschlüsse</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Anodenanschlüsse</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIAHEMI" RNoPart="70">
+          <Provis>WithoutTotal</Provis>
+          <Qty>9400.000</Qty>
+          <PredQty>9400.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20240305095101418000111">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einbetten</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Einbetten</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBHOJMPI" RNoPart="9">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Elektrotechnik</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Remark ID="AAAAAAAAIBHOKOAI">
+          <Description ID="R20240305171555309000069">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Alle Kathodischen Korrosionsschutz (KKS)-Systeme, die den Mindeststandards der DIN EN ISO 12696 und den spezifischen Anforderungen der Regelplanung gerecht werden, sind zugelassen. Bieter sind aufgefordert, ihre Erfüllung dieser Standards durch Vorlage von Produktdatenblättern für das vorgeschlagene KKS-System und dessen Komponenten schon während der Angebotsphase zu belegen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Beschreibung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Item ID="AAAAAAAAIBGFOAAA" RNoPart="10">
+          <Qty>50.000</Qty>
+          <PredQty>50.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425121003060000034">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Regelbare Schutzstromeinspeisung Wände (pro Kanal)</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Regelbare Schutzstromeinspeisung Wände (pro Kanal)</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBHOLNDI" RNoPart="20">
+          <Qty>100.000</Qty>
+          <PredQty>100.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305171316256000068">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Regelbare Schutzstromeinspeisung Stützen (pro Kanal)</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Regelbare Schutzstromeinspeisung Stützen (pro Kanal)</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBHONLNI" RNoPart="30">
+          <Provis>WithoutTotal</Provis>
+          <Qty>96.000</Qty>
+          <PredQty>96.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240307090747983000001">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Spezifikation wie Vorposition. Ergänzende Schutzstromeinspeisungen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Regelbare Schutzstromeinspeisung Boden (pro Kanal)</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBFNBAAA" RNoPart="40">
+          <Qty>30.000</Qty>
+          <PredQty>30.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425123435520000036">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von Verteilerdosen für Wände</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Liefern und Montieren von Verteilerdosen für Wände</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBHOPFMI" RNoPart="50">
+          <Qty>100.000</Qty>
+          <PredQty>100.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240306144408227000009">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von Verteilerdosen für Stützen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Liefern und Montieren von Verteilerdosen für Stützen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBFNCAAA" RNoPart="60">
+          <Provis>WithoutTotal</Provis>
+          <Qty>32.000</Qty>
+          <PredQty>32.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240425123436475000037">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von Verteilerdosen für Boden</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Liefern und Montieren von Verteilerdosen für Boden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGDBBJI" RNoPart="70">
+          <ALNGroupNo>-1</ALNGroupNo>
+          <ALNSerNo>0</ALNSerNo>
+          <Qty>900.000</Qty>
+          <PredQty>900.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20240305095102058000142">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bus- Leitung V1</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Bus- Leitung V1</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGDELDI" RNoPart="80">
+          <ALNGroupNo>-1</ALNGroupNo>
+          <ALNSerNo>0</ALNSerNo>
+          <Qty>900.000</Qty>
+          <PredQty>900.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20240305095102129000144">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Elektroinstallationsrohr Bus 25mm V1</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Elektroinstallationsrohr Bus 25mm V1</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGDGHPI" RNoPart="90">
+          <ALNGroupNo>-1</ALNGroupNo>
+          <ALNSerNo>0</ALNSerNo>
+          <Qty>400.000</Qty>
+          <PredQty>400.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20240305173232340000070">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Elektroinstallationsrohr aufgehende Bauteile 32mm V1</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Elektroinstallationsrohr aufgehende Bauteile 32mm V1</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBFNGAAA" RNoPart="100">
+          <ALNGroupNo>-1</ALNGroupNo>
+          <ALNSerNo>-1</ALNSerNo>
+          <Qty>350.000</Qty>
+          <PredQty>350.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20240425124716924000039">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Bus- Leitung V2</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Bus- Leitung V2</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIDFJGA" RNoPart="110">
+          <ALNGroupNo>-1</ALNGroupNo>
+          <ALNSerNo>-1</ALNSerNo>
+          <Qty>350.000</Qty>
+          <PredQty>350.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20240425124717742000040">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Elektroinstallationsrohr Bus 25mm V2</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Elektroinstallationsrohr Bus 25mm V2</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBFNIAMA" RNoPart="120">
+          <ALNGroupNo>-1</ALNGroupNo>
+          <ALNSerNo>-1</ALNSerNo>
+          <Qty>1150.000</Qty>
+          <PredQty>1150.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20240425124718393000041">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Elektroinstallationsrohr 32mm V2</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Elektroinstallationsrohr 32mm V2</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBFNLAAA" RNoPart="130">
+          <ALNGroupNo>-1</ALNGroupNo>
+          <ALNSerNo>-1</ALNSerNo>
+          <Qty>3200.000</Qty>
+          <PredQty>3200.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20240425124920260000042">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Kabel 1 x 4,0mm^2 V2</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kabel 1 x 4,0mm^2 V2</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBFNMAAA" RNoPart="140">
+          <Provis>WithoutTotal</Provis>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20240425124947477000043">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Kabel 1 x 4,0mm^2</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kabel 1 x 4,0mm^2</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGDCOGI" RNoPart="150">
+          <Provis>WithoutTotal</Provis>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20240307141554098000005">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kabel doppeltisoliert 1 x 4,0mm^2</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kabel doppeltisoliert 1 x 4,0mm^2</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGDIFBA" RNoPart="160">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240305095102152000145">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Datenaufzeichnungssystem</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Datenaufzeichnungssystem</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGDKCHI" RNoPart="170">
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305095102236000148">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schaltschrank</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Schaltschrank</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBGDLOLI" RNoPart="180">
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>Stk</QU>
+          <Description ID="R20240305095102292000150">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">LTE-Router mit Aussenantenne</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>LTE-Router mit Aussenantenne</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBGDNNEI" RNoPart="10">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Inbetriebnahme und Überwachung</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBGDOOFI" RNoPart="10">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240305095102319000152">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inbetriebnahme und Funktionskontrolle</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Inbetriebnahme und Funktionskontrolle</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBHNALPI" RNoPart="20">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240305095102353000153">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abnahme und Leistungskontrolle</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Abnahme und Leistungskontrolle</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBHNECOI" RNoPart="30">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240305095102403000155">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Systemaufzeichnungen und Dokumentation</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Systemaufzeichnungen und Dokumentation</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBHNFNJI" RNoPart="40">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20240305095102422000156">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Handbuch für Betrieb, Überwachung und Instandhaltung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Handbuch für Betrieb, Überwachung und Instandhaltung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBHNJHGI" RNoPart="11">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Wartungsvertrag</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBHNKIBA" RNoPart="10">
+          <Qty>5.000</Qty>
+          <PredQty>5.000</PredQty>
+          <QU>Jahr</QU>
+          <Description ID="R20240305095102473000159">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wartungsvertrag für Betrieb und Instandhaltung KKS</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Wartungsvertrag für Betrieb und Instandhaltung KKS</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBHNMGEI" RNoPart="20">
+          <Qty>5.000</Qty>
+          <PredQty>5.000</PredQty>
+          <QU>Jahr</QU>
+          <Description ID="R20240305095102507000160">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Liefern und Vorhalten einer SIM-Karte zur Datenübertragung inkl. Gebühren.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>SIM-Karte</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+    <BoQCtgy ID="AAAAAAAAIBNGAAAA" RNoPart="8">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Beschichtung</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="AAAAAAAAIBNGBCOI" RNoPart="1">
+       <LblTx/>
+       <BoQBody>
+        <Itemlist/>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+    <BoQCtgy ID="AAAAAAAAIBNHAAAA" RNoPart="9">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Asphalt einbauen</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <Itemlist/>
+     </BoQBody>
+    </BoQCtgy>
+    <BoQCtgy ID="AAAAAAAAIBNIAAAA" RNoPart="10">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Regiearbeiten</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="AAAAAAAAIBNIBCOI" RNoPart="1">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Regiearbeiten konv</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBNIDHBI" RNoPart="10">
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>h</QU>
+          <Description ID="R20240429152938910000063">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stundensatz Mittellohn</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Stundensatz Mittellohn</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBNIFAAA" RNoPart="20">
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>h</QU>
+          <Description ID="R20240429153002421000064">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kompressor</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kompressor</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBNIGAAA" RNoPart="30">
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>h</QU>
+          <Description ID="R20240429153010197000065">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kleingeräte</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kleingeräte</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBNIHAAA" RNoPart="40">
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>h</QU>
+          <Description ID="R20240429153019175000066">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kleintransporter</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kleintransporter</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBHNOBDA" RNoPart="12">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Regiearbeiten KKS</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBIBBFCI" RNoPart="10">
+          <Provis>WithoutTotal</Provis>
+          <Qty>5.000</Qty>
+          <PredQty>5.000</PredQty>
+          <QU>Std</QU>
+          <Description ID="R20240305150052633000006">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Regiearbeiten KKS Spezialist Grad 1</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Regiearbeiten KKS Spezialist Grad 1</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIBCOEI" RNoPart="20">
+          <Provis>WithoutTotal</Provis>
+          <Qty>5.000</Qty>
+          <PredQty>5.000</PredQty>
+          <QU>Std</QU>
+          <Description ID="R20240305150115250000007">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Regiearbeiten KKS Spezialist Grad 2</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Regiearbeiten KKS Spezialist Grad 2</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIBEIDI" RNoPart="30">
+          <Provis>WithoutTotal</Provis>
+          <Qty>5.000</Qty>
+          <PredQty>5.000</PredQty>
+          <QU>Std</QU>
+          <Description ID="R20240305150121649000008">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Regiearbeiten KKS Spezialist Grad 3</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Regiearbeiten KKS Spezialist Grad 3</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBIBGBOI" RNoPart="40">
+          <Provis>WithoutTotal</Provis>
+          <Qty>5.000</Qty>
+          <PredQty>5.000</PredQty>
+          <QU>Std</QU>
+          <Description ID="R20240305150126210000009">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial Narrow;font-size:10pt;Color:rgb(0,0,0);">Regiearbeiten KKS Spezialist Grad 4</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Regiearbeiten KKS Spezialist Grad 4</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+   </BoQBody>
+  </BoQ>
+ </Award>
+</GAEB>

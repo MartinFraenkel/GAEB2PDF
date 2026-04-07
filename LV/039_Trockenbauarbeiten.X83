@@ -1,0 +1,1354 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GXML Toolbox V3.2 R20170508;  http://www.gaeb-toolbox.de/ 
+ gtcConverter.dll used version 2017.07.18  -->
+<GAEB xmlns="http://www.gaeb.de/GAEB_DA_XML/200407">
+ <GAEBInfo>
+  <Version>3.1</Version>
+  <VersDate>2009-12</VersDate>
+  <Date>2025-07-21</Date>
+  <Time>13:25:16</Time>
+  <ProgSystem>/ GXML Toolbox V3.2 R20170508</ProgSystem>
+  <ProgName>iTWO_64 V7.0.767</ProgName>
+ </GAEBInfo>
+ <PrjInfo>
+  <NamePrj>00000464</NamePrj>
+  <LblPrj>Stgt., Esslinger Str. 1/1 +1, Sanierung Bestands-Parktasche</LblPrj>
+  <Cur>EUR</Cur>
+  <CurLbl>Euro</CurLbl>
+  <AlterBidPerm>Yes</AlterBidPerm>
+ </PrjInfo>
+ <Award>
+  <DP>83</DP>
+  <AwardInfo>
+   <Cur>EUR</Cur>
+   <CurLbl>Euro</CurLbl>
+  </AwardInfo>
+  <OWN>
+   <Address>
+    <Name1>Projekt- und Baumanagement</Name1>
+    <Name2>Heinrich Schmid GmbH &#x26; Co. KG</Name2>
+    <Street>Siemensstraße 20</Street>
+    <PCode>72766</PCode>
+    <City>Reutlingen</City>
+    <Contact>Anne Schreckenbach</Contact>
+    <Phone>+49 7121 326-153</Phone>
+    <Email>a_schreckenbach@heinrich-schmid.de</Email>
+   </Address>
+  </OWN>
+  <BoQ ID="AAAAAAAAIBIMAAAA">
+   <BoQInfo>
+    <Name>039</Name>
+    <LblBoQ>Trockenbauarbeiten</LblBoQ>
+    <Date>2025-07-21</Date>
+    <OutlCompl>AllTxt</OutlCompl>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Bereich</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Abschnitt</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Item</Type>
+     <Length>4</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Index</Type>
+     <Length>1</Length>
+     <Num>No</Num>
+     <Alignment>left</Alignment>
+    </BoQBkdn>
+   </BoQInfo>
+   <BoQBody>
+    <BoQCtgy ID="AAAAAAAAICAKAAAA" RNoPart="1">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Baustelleneinrichtung/Vorbereitende</span>
+       <br/>
+       <span>Maßnahmen</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="AAAAAAAAICAKANKA" RNoPart="1">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Baustelleneinrichtung/Vorbereitende</span>
+         <br/>
+         <span>Maßnahmen</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Remark ID="AAAAAAAAICAKBLKI">
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beschreibung der Baustelleneinrichtung und Schnittstelle zum AN Logistik </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">(© Genkel Achitekten) </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">1.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Schnittstelle zum AN Logistik</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">1.1</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Grundsätzlich wird die </span>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(4,12,40);">allgemeine Baustelleneinrichtung</span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);"> und Logistik durch einen separaten </span>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(4,12,40);">AN Baulogistik</span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);"> erstellt und allen beteiligten Firmen zur Verfügung gestellt.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Die anteiligen Kosten des AN sind den Vertragsunterlagen zu entnehmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Dies betrifft, einschließlich Vorhaltung und Instandsetzung:</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(4,12,40);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Bauzaun</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Bauschild</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Sanitärcontainer</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Bauwasser + Baustrom</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Containeranlagen Objektüberwachung, Fachingenieure + AG</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Verkehrssicherungen entlang des Gebäudes</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Verkehrssicherung innerhalb der Baustelle, Verkehrsschilder, Warnschilder, etc.</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Zugangskontrollen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Vorbereitung Baustelleneinrichtungsflächen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">allgemeine Baubeleuchtung</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Baustraßen innerhalb der Baustelleneinrichtungsflächen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Winterdienst, Schneeräumung der Baustelle</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Wasserräumung auf der Baustelle - Pumpen (nicht Tagwaser dies ist Leistung des AN Rohbau - siehe Leistungsposition)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Säuberung der Baustelle</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Straßenreinigungsarbeiten mit Kehrwagen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Sicherheitsausstattung 1. Hilfe-Punkt</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Feuerlöscher mit Kennzeichnung nach ASR A1.3</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Abdeckung o.ä. für SiGeKo Plan und Hinweise</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">1.2. Bauwasser und Baustrom</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(4,12,40);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Vom AN Baulogistik werden die Hauptanschlüsse für Baustrom und Bauwasser eingerichtet.</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Alle weiteren Unterverteiler und für Bauwasser und Baustrom werden vom AN Baulogistik eingerichtet und vorgehalten.</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">1.3. Hebezeug / Aufzug</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">siehe Baulogistikunterlagen - Bauaufzug</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Bauaufzug Gebäude:</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(4,12,40);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Tragfähigkeit (Material): 2000kg</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Tragfähigkeit (Personen): 7</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Hubgeschwindigkeit: 12m/min / 24m/min</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Bühnengröße: 1.45m x 3.3m x 1.1m / 1.8m</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Etageneinrichtung:</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Absturz- und Übergangssicherung,</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Etagensicherungstüren als Haltestellentore</span>
+                <br/>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">1.4 Containervermietungskonzept</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(4,12,40);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Containeranlagen für die ausführenden Firmen werden vom AN Baulogistik auf der Baustelle vorgehalten und sind vom AN eigenverantwortlich bei der Baulogistik anzumieten.</span>
+                <br/>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(4,12,40);">Mietpreise - siehe Anlage Containervermietungskonzept - Baulogistik</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">1.5 Müllentsorgung</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(4,12,40);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Vom AN Baulogistik werden Schuttcontainer auf der Baustelle vorgehalten.</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Der anfallende Müll ist vom AN zu den Containern zu bringen und in Abstimmung mit dem AN Baulogistik zu entsorgen / zu sortieren.</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Die Entsorgungsgebühren werden direkt zwischen dem AN und dem AN Baulogistik abgerechnet.</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(4,12,40);">Gebühren - siehe Anlage Entsorgungsgebühren - Baulogistik</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>HINWEISE BE + SCHNITTSTELLE BAULOGISTIK</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Remark ID="AAAAAAAAICAKDAAA">
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">1.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustelleneinrichtung AN</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Folgende Leistungsumfänge sind in die nachfolgenden Leistungsposition Baustelleneinrichtung, bzw. in den Angebotspreis einzurechnen:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Auf- und Abbau der allgemeinen Baustelleneinrichtung für die eigenen Leistungen innerhalb der Baustelleneinrichtungsfläche des AG und der vorgegebenen Ausführungsfristen, bzw. für die Dauer der eigenen Leistung</span>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">, </span>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">vorhalten und unterhalten inkl. erforderlicher Umbauten, Reinigung und Wartung.</span>
+                <br/>
+                <br/>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Hier zu erfassen:</span>
+                <br/>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Komplette Baustelleneinrichtung für alle im LV erfassten Arbeiten / Titel.</span>
+                <br/>
+                <br/>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">AUF GRUNDLAGE DER VORBESCHRIEBENEN SCHNITTSTELLE ZUR BAULOGISTIK.</span>
+                <br/>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Einzelabläufe und die Geräteeinsätze (Anzahl und Auswahl der Geräte) sind auf die örtlichen Gegebenheiten und Ausführungstermine eigenverantwortlich zu ermitteln.</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Die allgemeine Baustelleneinrichtung des AN </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">besteht aus allen zur ordnungsgemäßen Durchführung der nachfolgend beschriebenen Arbeiten erforderlichen Leistungsumfänge, insbesondere:</span>
+               <br/>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Hebe- und Transportvorrichtungen, Kräne, Autokran, Hubsteiger aller Art</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">leichtes und schweres Gerät</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Maschinen aller Art</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Messgeräte aller Art</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schranken, Zäune und Absperrungen zur Abtrennung der Gefahrenbereiche während der Durchführung eigener Arbeiten.</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Tagesunterkünfte, Büroräume, Lagerräume, Werkstatt, Magazin, Unterstelleinrichtung für die eigene Nutzung:</span>
+                <br/>
+                <br/>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">HINWEIS ZUR KALKULATION</span>
+                <br/>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Wie vor beschrieben:</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vom AN Baulogistik wird eine Containeranlage erstellt, Container &#x22;Büroräume, Lagerräume, Werkstatt, Magazin, Unterstelleinrichtung, etc.&#x22; sind vom AN Baulogistik anzumieten - siehe vorherigen Punkt </span>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">1.4 Containervermietungskonzept</span>
+                <br/>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustellenabfälle:</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN schuldet das tägliche Einsammeln von Rest- und Verpackungsmaterial und sonstiger durch seine Leistung anfallender Bauabfälle samt der fachgerechten Entsorgung, bzw. Transport zu den Entsorgungscontainern des AN Baulogistik.</span>
+                <br/>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustellenabfälle:</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Brennbare Baustellenabfälle (z.B.: Holz, Pappe, Verpackungsmaterialien) sind täglich aus der Baustelle zu entfernen und zu den Entsorgungscontainern des AN Baulogistik zu transportieren und dort zu entsorgen.</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abrechnung: siehe vorgestellten HINWEIS BE + SCHNITTSTELLE BAULOGISTIK, Punkt </span>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">1.5 Müllentsorgung</span>
+                <br/>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Auf- und Abbau der Baustelleneinrichtung entsprechend dem Baufortschritt / Festlegungen der Bauzeitenplanung</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Anspruch auf uneingeschränkte Nutzung der Baustelleneinrichtungsflächen und -komponenten besteht nicht - siehe Baustellenlogistikkonzept.</span>
+                <br/>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Baustelleneinrichtungsfläche (verfügbar für alle Baubeteiligten) ist der Anlage Baustelleneinrichtungsplanung / BE-Planung / Baulogistikplan zu entnehmen.</span>
+                <br/>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ausführung der Baustelleneinrichtung entsprechend der Verkehrssicherungspflicht und den Unfallverhütungsvorschriften, wie ausreichende Beleuchtung auf der Baustelle gemäß BGG,</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Arbeitsschutz bei Schadstoffemissionen</span>
+                <br/>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">HINWEIS: </span>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die allgemeine Baustellenbeleuchtung wird vom AN Baulogistik ausgeführt und vorgehalten.</span>
+                <br/>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle im LV nicht näher benannten Einrichtungen, die aber zur kompletten Baustelleneinrichtung gehören sind in die nachfolgende Pauschale der Baustelleneinrichtung mit einzurechnen, wie:</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN hat Arbeits- und Aufenthaltsbereiche, Zwischen- und bei Bedarf Gefahrstofflager einzurichten.</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle Antragstellungen einschl. der entstehenden Gebühren, Kosten aus Auflagen, Miete etc.</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vom Auftraggeber zur Verfügung gestellte Lager- und Arbeitsflächen sind nach Räumung wieder in den früheren Zustand zu versetzen, soweit es die spätere Verwendung erfordert.</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Spritzen bei Staubentwicklung, verursacht durch den Baustellenbetrieb des AN</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Spritzschutz der öffentlichen Verkehrsflächen und Fassadenschutz angrenzender Gebäude vor Beschädigung und Verunreinigung durch den Baubetrieb. Bei eventuellen Beschädigungen Wiederherstellung durch den AN wie vorher.</span>
+                <br/>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">In die Einheitspreise sind Winter bedingte Maßnahmen an Maschinen und Geräten für deren Einsatz (z. B. Anwärmen, Warmlaufen, zusätzliche Schmierung, Abdeckung) sowie das Beseitigen von Schäden an Maschinen und Geräten infolge Frosteinwirkung einzurechnen.</span>
+                <br/>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Befahrbarkeit Grundstück:</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Befahrbarkeit siehe Baustelleneinrichtungsplan / Baustellenlogistikplan.</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">2.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Genehmigungen:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Baustelleneinrichtung muss den behördlichen und bauberufsgenossenschaftlichen Bestimmungen und Vorschriften inkl. der UVV entsprechen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle im LV aufgeführten Einrichtungen sind zu stellen, für die Dauer der Bauzeit vorzuhalten und nach Abschluss aller Bauarbeiten wieder zu beseitigen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">3.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustellensicherung</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die allgemeine Baustellensicherung erfolgt durch den AN Baulogistik, jedoch:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN ist für die Baustellensicherung, Verkehrssicherungspflicht in seinen Arbeitsbereichen verantwortlich und hat dies mit dem AN Baulogistik abzustimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Dies gilt auch für die in der Baustelleneinrichtung erfassten Sicherungsmaßnahmen innerhalb des Gebäudes, wie Absturzsicherungen an Treppen, Deckenkanten, usw.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">4.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Baustrom / Bauwasser</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">wie vor beschrieben:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vom</span>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);"> AN Baulogistik</span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);"> werden die Hauptanschlüsse für Baustrom und Bauwasser und Unterverteiler eingerichtet.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Als Nebenleistung in die Baustelleneinrichtung des AN sind einzukalkulieren:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Zusätzliche Unterverteiler, Kabeltrommeln, Wasserleitungen, etc., die der AN zur Erbringung der angebotenen Leistungen benötigt, sind vom AN bereit zu stellen und entsprechend einzukalkulieren.</span>
+                <br/>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">6.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Gerüste</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle erforderlichen Gerüstarbeiten für die im Leistungsverzeichnis erfassten Arbeiten sind in die nachfolgende Leistungsposition &#x22;Gerüste&#x22; einzukalkulieren</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">siehe ATV und PROJEKTBEZOGENE HINWEISE - bauseitig gelieferte Gerüste.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">ZUR KALKULATION:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">hier aus ATV 0.2.7</span>
+               <br/>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Fassaden - Gerüst Baukörper B - Parkwürfel, Dachgarten, Baukörper C:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Es ist vorgesehen, dass ein Fassadengerüst gestellt wird.</span>
+               <br/>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Im Bereich der Auskragung zur B14 wird das Gerüst an den Decken der Auskragung befestigt, so dass ein Unterfahren der Auskragung möglich ist.</span>
+               <br/>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Diese Leistung wird durch den AN Gerüstbau ausgeführt.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">7.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stillstandszeiten</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stillstandszeiten für Maschinen und Geräte werden nicht besonders vergütet und sind in den Angebotspreis einzukalkulieren.</span>
+               <br/>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">8.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abrechnung Baustelleneinrichtung</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Verrechnung der Baustelleneinrichtung erfolgt im</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Rahmen der Abschlagszahlungen in Höhe des prozentualen</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anteils zur gesamten Vertragssumme.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Weitere Besonderen Angaben (BA) zur Baustelleneinrichtung AN:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 1. Bauzaun</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ein das Gelände umschliessender Bauzaun mit Zufahrtstoren ist bauseits vorhanden. Änderungen der Bauzäune, die für die Durchführung der eigenen Leistungen des Bieters / AN erforderlich sind, sind in die Angebotskosten einzurechnen. Die Bauzäune sind anschließend in den Ausgangszustand zu</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">versetzen.</span>
+               <br/>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Eine Abstimmung mit dem AN Baulogistik ist vor Ausführung dieser Leistung unbedingt erforderlich.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 2. Zugangskontrolle</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Zugang auf die Baustelle erfolgt kontrolliert über eine Pforte - </span>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Leistung AN Baulogistik</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Aufwendungen, wie Einweisung des Personals, Ausweisausstellungen, usw. hierfür sind in den Angebotspreis einzukalkulieren.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 3. SIGE-Koordinator und Koordinator nach BGR 128</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Bauherr überträgt einem externen SiGe-Koordinator die Koordination nach der Verordnung über Sicherheit und Gesundheitsschutz auf Baustellen (BaustellV) sowohl für die Planung der Ausführung (Planungs-Koordinator) als auch für die Ausführungsphase (Ausführungs- Koordinator).</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Arbeit des SiGe-Koordinators und des Koordinators nach BGR128 entbindet den AN nicht, seinen arbeitsschutzrechtlichen Verpflichtungen nachzukommen (z.B. Beachtung u. a. des Arbeitsschutzgesetzes, der PSA-Benutzungsverordnung, der Arbeitsmittel- Benutzungsverordnung, der Lastenhandhabungs-Verordnung, der Arbeitsstätten-Verordnung mit zugehörigen Arbeitsstätten-Richtlinien, etc.). Sämtliche Unfallverhütungsvorschriften sind zu beachten.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die sicherheitstechnischen Forderungen des SiGe-Plans und ggf. der Baustellenordnung sind einzuhalten. Insbesondere auf die Pflichterfüllung des AN nach § 5, BaustellV wird hingewiesen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN wird auf seine Verpflichtung hingewiesen, die nach § 5, Arbeitsschutzgesetz zu erarbeitende Gefährdungsanalyse eigenverantwortlich auszuarbeiten und auf Verlangen vorzuzeigen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN hat die nach BGV A5 (vormals VBG 109 &#x22;Erste Hilfe&#x22;) notwendigen, entsprechend ausgebildeten Ersthelfer zu benennen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bereitstellungsflächen für Gefahrstoffe müssen verschließbar, belüftet und beschildert sein:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x22;Rauchen, Feuer, Offenes Licht verboten&#x22;. Die Lagerung von Gefahrstoffen in Bürocontainern und Tagesunterkünften ist nicht gestattet. Bei Versand und/oder Transport von Gefahrgut auf Straßen sind die Bestimmungen der GGVSE / des ADR zu beachten.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN ist verpflichtet, das Personal, den jeweiligen Gefährdungen entsprechend, mit den notwendigen Schutzausrüstungen auszustatten. Alle am Bau Beschäftigten müssen diese Schutzausrüstung tragen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 4. Materialtransporte:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Materialtransporte sind Sache des Bieters / AN und sind unbedingt im Vorraus bei der Baulogisitk anzumelden.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Hierfür wird vom AN eine Transportkoordinierungssoftware zur Verfügung gestellt, die vom AN verbindlich zu nutzen ist.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einweisungen in die Software werden vom Baulogistiker durchgeführt. Die Aufwendungen für die Einweisungstermine sind ebenfalls mit in den Angebotspreis einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Transportwege sind dem BE- Baulogistikplan zu entnehmen und entsprechend einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bauaufzüge werden vom AN Baulogistik erstellt und vorgehalten.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vorgesehener Aufzug (Traglasten, Bühnengröße) siehe vorgestellte </span>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">&#x22;HINWEISE BE + SCHNITTSTELLE BAULOGISTIK&#x22;</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sonstige vom AN benötigte Hebezeuge und Kranstellungen sind vom AN in den Angebotspreis der Baustelleneinrichtung einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Seine Materialtransporte zur Baustelle hat der AN dem AN Baulogistik rechtzeitig mitzuteilen und mit diesem abzustimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 5. Hinweise zu den Schutzmaßnahmen</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sofern nicht gesondert beschrieben, sind alle Schutzmaßnahmen, die im Zuge der eigenen Ausführungsarbeiten erforderlich werden (in etwa die Abstützungen, Geländer, Abdeckungen), in die Angebotskosten einzurechnen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wenn in den nachfolgenden Positionen nicht gesondert beschrieben, gehört der Schutz der eigenen Leistungen bis zur Abnahme zu den geschuldeten Leistungen des Auftragnehmers, ohne dass hierfür gesonderte Vergütung anfällt.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zu den Schutzmaßnahmen zählen auch alle Vorsichtsmaßnahmen, die den einzelnen Arbeitsabläufen sämtlicher Leistungen dieser Leistungsbeschreibung zuzuordnen sind, mit dem Ziel Beschädigungen am Bauwerk, insbesondere an den gebrauchsfähigen Oberflächen oder Beeinträchtigungen der Gebrauchsfähigkeit bereits eingebauter bauseitiger Bauteile auszuschließen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 6. Telefon und Internet</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Telefon-, Kommunikations- und Internetanlage gemäß Bedarf des AN für eigenes Bauleiterbüro ist Sache des AN.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">HINWEIS ZUM CONTAINER:</span>
+               <br/>
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Container werden über AN Baulogistik erstellt und sind vom AN beim AN Baulogistik anzumieten.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle im Zuge des Bauvorhabens entstehenden Kosten (Anschlusskosten, Gebühren, Einheiten etc.) für Telefon und Internet sind in den Einheitspreis einzurechnen. Die Kosten hierfür übernimmt ausschließlich der AN. Eine gesonderte Vergütung erfolgt nicht.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 7. BE-Planung - AN</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Planung der eigenen Baustelleneinrichtung auf der Grundlage des Baustelleneinrichtungsplanes des AG, s. Anlage obliegt dem Bieter / AN und ist entsprechend den Vorgaben des Auftraggebers zu erstellen und Bestandteil der Angebotspreise.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">In dieser Planung sind wesentliche Komponenten der Baustelleneinrichtung des AN darzustellen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der BE-Plan des AN ist mit dem AG abzustimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Baustelleneinrichtungsplan wird als separate Leistungsposition abgefragt.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 8. Schwertransporte</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sämtliche Schwertransporte zur Baustelle, die Lasteinleitung von mobilen Kränen oder sonstigen schweren Geräten sind in Bezug auf Belastung der Strassen oder Baustelleneinrichtungsflächen zu planen und genehmigen zu lassen und mit dem AN Baulogistik abzustimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Anträge. wie Strassenrechtliche Genehmigungen, sind rechtzeitig zu stellen. Kosten der Anträge, Genehmigungen, logistischer Aufwand und Kosten eventueller Baumaßnahmen wie Lastverteilerplatten, Schutzabdeckungen, etc. sind in die Angebotskosten einzurechnen.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BA 9. Lagerfläche</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Platzbedarf der Baustelleneinrichtungsfläche ist im BE- Baustellenlogistikplan, ersichtlich. Die Inanspruchnahme von BE-Flächen ist mit der Baulogistik abzustimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>AUSFÜHRUNGSBESCHREIBUNG BAUSTELLENEINRICHTUNG AN (© Genkel Achitekten) </span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Item ID="AAAAAAAAICAKFDKA" RNoPart="10">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustelleneinrichtung wie vor in der Ausführungsbeschreibung Baustelleneinrichtung AN beschrieben, einrichten.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Platzbedarf der Baustelleneinrichtungsfläche ist begrenzt - siehe BE Plan, d.h. die Inanspruchnahme von BE-Flächen ist mit der Baulogistik vor Stellung etwaiger Materialcontainer abzustimmen.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Gleiches gilt für die Anlieferung von Material:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">An dieser Stelle wird nochmals auf das beiliegende Konzept der Baustellenlogistik hingewiesen. Dieses ist bei der Kalkulation des Angebotes unbedingt zu beachten und einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Transportwege sind dem BE-Plan zu entnehmen und entsprechend einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">An- und Abtransport, Auf- und Abbau der Baustelleneinrichtung für die gesamte, im nachfolgenden Leistungsverzeichnis näher beschriebene Baumaßnahme, mit allen zur Durchführung der Arbeiten notwendigen Geräten und Maschinen sowie den notwendigen Baustoff und Werkzeugdepots. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Kosten für die An- und Abreise des Personals sind in dieser Position enthalten. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Baustelleneinrichtung ist während der gesamten Bauzeit in sauberem und ordentlichen Zustand zu halten. Vor Beginn der Arbeiten ist zusammen mit der Bauüberwachung ein Baustelleneinrichtungsplan zu erstellen, welcher zur Vertragsgrundlage wird.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">In den Einheitspreis sind die Kosten für das Aufstellen, Vorhalten und Abbauen der für den Schutz der Baustelleneinrichtung (Bauzäune oder vergleichbar) evtl. notwendigen Vorkehrungen einzurechnen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Schutz von Personen und Fahrverkehr im Umgebungsbereich der Baustelle hat während der Bauarbeiten Vorrang und ist zuverlässig sicherzustellen. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Betrieb in der Umgebung darf nicht durch die Baumaßnahme bzw. wegen der Baustelleneinrichtung gestört bzw. behindert werden.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Materialreste wie Mörtel, Farbe, Gebinde o.ä. bleiben Eigentum des AN und sind entsprechend den Vorschriften zu entsorgen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Das umliegende Gelände ist vor Verschmutzung zu schützen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Zufahrtsstraßen und -wege sind während der gesamten Bauzeit sauber zu halten.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Baustelleneinrichtung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAICAKLAAA" RNoPart="140">
+          <Qty>2.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Fahrbares Arbeitsgerüst nach DIN 4420 und DIN 18451 sowie den geltenden Sicherheitsvorschriften.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Aufbauen, Grundvorhaltung gemäß Bauablauf, erforderliches Um- und Abbauen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Arbeitshöhe bis ca. 3 m.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Fahrgerüst</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAICAKMAAA" RNoPart="2">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Überwachung - Dokumentation - Terminplan</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAICAKMNKA" RNoPart="20">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Unmittelbar nach Fertigstellung und Abnahme und mindestens 4 Kalenderwochen vor Abgabe der Schlussrechnung ist ein vollständiger Satz der Dokumentationsunterlagen</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">in digitaler Form und wie vor beschrieben auf dem Planserver des AG vorzulegen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Insbesondere müssen die Benutzerinformationen Angaben zu folgenden Themen beinhalten, sofern in dem jeweiligen Gewerk vorhanden und notwendig:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vorlage folgender Dokumente für alle bei diesem Bauvorhaben eingesetzten Bauprodukte:</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zulassungen, Konformitätsdokument oder Prüfzeugnisse</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Technisches Datenblatt in aktueller Fassung mit Datumsangabe</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angabe des GISCODE (berufsgenossenschaftliche Einstufung)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sicherheitsdatenblatt in aktueller Fassung mit Datumsangabe (Falls erforderlich)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angabe der Entsorgungswege mit Abfallschlüsselnummer (EAK)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Leistungserklärung (DOP)</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zusätzlich falls vorhanden</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">AgBB-Zeugnis (falls erforderlich)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Umweltproduktdeklaration (EPD) des IBU oder anderer Institutionen (falls verfügbar)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Andere Label z.B. EC, RAL, NaturePlus,</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Des Weiteren, sofern im Gewerk vorhanden:</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Werkstattzeichnungen, sowie alle Planunterlagen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Produktinformationen, Gesamtdokumentation der ausgeführten Materialien,</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bauaufsichtliche Zulassungen und Herstellervorschriften</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Prüfzeugnisse, sämtliche bautechnische Nachweise, Erklärungen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Übereinstimmungserklärungen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Errichterbescheinigung</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bedienungsanleitung</span>
+                <br/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">(Angaben zu bestimmungsgemäßer Verwendung und Fehlgebrauch)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bestätigungen Inbetriebnahme</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einweisungsprotokolle</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wartungsanleitung</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Reinigungs- und Pflegeanleitungen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angaben zur Instandhaltung</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Systembeschreibung</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Revisionspläne</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stück- und Produktlisten mit Fabr. /Typ.</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kabelzuglisten, sofern erforderlich</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle bauaufsichtlichen Zulassungen und Prüfzeugnisse sind vor Ausführung der OÜ zu übergeben.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Bestandsunterlagen - Dokumentationsunterlagen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAICAKOEPA" RNoPart="40">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Übernahme und Berücksichtigung der Anforderungen DGNB</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">wie in den Anlagen:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">08781_SMH_LV-Beilage_DGNB</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anlage_1_DGNB_V18_Tool_ENV1.2</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anlage_2_10920_BMS_Produktprüfungsprozess</span>
+               </li>
+              </ul>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">beschrieben.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Insbesondere sind hier einzukalkulieren:</span>
+              </p>
+              <ul style="text-indent:16pt;margin-left:17pt;font-family:Symbol;font-size:10pt;Color:rgb(0,0,0);">
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Berücksichtigung der Anforderungen an Baustoffe</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Berücksichtigung der Anforderungen an die Baustelle, wie (staubarm, lärmarm, etc.)</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bereitstellen von Datenblättern / Unterlagen zu den gewählten Baustoffen, auch wiederholt, bei abgelehnten Baustoffen</span>
+               </li>
+               <li>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abstimmungen mit DGNB über die Produktauswahl und die Zertifizierung</span>
+               </li>
+              </ul>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Übernahme und Berücksichtigung der Anforderungen DGNB</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAICEMAAAA" RNoPart="3">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Schutzmassnahmen</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Remark ID="AAAAAAAAICEMANKA">
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">HINWEISE ZUR KALKULATION</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Nachfolgende Hinweise / Anforderungen sind in den Angebotspreis und / oder Baustelleneinrichtung einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN ist verpflichtet die erforderlichen Maßnahmen zur Staubminderung (Staubminderungskonzept gem. Auflagen der Stadt Stuttgart) vor Aufnahme der Arbeiten mit dem SiGeko abzustimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Imissionsschutz</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bei den Arbeiten sind insbesondere sind folgende Punkte</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">einzuhalten:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Luftreinhaltung</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die befestigten Flächen sind entsprechend dem Verschmutzungsgrad zu säubern; dabei sind Staubaufwirbelungen zu vermeiden. Die Nähe zur benachbarten Bebauung ist zu beachten.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vom AN ist sicherzustellen, dass Verschmutzungen der öffentlichen Straßen und Wege durch Fahrzeuge nach dem Verlassen des Baustellenbereichs vermieden oder beseitigt werden.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beim Abladen von staubenden Materialien (nicht erdfeucht) sind Staubimmissionen nach Möglichkeit durch eine Wasserbedüsung einzudämmen und so zu vermeiden.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Abwurfhöhe ist zu minimieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Abtransport staubender Materialien darf nur in abgedeckten Transportfahrzeugen erfolgen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Das Merkblatt zur Staubminderung auf Großbaustellen der Landeshauptstadt Stuttgart ist zu beachten.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Haufwerke zur Bereitstellung Materialien sind zu befeuchten, sofern diese, z.B. bei anhaltender Trockenheit, zu Staubimmissionen führen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>STAUBSCHUTZ + IMMISIONSSCHUTZ</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Item ID="AAAAAAAAICEMCAAA" RNoPart="30">
+          <Qty>100.000</Qty>
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Garagenebenen wurden weitgehend von kritischen Technikeinbauten entkernt. Die nachfolgend beschriebenen Schutzmassnahmen werden bei Bedarf auf Anweisung der BÜ ausgeführt.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wirksame Schutzmaßnahmen sind bei allen Arbeiten sorgfältigst auszuführen, die zu einer Verschmutzung und/oder Beschädigung von fest installierten Bauteile führen würden. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ausführung durch Abdecken von flächigen schützenswerten Bauteilen der Garage (sofern keine separate Position ausgewiesen ist) mit Folien, Spanplatten, Moosgummidichtungen usw., um bei allen Instandsetzungsarbeiten Beschädigungen zu vermeiden.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Folien und Platten sind nach der Instandsetzung zu entfernen, abzutransportieren und vorschriftsmäßig zu entsorgen. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Gegebenheiten vor Ort sind vom Auftragnehmer vor Abgabe des Angebots zu besichtigen. Ein Termin kann mit Zimbelmann GmbH bzw. dem AG abgestimmt werden.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Aufnahme und Dokumentation von bestehenden Schäden an den zu schützenden Teilen der Tiefgarage vor Beginn der Arbeiten ist vom Auftragnehmer einzukalkulieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Flächige Schutzmaßnahmen an Decken, Stützen und Wänden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+    <BoQCtgy ID="AAAAAAAAICGCAAAA" RNoPart="3">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Bearbeitung Einbauten </span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="AAAAAAAAICGCANKA" RNoPart="4">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Brandschutzverkleidungen Stahlkonstruktionen F 90 A</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Remark ID="AAAAAAAAICGCBLEA">
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Vorbemerkung</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">In den nachfolgenden Positionen sind Produkte der Promat GmbH, Ratingen ausgeschrieben.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Einsatz gleichwertiger Produktsysteme ist zugelassen. Die Gleichwertigkeit ist anhand aussagefähiger Unterlagen nachzuweisen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Als Nachweise gelten die zu den jeweiligen Positionen angegebenen amtlichen Prüfzeugnisse und die Zulassungen des Deutschen Instituts für Bautechnik, Berlin, ausgestellt auf Promat GmbH, Postfach 10 15 64, 40835 Ratingen, Telefon 02102/493-0.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die ausgeschriebene Leistung hat so zu erfolgen wie in den Positionen beschrieben, inklusive Lieferung aller Materialien, deren Transport zur und auf der Baustelle sowie notwendiger Montagearbeiten im Werk oder auf der Baustelle in fix und fertiger, fach- und sachgerechter, dem Stand der Technik entsprechender Ausführung mit Stellung aller notwendigen Gerüste bis zu Gerüsthöhen von 2 m.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zum Leistungsverzeichnis gehören und sind zu beachten:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- das aktuelle Promat-Handbuch Bautechnischer Brandschutz, besonders die in den Positionen angegebenen Promat-Konstruktionsblätter, Konstruktionen und</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Merkblätter</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- amtliche Prüfzeugnisse, soweit sie die für die Herstellung der Bauteile erforderlichen Angaben enthalten</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Detailzeichnungen des Planers und der Firma Promat</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle im Leistungsverzeichnis nicht enthaltenen Einzelheiten über Konstruktionsprinzip, Materialdicke, Art und Abstände der Befestigungsmittel usw. sowie Angaben über Zubehör sind den vorgenannten Detailunterlagen zu entnehmen oder mit der technischen Abteilung der Promat GmbH abzustimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Außerdem sind alle zurzeit gültigen Normen, flankierenden Normen und Richtlinien zu beachten, die die Herstellung und Montage der Bauteile betreffen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bei Ausführungen, die von den Promat-Konstruktionen abweichen, wird vor Montagebeginn von der ausschreibenden Stelle die Zustimmung für den Einzelfall bei der zuständigen Behörde eingeholt.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Kalkulationshinweise</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Folgende Leistungen werden nicht gesondert erfasst und sind in die Einzelpreise der angebotenen Promat-Konstruktionen einzukalkulieren:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- bei allen Konstruktionen der Material- und Lohnaufwand für die Herstellung von Anschlüssen und Anpassungen an angrenzende Bauteile</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- alle Stoßhinterlegungen, Aussparungen und deren Anschlüsse</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- alle brandschutztechnisch erforderlichen Verspachtelungen mit Promat-Spachtelmasse (o. gem. glw. System)</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Aufgemessen und abgerechnet werden die tatsächlich erbrachten Arbeiten, d. h. die äußere Sicht- bzw. Deckfläche der fertigen Konstruktion in m2 nach DIN 18340.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zusätzliche Oberflächenbehandlungen sind brandschutztechnisch nicht erforderlich und werden ggf. gesondert ausgeschrieben.</span>
+              </p>
+              <p style="margin-left:63pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>ETV Brandschutzverkleidungen F 90 A</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Item ID="AAAAAAAAICGCCMHI" RNoPart="10">
+          <Qty>60.000</Qty>
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die abgebrochene Altverkleidung (sep. Pos.) muss nach Abschluss der Instandsetzungsarbeiten wieder fachgerecht hergestellt werden.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Neue Bekleidung Stahlunterzüge und Stützen F 90-A, nach DIN 4102, liefern und fachgerecht montiere, bestehend  aus </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">PROMATECT-L-Silikat-Brandschutzbauplatten,</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">(oder gleichwertiger Art)</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">zementgebunden, feuchtigkeitsunempfindlich, Rohdichte ca. 450 kg/m3,</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">nichtbrennbar - A1, qualitätsgesichert nach ISO 9001:2000.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Bekleidungsdicke ist nach dem Verhältniswert </span>
+               <span style="font-family:Arial;font-size:9pt;Color:rgb(55,55,55);">Ap/V</span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);"> zu bestimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:19.90mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">Promat-Konstruktion: </span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">445</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:19.90mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">Amtlicher Nachweis: </span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">ABP Nr. P-</span>
+               <span style="font-family:Arial;font-size:9pt;Color:rgb(55,55,55);">3802/8029</span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">-MPA BS</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:19.90mm 39.80mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">Stahlprofil: </span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">siehe Positionen des Abbruch Titels; </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:19.90mm 39.80mm 59.70mm;">
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);"/>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;">                   </span>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">es ist ein Mischpreis anzugeben</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:19.90mm 39.80mm 59.70mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">Art der Bekleidung:  </span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">dreiseitig</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:19.90mm 39.80mm 59.70mm;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">Bekleidungsdicke:   </span>
+               <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">20 mm</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+              <ComplCaption>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;tab-stops:19.90mm;">
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">Angebotenes System:</span>
+                <span style="font-family:Arial;font-size:10;mso-tab-count:1;"/>
+                <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);"/>
+               </p>
+              </ComplCaption>
+              <ComplBody>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">&#x27;</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(55,55,55);">....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail/>
+             </TextComplement>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Stahlprofilbekleidung F90 A</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+   </BoQBody>
+  </BoQ>
+ </Award>
+</GAEB>

@@ -1,0 +1,2206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GXML Toolbox V3.3 R20230829;  http://www.gaeb-toolbox.de/ 
+ gtcConverter.dll used version 2024.07.02  -->
+<GAEB xmlns="http://www.gaeb.de/GAEB_DA_XML/DA83/3.2">
+ <GAEBInfo>
+  <Version>3.2</Version>
+  <VersDate>2013-10</VersDate>
+  <Date>2025-10-13</Date>
+  <Time>13:47:57</Time>
+  <ProgSystem>/ GXML Toolbox V3.3 R20230829</ProgSystem>
+  <ProgName>iTWO_64 V24.0.667</ProgName>
+ </GAEBInfo>
+ <PrjInfo>
+  <NamePrj>2025_05_05</NamePrj>
+  <LblPrj>Esslingen Sulzgrieser</LblPrj>
+  <Cur>EUR</Cur>
+  <CurLbl>Euro</CurLbl>
+ </PrjInfo>
+ <Award>
+  <DP>83</DP>
+  <AwardInfo>
+   <Cur>EUR</Cur>
+   <CurLbl>Euro</CurLbl>
+  </AwardInfo>
+  <BoQ ID="AAAAAAAAIAPLAAAA">
+   <BoQInfo>
+    <Name>1</Name>
+    <LblBoQ>Bauwerksuntersuchung Tiefgarage Wohnstift Esslingen Sulzgrie</LblBoQ>
+    <Date>2025-10-13</Date>
+    <OutlCompl>AllTxt</OutlCompl>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn/>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn/>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Item</Type>
+     <Length>4</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Index</Type>
+     <Length>1</Length>
+     <Num>No</Num>
+     <Alignment>left</Alignment>
+    </BoQBkdn>
+   </BoQInfo>
+   <BoQBody>
+    <Remark ID="AAAAAAAAIAPLEDII">
+     <Description ID="R20250404062544256000002">
+      <CompleteText>
+       <DetailTxt>
+        <Text>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Angaben zum Objekt</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bei dem Objekt handelt es sich um ein bestehendes Parkhaus in der Gartenstraße 5 in 88212 Ravensburg. Bei dem Parkhaus wurden in der Beschichtung des Parkdecks und den Bentonbauteilen Schäden festgestellt, welche instandgesetzt werden müssen.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Während der Ausführung kann es zu Einschränkungen im Betrieb des Parkhauses kommen.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Etagen welche von den Bauarbeiten betroffen sind werden komplett gesperrt, alle anderen Etagen bleiben weiterhin in normaler Funktion</span>
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Es soll so gearbeitet werden, dass immer nur ein Parkdeck gesperrt ist und die anderen zur Nutzung zu Verfügung stehen. Aus diesem Grund müssen die Rampen und Parkdecks so abgesperrt, bzw. instandgesetzt werden, dass eine Nutzung des Parkhauses weiterhin möglich ist.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Angaben zur Baustelle</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Lage und Transportwege</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zufahrtsmöglichkeit</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zufahrt zum Gebäude ist in der Höhe begrenz, die Tiefgarage hat eine maximale Durchfahrtshöhe von 2,00 m. Desweiteren gibt es ein Treppenhaus inkl. Aufzug.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Dadurch dass das Parkdeck öffentlich zugänglich ist, müssen die einzelnen Ebenen während der Instandsetzung so gesichert werden, dass unbefugte Personen keinen Zugang dazu haben. Die Ebenen sind ebenfalls so zu sichern, das parkende Autos bzw. Personen nicht beschädigt, bzw. gefährdet werden.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Gerüste </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Erforderliche Innengerüste sind in die EPs einzukalkulieren.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Beschichtung</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Es wird davon ausgegangen, dass es sich bei der Beschichtung des Parkdecks, um eine OS8 Beschichtung handelt. Dies ist vor Baubeginn zu überprüfen.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Dauer der Instandsetzung</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Es wird von einer angenommenen Dauer der Instandsetzung von 14 Tagen pro Parkdeck ausgegangen, die genaue Dauer ist vor Baubeginn abzustimmen und die damit verbundenen Vorhaltezeiten etc. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Absperrung bzw. Einhausung</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Länge der Absperrungen und die Vorhaltedauer der Bauzäune, Absperrmaterialien sind nur angemommene Dauern, bzw. Längen. Diese müssen vor Baubeginn abgestimmt werden. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">Angaben zur Ausführung</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">1. Entsorgung von Abfall</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Entsorgung von Abfall nach den Abschnitten 4.1.11 und 4.1.12 ATV DIN </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">18299 hat umgehend, spätestens täglich zum Abschluss der jeweiligen Arbeiten, </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">zu erfolgen. Alternativ zum Abfahren ist das Entsorgen in geeignete, auf der </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustelle lagernde Abfalltransportbehälter des Auftragnehmers zulässig. Es </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">obliegt in diesem Fall dem jeweiligen Auftragnehmer selber dafür zu sorgen, dass </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">keiner unbefugten Abfälle in diese Behälter füllen. Die Lager der Behälter muss mit dem Bauherr abgestimmt werden, da Fluchtwege und Feuerwehrzufahrten weiterhin vorschriftsmäßig zugänglich sein müssen. Es kann aufgrund des laufenden Betriebes des Parkhauses, der eingeschränkten Höhe, der Platzsituation und des Ablaufes zu Erschwernissen kommen. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">2. Baustelleneinrichtung - Ver- und Entsorgungsleitungsanschlüssen</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Art, Anschlusswert und Lage von Ver- und Entsorgungsleitungsanschlüssen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">während der Bauausführung. Anschluss muss vom AN errichtet werden. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN stellt die behördlichen Anträge für</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einrichtung und Beseitigung der Anlage.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Gebühren und Nebenkosten sind im Preis eingerechnet.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Stromverbrauch wird mit dem Bauherrn abgerechnet.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wasser 3/4 Zoll, 30l/min</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Strom 400V 63A</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Baustelleneinrichtung kann teilweise auf einer Grünfläche neben dem Parkhaus gelagert werden, sowie auf dem Parkdecke, welches gerade von der Baumaßnahme betroffen ist.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">3. Mitgeltende Normen und Regeln</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;text-decoration:underline;font-size:10pt;Color:rgb(0,0,0);">Allgemeines </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Es gelten jeweils die Normen und Regeln in der zum Vertragsschluss gültigen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Fassung einschließlich der Änderungen, Berichtigungen und Beiblätter </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Soweit in der Leistungsbeschreibung auf Technische Speziﬁkationen, z. B.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">nationale Normen, mit denen Europäische Normen umgesetzt werden, </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">europäische technische Zulassungen, gemeinsame technische Speziﬁkationen,</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">internationale Normen, Bezug genommen wird, werden auch ohne den</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">ausdrücklichen Zusatz: „oder gleichwertig&#x22;, immer gleichwertige Technische </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Speziﬁkationen in Bezug genommen.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN 1045</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Tragwerke aus Beton, Stahlbeton und Spannbeton</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">MB Technische Regel Instandsetzung von Betonbauwerken</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anwendungsbereich und Olanung, sowie Merkmale von Produkten und </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Systemen und deren Verwendung</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DBV Merkblätter </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Parkhäuser und Tiefgaragen</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN 4102-5 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Brandverhalten von Baustoffen und Bauteilen; Féuerschutzabschlüetse, </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abschlüsse“m Fahrschachtwänden und gegen Feuer widerstandsfähige </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Verglasungen, Begriffe, Anforderungen und Prüfungen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN 4102-13 - _ </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Brandverhalten von Baustoffen und Bauteilen; Brandschutzverglasungen; Begriffe, </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anforderungen und Prüfungen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN 24537-1 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Roste als Bodenbelag-- Teil 1: Gitterroste aus metallischen Werkstoffen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN 55928-8 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Korrosionsschutz von Stahlbauten durch Beschichtungen und Überzüge; Teil 8. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Korrosionsschutz von tragenden dünnwandigen Bauteilen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN 988 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zink und Zinklegierungen- Anforderungen an gewalzte Flacherzeugnisse für das </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bauwesen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN 1396 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Aluminium und Aluminiumlegierungen- Bandbeschichtete Bleche und Bänder für </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">allgemeine Anwendungen- Speziﬁkationen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN 10025-1 { </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Warmgewalzte Erzeugnisse aus Baustählen - Teil 1: Allgemeine technische </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Lieferbedingungen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN 10025-2 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Warmgewalzte Erzeugnisse aus Baustählen - Teil 2: Technische </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Lieferbedingungen für unlegierte Baustähle </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN 10088- 1 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Nichtrostende Stähle- Teil 1: Verzeichnis der nichtrostenden Stähle </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN 10088-4 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">(Norm-Entwurf) Nichtrostende Stähle- Teil 4: Technische Lieferbedingungen für </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Blech und Band aus korrosionsbeständigen Stählen für das Bauwesen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN 10088-5 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">(Norm-Entwurf) Nichtrostende Stähle - Teil 5: Technische Lieferbedingungen für _ </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stäbe, Walzdraht, gezogenen Draht, Proﬁle und Blankstahlerzeugnisse aus </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">korrosionsbeständigen Stählen für das Bauwesen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN 10210-1 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Warmgefertigte Hohlproﬁle für den Stahlbau aus unlegierten Baustählen und aus </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Feinkornbaustählen - Teil 1: Technische Lieferbedingungen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN 10210- 2 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Warmgefertigte Hohlproﬁle für den Stahlbau aus unlegiertén Baustählen und aus &#x27;. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Feinkornbaustählen— Teil 2: Grenzabmaße, Maße und statische Werte </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN 10217-7 _ </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Geschweißte Stahlrohre für Druckbeanspruchungen - Technische </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Lieferbedingungen - Teil 7: Rohre aus nichtrostenden Stählen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN ISO 4042 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Verbindungselemente- Galvanische Überzüge </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN ISO 4618 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beschichtungsstoffe — Begriffe </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN ISO 5817 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schweißen - Schmelzschweißverbindungen an Stahl, Nickel. Titan und deren </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Legierungen (ohne Strahlschweißen) - Bewertungsgruppen von </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Unregelmäßigkeiten </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN ISO 8501-1 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vorbereitung von Stahloberﬂächen vor dem Auftragen von Beschichtungsstoffen - </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">visuelle Beurteilung der Oberﬂächenreinheit - Teil 1: Rostgrade und </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Oberﬂächenvorbereitungsgrade Von unbeschichteten Stahloberﬂ&#x27;a&#x27;chen und </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stahloberﬂächen nach ganzﬂächigem Entfernen vorhandener Beschichtungen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN ISO 8501-2 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vorbereitung von Stahloberﬂächen vor dem Auftragen von Beschichtungsstoffen - </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Visuelle Beurteilung der Oberflächenreinheit - Teil 2: </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Oberflächenvorbereitungsgrade von beschichteten Oberﬂächen nach örtlichem </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Entfernen der vorhandenen Beschichtungen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN ISO 8501-4 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">(Norm-Entwurf) Vorbereitung von Stahloberﬂäch&#x27;en vor dem Auftragen von </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beschichtungsstoffen - Visuelle Beurteilung der Oberﬂächenreinheit - Teil 4: </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vorbereitungsgrade von beschichteten und unbeschichteten Stahloberﬂächen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">nach Entfernen von Rost und vorherigen Beschichtungen durch Hochdruck- </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wasserwaschen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN ISO 8503 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Normenreihe: Vorbereitung von Stahloberﬂächen vor dem Auftragen von </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beschichtungsstoffen- Rauheitskenngrößen von gestrahlten Stahloberflächen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN ISO 8504 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Normenreihe: Vorbereitung von Stahloberﬂächen vor dem Auftragen von </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beschichtungsstoffen- Verfahren für die Oberﬂächenvorbereitung </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN ISO 9692-1 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schweißen und verwandte Prozesse - Empfehlungen zur </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schweißnahtvorbereitung — Teil 1: Lichtbogenhandschweißen. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schutzgasschweißen,Gasschweißen‚ WlG-Schweißen und Strahlschweißen von </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stählen - </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN ISO 13920 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schweißen - Allgemeintoleranzen für Schweißkonstruktionen - Längen- und </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Winkelmaße; Form und Lage </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN ISO 14713 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schutz von Eisen- und Stahlkonstruktionen vor Korrosion - Zink- und </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Aluminiumüberzüge - Leitfäden _ </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN‘EN ISO 15607 ‘ </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anforderung und Qualiﬁzierung von Schweißverfahren für metallische Werkstoffe - </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Allgemeine Regeln 4 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DIN EN ISO 15609-1 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anforderung und Qualiﬁzierung von Schweißverfahren für metallische Werkstoffe - </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schweißanweisung-- Teil 1: Lichtbogenschweißen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">ISO 6362-4 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stranggepresste Stangen, Rohre und Proﬁle aus Knetaluminium und Aluminium- </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Knetlegierungen. Teil 4: Strangpressproﬁle; Maß- und Formtoleranzen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BFS Merkblatt 6 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beschichtungen auf Bauteilen aus Aluminium </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Herausgeber: Bundesausschuss Farbe &#x27;und Sachwertschutz (BFS) </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BGI 544 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sicherheitslehrbrief für MetaIIbau-Montagearbeiten </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- — BGI 563 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Brandschutz bei Schweiß- und Schneidarbeiten </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BGI 588</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Merkblatt für Metallroste</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DASt 006</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Überschweißen von Fertigungsbeschichtungen im Stahlbau </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Herausgeber: Deutscher Ausschuss für Stahlbau (DASt) </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">DASt 007 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Lieferung, Verarbeitung und Anwendung wetterfester Baustähle </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Herausgeber: Deutscher Ausschuss für Stahlbau (DASt)</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">MB 822 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Merkblatt 822: Die Verarbeitung von Edelstahl Rostfrei </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Herausgeber: lnformationsstelle Edelstahl Rostfrei </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">MB 823 </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Merkblatt 823: Schweißen von Edelstahl Rostfrei </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Herausgeber: lnfdrmationsstelle Edelstahl Rostfrei</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">4. Angaben zu Stoffen und Bauteilen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle verwendeten Kunststoffe müssen alterungs- und lichtbeständig sowie </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">mindestens schwer entﬂammbar sein. Ihre Widerstandsfähigkeit gegen chemische </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">und atmosphärische Einﬂüsse, gegen Wärme und Kälte, und ihr elastisches</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Verhalten müssen dem Verwendungszweck dauerhaft entsprechen. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bei brandschutztechnischen Anforderungen sind die amtlichen Nachweise </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">(Prüfzeugnis oder Prüfbescheid oder allgemeine bauaufsichtliche Zulassung) der </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bauleitung zu übergeben. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bei nicht genormten Stoffen und Bauteilen sind, soweit erforderlich, die </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">bauaufsichtlichen Zulassungen der Bauleitung zu übergeben.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bei geschweißten Bauteilen aus Edelstahl dürfen keine Anlauffarben sichtbar sein. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">5. Allgemeine Angaben zur Ausführung</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Das Lagern von Druckgasﬂaschen in Kellerräumen, Treppenhäusern, </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Durchgängen und Durchfahrten ist untersagt. Bei Arbeiten mit brennbaren Gasen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">muss ein Feuerlöscher, tragbar, nach DIN EN 3 vorhanden sein </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bei Brennschneidearbeiten oder sonstigen funkenerzeugenden Arbeiten, z.B. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">auch Trennarbeiten mit Trennscheiben, in der Nähe von Bauteilen der </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustoffklasse 82 bzw. B3 nach DIN 4102 Teil 1 sind geeignete </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Brandschutzmaßnahmen vom Auftragnehmer zu treffen.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bei funkenerzeugenden Arbeiten, z.B. Trennarbeiten mit Trennscheiben und </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Brennschneidearbeiten, in der Nähe zu erhaltener Bauteile sind Glasﬂächen‚ </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">glasierte Keramikoberﬂächen und andere durch den Funkenﬂug gefährdete </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Oberﬂächen abzudecken. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vor Ausführungsbeginn hat der Auftragnehmer mit dem Auftraggeber festzulegen, </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">wo das zu verwendende Material auf der Baustelle gelagert werden kann, um </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">gegenseitige Störungen der am Bau beteiligten Handwerker während der </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bauausführung zu vermeiden. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wenn hauseitige Vorleistungen erforderlich sind, hat der Auftragnehmer dem </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Auftraggeber rechtzeitig die erforderlichen Angaben möglichst </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Detailzeichnungen zu übergeben.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vor der Durchführung von Stemm-‚ Bohr- und Einsetzarbeiten an Estrichen sowie </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">geputzten Wänden und Decken sind Leitungen mit einem Suchgerät zu orten. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Späne vom Bohren und Fräsen sowie Reste von Schleifstaub sind sofort von den </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">bearbeiteten Teilen zu entfernen. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Auftragnehmer hat sich beim Befestigen von Bauteilen an Vorsatzschalen zu </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">vergewissern, dass durch die Befestigungsmittel keine Beschädigungen nicht </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">sichtbarer Leitungen und Rohre entstehen. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Gefahrbereiche bei Montagearbeiten sind abzusperren und zu kennzeichnen. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Entstehen dadurch Behinderungén für andere Unternehmer oder Dritte, sind der </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zeitraum der Absperrung sowie alternative Maßnahmen mit der Bauleitung </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">abzustimmen. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vor Beginn der Arbeiten sind die tatsächlichen Einbauhöhen bezogen auf das</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">gesamte Ausbausystem mit der Bauleitung abzustimmen, wenn unzulässige </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Toleranzen oder Änderungen des geplanten Fußbodenaufbaus festgestellt oder </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">vermutet werden. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Befestigungselemente, die Im Ausnahmefall Flächendichtungen durchdringen, </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">sind mit auf das Dichtungsmaterial abgestimmten Abdichtungsstoffen (i.d.R. ohne </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Lösungsmittel) abzudichten. Im Zweifel ist Rücksprache mit der Bauleitung </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">erforderlich. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle notwendigen Schmiede-, Bohr- und Schweißarbeiten sind, soweit technisch </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">möglich, vor dem Verzinken auszuführen. Die Gewinde verzinkter Gewindebolzen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">sind bei der Montage nicht nachzuschneiden, sondern anzuschmelzen. Analog ist </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">bei durch die Verzinkung unbeweglich gewordenen Bändern und anderen </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">beweglichen Teilen zu verfahren.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-weight:bold;font-size:10pt;Color:rgb(0,0,0);">7. Sonstige Angaben </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der AN verpﬂichtet sich die Vormontagen seines Gewerkes mit der Bauleitung </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">und den angrenzenden Gewerken genau abzustimmen. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Daraus resultierende Anfahrtswege und Teilmontagen sind mit den EP </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">abgegolten.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Das LV bezieht sich momentan auf die Instandsetzung von zwei Ebenen, da alle anderen Ebenen baugleich zu diesen Ebenen sind.</span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Auftragnehmer hat dafür Sorge zu tragen, dass während der Ausführung </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">seiner Leistungen immer mindestens ein ﬂießend deutsch sprechender Mitarbeiter </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">seiner Firma auf der Baustelle anwesend ist. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zu den auf der Baustelle vorzuhaltenden Ausführungsunterlagen zählt neben den </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ausführungsplänen auch eine Ausfertigung dieser Leistungsbeschreibung. </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die vom Auftragnehmer verwendeten Ausführungsunterlagen müssen den </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Freigabevermerk des Auftraggebers oder des Architekten tragen. Durch Übergabe </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">neuer Unterlagen ungültig gewordene Unterlagen sind vom Auftragnehmer </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">entsprechend zu kennzeichnen und aufzubewahren. Nicht freigegebene </span>
+         </p>
+         <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+          <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Unterlagen dürfen nicht verwendet werden.</span>
+         </p>
+        </Text>
+       </DetailTxt>
+       <OutlineText>
+        <OutlTxt>
+         <TextOutlTxt>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Hinweis / Baubeschreibung</span>
+          </p>
+         </TextOutlTxt>
+        </OutlTxt>
+       </OutlineText>
+      </CompleteText>
+     </Description>
+    </Remark>
+    <BoQCtgy ID="AAAAAAAAIBAEAAAA" RNoPart="1">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Bauwerksuntersuchung</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="AAAAAAAAIBAHEAAA" RNoPart="1">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Baustelleneinrichtung</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBAECDGA" RNoPart="10">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>PSCH</QU>
+          <Description ID="R20250404062544432000005">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">An- und Abtransport, Auf- und Abbau der Baustelleneinrichtung für die gesamte im nachfolgenden Leistungsverzeichnis näher beschriebene Baumaßnahme, mit allen zur Durchführung der Arbeiten erforderlichen Maschinen und Geräten.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Baustelleneinrichtung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAEDPGI" RNoPart="20">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>PSCH</QU>
+          <Description ID="R20250404062544470000006">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustelleneinrichtung vorhalten</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Baustelleneinrichtung vorhalten</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAEFKEI" RNoPart="30">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>PSCH</QU>
+          <Description ID="R20250404062544479000007">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustelleneinrichtung räumen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Baustelleneinrichtung räumen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAEHFDI" RNoPart="40">
+          <Qty>1.000</Qty>
+          <QU>St</QU>
+          <Description ID="R20250404062544487000008">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Verkehrsrechtliche Anordnung beantragen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Verkehrsrechtliche Anordnung beantragen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAEJADI" RNoPart="50">
+          <Qty>1.000</Qty>
+          <QU>St</QU>
+          <Description ID="R20250404062544495000009">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Herstellen, beseitigen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Verkehrssicherung aus Vorposition</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAEKLBI" RNoPart="60">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>PSCH</QU>
+          <Description ID="R20250404062544502000010">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Verkehrssicherung vorhalten</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Verkehrssicherung vorhalten</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAEMGEI" RNoPart="70">
+          <Qty>14.000</Qty>
+          <QU>d</QU>
+          <Description ID="R20250404062544510000011">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Verkehrssicherung unterhalten</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die genaue Dauer des BV ist vor Beginn abzusprechen, es wird momentan eine Bearbeitungsdauer von 14 Tag pro Ebene angenommen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Verkehrssicherung unterhalten</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAEODFI" RNoPart="80">
+          <Qty>1.000</Qty>
+          <QU>Stck</QU>
+          <Description ID="R20250404062544518000012">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Radlader einrichten abfahren</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Radlader einrichten abfahren</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBCHAAAA" RNoPart="90">
+          <Qty>5.000</Qty>
+          <QU>d</QU>
+          <Description ID="R20250404062544526000013">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Radlader vorhalten</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die genaue Dauer des BV ist vor Beginn abzusprechen, es wird momentan eine Bearbeitungsdauer von 14 Tag pro Ebene angenommen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Radlader vorhalten</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBCHOPMI" RNoPart="100">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>PSCH</QU>
+          <Description ID="R20250404062544628000022">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Verkehrssicherungsmaßnahmen</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustelle absperren in Ebene 2 und Ebene 7</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ebene 2-0 und Ebene 7-8 für Bauzeitraum gesperrt.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Rampen müssen so Instandgesetzt werden, das darüber oder darunterliegende Parkdecke nutzbar bleiben. Ebenso muss je nach Situation, die Baustelleneinrichtung, der Verkehr außerhalb des Gebäudes ebenfalls gesichert werden.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Verkehrs- und Baustellensicherunsmaßnahmen gelten für den gesamten Leistungsumfang des Umbaus. Die Vorhaltekosten der Materialien für die ortlichen Beschilderungen und Baustellensicherung sind in diese Position einzurechnen. Wartungsarbeiten sind durchzuführen. Längs- und Querabsperrungen des Baufelds mit Absperrschranken.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Alle nötigen Verkehrszeichen und Absperrmaterialien müssen die RSA, ZTV-SA erfüllen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Verkehrssicherungsmaßnahmen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAFAMNI" RNoPart="110">
+          <Qty>50.000</Qty>
+          <QU>m</QU>
+          <Description ID="R20250404062544638000023">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Länge des Bauzauns, bezieht sich auf eine Ebene und ist momentan nur angenommen, die wirkliche Länge ist vor Baubeginn abzustimmen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Bauzaun aufstellen und über Dauer der Bauarbeiten vorhalten, inkl. Auf- und Abbau, Umbau zwischen den einzelnen Ebenen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAFCHLI" RNoPart="120">
+          <Provis>WithoutTotal</Provis>
+          <Qty>50.000</Qty>
+          <QU>m</QU>
+          <Description ID="R20250404062544647000024">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Länge des Bauzauns, bezieht sich auf eine Ebene und ist momentan nur angenommen, die wirkliche Länge ist vor Baubeginn abzustimmen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Zulage zum Bauzaun für einhausung mit Folie zum Sicht.- und Staubschutz,  inkl. Auf- und Abbau, Umbau zwischen den einzelnen Ebenen </span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAFEBFI" RNoPart="130">
+          <Provis>WithoutTotal</Provis>
+          <Qty>1.000</Qty>
+          <QU>Stck</QU>
+          <Description ID="R20250404062544656000025">
+           <CompleteText>
+            <DetailTxt>
+             <Text/>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Zulage zum Bauzaun für Tor</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAFFKII" RNoPart="140">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>PSCH</QU>
+          <Description ID="R20250404062544663000026">
+           <CompleteText>
+            <DetailTxt>
+             <Text/>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Erschwernis für Baustellentransporte während in Betrieb befindlichen Tiefgarage</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAFHFDI" RNoPart="150">
+          <Qty>14.000</Qty>
+          <QU>d</QU>
+          <Description ID="R20250404062544672000027">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Aufstelltage des WC richten sich nach der Bearbeitungsdauer für zwei Parkdecks, die genaue Dauer muss vor Baubeginn abgestimmt werden.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>WC - aufstellen, vorhalten und wöchentlich reinigen Trocken-WC Dixi o.ähnliches</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAFJBJI" RNoPart="160">
+          <Qty>1.000</Qty>
+          <QU>Stck</QU>
+          <Description ID="R20250404062544680000028">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bauwasseranschluss</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">für die Versorgung des gesamten Baustel-</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">lenbetriebes, auch als Anschluß für</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Fremdfirmen nutzbar, einrichten, vorhal-</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">ten und nach Fertigstellung des Bauwerks</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">abbauen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Bauwasseranschluß</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAFKMFI" RNoPart="170">
+          <Qty>1.000</Qty>
+          <QU>Stck</QU>
+          <Description ID="R20250404062544688000029">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stromanschluß für Baustrom</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">ausreichend dimensioniert und abgesichert, auch als</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anschluß für Fremdfirmen nutzbar, einrichten,</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">vorhalten und nach Fertigstellung des Bauwerks ab-</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">bauen. Der AN stellt die behördlichen Anträge für</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einrichtung und Beseitigung der Anlage</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Gebühren und Nebenkosten sind im Preis eingerechnet.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Stromverbrauch wird mit dem Bauherrn abgerechnet.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Stromanschluß</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBAEBCFA" RNoPart="2">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Entschichtung</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBCHBKCI" RNoPart="10">
+          <Qty>8.000</Qty>
+          <QU>m²</QU>
+          <Description ID="R20250404062544534000014">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="margin-left:1pt;text-align:left;line-height:14pt;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Montserrat;font-size:11pt;Color:rgb(0,0,0);">Entfernen der bestehenden Bodenbeschichtung mittels Kugelstrahlen auf zwei definierten Flächen (jeweils ca. 4 m²).</span>
+               <br/>
+               <span style="font-family:Montserrat;font-size:11pt;Color:rgb(0,0,0);">Die Entfernung erfolgt auf horizontalen und leicht geneigten Flächen der Tiefgarage.</span>
+              </p>
+              <p style="margin-left:1pt;text-align:left;line-height:14pt;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Montserrat;font-size:11pt;Color:rgb(0,0,0);">Es wird davon ausgegangen, dass es sich bei der vorhandenen Beschichtung um eine starre OS 8-Beschichtung mit Bandagen handelt.</span>
+               <br/>
+               <span style="font-family:Montserrat;font-size:11pt;Color:rgb(0,0,0);">Vor Beginn der Arbeiten ist die tatsächliche Beschaffenheit der Beschichtung durch den Auftragnehmer vor Ort zu prüfen und zu bestätigen.</span>
+              </p>
+              <p style="margin-left:1pt;text-align:left;line-height:14pt;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Montserrat;font-size:11pt;Color:rgb(0,0,0);">Die Beschichtung ist sorgfältig bis zu einer Schichtdicke von maximal 4 mm zu entfernen, inklusive der erforderlichen Randbearbeitungen.</span>
+               <br/>
+               <span style="font-family:Montserrat;font-size:11pt;Color:rgb(0,0,0);">Anfallender Abfall ist aufzunehmen, zu deklarieren und ordnungsgemäß zu entsorgen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Beschichtung entfernen Boden 2x 4qm 4mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBCHDFNI" RNoPart="20">
+          <Provis>WithoutTotal</Provis>
+          <Qty>8.000</Qty>
+          <QU>m²</QU>
+          <Description ID="R20250404062544543000015">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zulage zur Vorpos</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beschichtung entfernen Boden</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">pro 1 mm Beschichtungsmehrdicke.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Zulage zur Vorpos.</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBCHGJMI" RNoPart="30">
+          <Qty>70.000</Qty>
+          <QU>m²</QU>
+          <Description ID="R20250404062544560000017">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beschichtung entfernen mittels Schleifen /</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Diamantschleifen bis 4mm inkl.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Randbearbeitung.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beschichtung starr.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sockel</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Abfall aufnehmen und entsorgen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Gesamte Sockelhöhe als Beschichtet angenommen (50cm)</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Beschichtung entfernen Wand- und Stützensockel 4mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBCHIFBI" RNoPart="40">
+          <Provis>WithoutTotal</Provis>
+          <Qty>70.000</Qty>
+          <QU>m²</QU>
+          <Description ID="R20250404062544568000018">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zulage zur Vorpos. 1.1.70</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beschichtung entfernen Sockel</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">pro 1 mm Beschichtungsmehrdicke.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Gesamte Sockelhöhe als Beschichtet angenommen (30cm)</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Zulage zur Vorpos</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBAFMKKI" RNoPart="3">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Entsorgung</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBAFNLMA" RNoPart="10">
+          <Qty>1.000</Qty>
+          <QU>Stck</QU>
+          <Description ID="R20250404062544697000031">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Behälter für Bauabfall einrichten, vorhalten und nach Beendigug der Arbeiten räumen. Bauabfall leeren, wenn dieser während den Bauarbeiten voll ist.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die genaue Lage der Container ist abzustimmen, da keine Feuerwehrzufahrten, Fluchtwege, etc. versperrt werden dürfen. Ebenso darf die Nutzung des Parkhauses durch die Behälter nicht behindert werden, dass notwendige Zugänge oder andere Ebenen nicht erreicht werden können. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Es wird davon ausgegangen, dass es sich um Verbrennungsabfälle handelt, eine genaue dekloration ist durchzuführen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Behälter für Bauabfall einrichten vorhalten räumen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBAGAAAA" RNoPart="4">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Bauwerksuntersuchung</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBAGAPNA" RNoPart="10">
+          <Qty>20.000</Qty>
+          <QU>St</QU>
+          <Description ID="R20250404062544707000033">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Chloridgehalt durch die Entnahme von Bohrmehl aus unterschiedlichen Tiefen, gemäß Heft 401 des DAfStb zu bestimmen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Je Untersuchungsstelle (= 1 Stück) abgestuft mindestens 3 Bohrungen (0-20, 20-40, 40-60 mm).</span>
+               <br/>
+               <br/>
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Die Lage der Untersuchungsstellen ist mit der Bauleitung abzustimmen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Das Ergebnis ist mit Lage der Entnahmestellen zu protokollieren.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Chloridgehalt durch die Entnahme von Bohrmehl</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAGCGEI" RNoPart="20">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>PSCH</QU>
+          <Description ID="R20250404062544720000034">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schäden Bodenflächen lokalisieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Visuelle und mechanische Untersuchung der Betonoberflächen durch Abklopfen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Grundlage für die Überprüfung ist die Richtlinie DAfStb Teil 2, Tabelle 1.5.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Risse, Hohlstellen, Rostfahnen und Abplatzungen über den Bewehrungsstählen lokalisieren und mit wetterfester Farbe markieren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Oberfläche ist vor Beginn der eigentlichen Betonsanierungsarbeiten abzuklopfen..</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Das Ergebnis ist in Pläne einzuzeichnen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Es wurde die gesamten Flächen angegeben, die tatsächliche zu untersuchende Fläche kann abweichen:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Parkdeck B</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bodenfläche: 750m²</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Deckenunterfläche: 750m²</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sockelfläche: 74m²</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stütze: 4,5m²</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Unterzüge: 599m² </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">(Bei Unterzügen wurden beide Flächen links+rechts und unten angenommen, bei Stützen wurden alle 4 Flächen mit einer Höhe von 0,7m angenommen)</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Parkdeck G</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bodenfläche: 785m²</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Deckenunterfläche: 785m²</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sockelfläche: 69,5m²</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stütze: 4,5m²</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Unterzüge: 599m²</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">(Bei Unterzügen wurden beide Flächen links+rechts und unten angenommen, bei Stützen wurden alle 4 Flächen mit einer Höhe von 0,7m angenommen)</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Erfassung Schäden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAGEDPI" RNoPart="30">
+          <Qty>8.000</Qty>
+          <QU>m²</QU>
+          <Description ID="R20250404062544732000035">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Potentialfeldmessung Bodenfläche</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Durchführung flächiger Potentialfeldmessungen gemäß DGZfP-Merkblatt B3 an Bodenfläche mit einem Messraster von maximal 0,15 x 0,15 m.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vor den Messungen ist es erforderlich, die Betonoberflächen angemessen zu befeuchten, um hohe Übergangswiderstände an der Grenzfläche zwischen Referenzelektrode und Betonoberfläche zu minimieren. Während der Durchführung der Messungen sollte keine Wasseransammlung auf den zu untersuchenden Flächen vorhanden sein.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Als Abrechnungseinheit gilt 1 Quadratmeter Potentialfeldmessung, einschließlich der Kosten für Ausrüstung, Material, Transport, durchgeführte Dienstleistungen,</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Datenauswertung und die graphische Aufbereitung der Ergebnisse in einem Übersichtsplan (mindestens im Format DIN A3 und im Maßstab 1:100).</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Als Fläche wurde die gesamte Bodenfläche angegeben:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Parkdeck B: 750m²</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Parckdeck G: 785m²</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Potentialfeldmessung Bodenfläche</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAGIFJI" RNoPart="40">
+          <Qty>120.000</Qty>
+          <QU>m²</QU>
+          <Description ID="R20250404062544754000037">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Potentialfeldmessung Sockelfläche</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Durchführung flächiger Potentialfeldmessungen gemäß DGZfP-Merkblatt B3 an Bodenfläche mit einem Messraster von maximal 0,15 x 0,15 m.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vor den Messungen ist es erforderlich, die Betonoberflächen angemessen zu befeuchten, um hohe Übergangswiderstände an der Grenzfläche zwischen Referenzelektrode und Betonoberfläche zu minimieren. Während der Durchführung der Messungen sollte keine Wasseransammlung auf den zu untersuchenden Flächen vorhanden sein.</span>
+               <br/>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Als Abrechnungseinheit gilt 1 Quadratmeter Potentialfeldmessung, einschließlich der Kosten für Ausrüstung, Material, Transport, durchgeführte Dienstleistungen,</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Datenauswertung und die graphische Aufbereitung der Ergebnisse in einem Übersichtsplan (mindestens im Format DIN A3 und im Maßstab 1:100).</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Parkdeck B: 74m²</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Parckdeck G: 69,5m²</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Potentialfeldmessung Sockelfläche</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBAGMAHI" RNoPart="50">
+          <Qty>815.000</Qty>
+          <QU>m²</QU>
+          <Description ID="R20250404062544778000039">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Betonoberfläche Bodenfläche</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vor dem Einbau der Anode ist die Betonoberfläche mit</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">einem geeigneten Bewehrungsortungsgerät die</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Betondeckung zu ermitteln.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Das Messraster wird auf 25 x 25 cm festgelegt.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport, Arbeitsgerüste und</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Leistungen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Als Fläche wurde die gesamte Bodenfläche angegeben:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Parkdeck B: 750m²</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Parckdeck G: 785m²</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Betonüberdeckung Bodenfläche</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBCIAAAA" RNoPart="60">
+          <Qty>120.000</Qty>
+          <QU>m²</QU>
+          <Description ID="R20250404062544797000041">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Betonoberfläche Sockelfläche</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vor dem Einbau der Anode ist die Betonoberfläche mit</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">einem geeigneten Bewehrungsortungsgerät die</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Betondeckung zu ermitteln.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Das Messraster wird auf 25 x 25 cm festgelegt.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Messungen sind zu protokollieren und im QM-Ordner</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">abzulegen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport, Arbeitsgerüste und</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Leistungen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Als Fläche wurde die gesamte Sockelfläche angegeben:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Parkdeck B: 74m²</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Parckdeck G: 69,5m²</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Betonüberdeckung Sockelfläche</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBCIDBNI" RNoPart="70">
+          <Qty>20.000</Qty>
+          <QU>St</QU>
+          <Description ID="R20250404062544815000043">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Messung des Oberflächenwiderstands des Altbetons mittels Wenner-Verfahren.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Die Messpunkte sind in einem Plan zu verorten und im QM-Ordner abzulegen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Oberflächenwiderstandsmessung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBCIENOI" RNoPart="80">
+          <Qty>5.000</Qty>
+          <QU>St</QU>
+          <Description ID="R20250404062544824000044">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Ermittlung der Karbonatisierungstiefe durch Aufsprühen von Phenolphtalein-Lösung auf frische Ausbruchsflächen nach Richtlinie des DAfStb, Teil 3, Abschnitt 3.1.1, Zeile 4.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Die Lage der Untersuchungsstellen sind mit der Bauleitung abzustimmen.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Das Ergebnis ist zu protokollieren.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Ermittlung der Karbonatisierungstiefe</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBCIGHNI" RNoPart="90">
+          <Qty>5.000</Qty>
+          <QU>St</QU>
+          <Description ID="R20250404062544835000045">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Kontinuitätsmessung der Bewehrung als Nachweis der</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">elektrisch leitenden Verbindung zwischen den Bewehrungsstählen innerhalb des zu schützenden</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Bauteils.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Anforderung nach DIN EN ISO 12696:</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">maximaler Widerstand &#x3c; 1 Ohm</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Die Messung ist pro Schutzbereich mindestens zehn mal an statistisch über die Fläche verteilten Punkten durchzuführen. Im Falle einer ungenügenden durchleitenden Verbindung muss diese hergestellt werden (gesonderte Vergütung). Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Einschließlich aufstemmen der Bewehrung sowie dem nachfolgenden erneuten Verschluss sowie aller erforderlichen Geräte, Material und Arbeiten.</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Abrechnung pro Schutzbereich.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kontinuitätsmessung der Bewehrung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBCIIEMI" RNoPart="100">
+          <Qty>10.000</Qty>
+          <QU>St</QU>
+          <Description ID="R20250404062544848000046">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Bauteilöffnungen</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:@Arial;font-size:10pt;Color:rgb(0,0,0);">Gezieltes Öffnen von Bauteilen durch Kernbohrungen oder Stemmarbeiten, um eine detaillierte Schadensanalyse durchzuführen. Ziel ist es auch, den Zustand der Bewehrung zu erfassen. Die Bauteilöffnungen werden dokumentiert und nach Abschluss der Untersuchungen fachgerecht verschlossen. Ziel ist es, versteckte Schäden aufzudecken und die Materialbeschaffenheit zu analysieren.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Bauteilöffnungen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBCIKCII" RNoPart="5">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Regiearbeiten</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBCILDKA" RNoPart="10">
+          <Qty>1.000</Qty>
+          <QU>h</QU>
+          <Description ID="R20250404062544860000048">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Für Arbeiten und Leistungen, die nicht im LV aufgeführt </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">sind, werden inkl. aller Zuschläge und Nebenkosten </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">folgende Stundensätze berechnet. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Facharbeiter</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Abrechnung der Stunden erfolgt über Nachweise, die </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">vom Bauleiter unterschrieben sein müssen. </span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Stundensätze Facharbeiter</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBCIMPOI" RNoPart="20">
+          <Qty>1.000</Qty>
+          <QU>h</QU>
+          <Description ID="R20250404062544869000049">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Für Arbeiten und Leistungen, die nicht im LV aufgeführt </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">sind, werden inkl. aller Zuschläge und Nebenkosten </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">folgende Stundensätze berechnet. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vorarbeiter </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Abrechnung der Stunden erfolgt über Nachweise, die </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">vom Bauleiter unterschrieben sein müssen. </span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Stundensätze Vorarbeiter</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBCIOLLI" RNoPart="30">
+          <Qty>1.000</Qty>
+          <QU>h</QU>
+          <Description ID="R20250404062544878000050">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Für Arbeiten und Leistungen, die nicht im LV aufgeführt </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">sind, werden inkl. aller Zuschläge und Nebenkosten </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">folgende Stundensätze berechnet. </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Helfer</span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Abrechnung der Stunden erfolgt über Nachweise, die </span>
+              </p>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">vom Bauleiter unterschrieben sein müssen. </span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Stundensätzer Helfer</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBAHAJII" RNoPart="6">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Dokumentation</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBAHBKKA" RNoPart="10">
+          <Qty>1.000</Qty>
+          <QU>St</QU>
+          <Description ID="R20250404062544887000052">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Erstellung eines Untersuchungsberichtes, der genaue Umfang und Inhalt ist vor Baubeginn abzustimmen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Erstellung eines Untersuchungsberichtes</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+   </BoQBody>
+  </BoQ>
+ </Award>
+</GAEB>

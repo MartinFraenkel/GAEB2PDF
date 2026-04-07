@@ -1,0 +1,3330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GXML Toolbox V3.3 R20210630;  http://www.gaeb-toolbox.de/ 
+ gtcConverter.dll used version 2021.08.25  -->
+<GAEB xmlns="http://www.gaeb.de/GAEB_DA_XML/DA81/3.2">
+ <GAEBInfo>
+  <Version>3.2</Version>
+  <VersDate>2013-10</VersDate>
+  <Date>2023-05-10</Date>
+  <Time>14:53:44</Time>
+  <ProgSystem>/ GXML Toolbox V3.3 R20210630</ProgSystem>
+  <ProgName>iTWO_64 V11.0.520</ProgName>
+ </GAEBInfo>
+ <PrjInfo>
+  <NamePrj>2023_04_14</NamePrj>
+  <LblPrj>Unterschleißheim Adalbert-Stifter-Str</LblPrj>
+  <Cur>EUR</Cur>
+  <CurLbl>Euro</CurLbl>
+  <AlterBidPerm>Yes</AlterBidPerm>
+ </PrjInfo>
+ <Award>
+  <DP>81</DP>
+  <AwardInfo>
+   <Cur>EUR</Cur>
+   <CurLbl>Euro</CurLbl>
+  </AwardInfo>
+  <BoQ ID="AAAAAAAAIBGKAAAA">
+   <BoQInfo>
+    <Name>LV</Name>
+    <LblBoQ>Nebenangebot cab.one</LblBoQ>
+    <Date>2023-05-10</Date>
+    <OutlCompl>AllTxt</OutlCompl>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Titel</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Bereich</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Abschnitt</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Item</Type>
+     <Length>3</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+   </BoQInfo>
+   <BoQBody>
+    <BoQCtgy ID="AAAAAAAAIBIFAAAA" RNoPart="0">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Baustelleneinrichtung</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="AAAAAAAAIBIFBDIA" RNoPart="1">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Baustelleneinrichtung</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <BoQCtgy ID="AAAAAAAAIBIFCFMI" RNoPart="1">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Baustelleneinrichtung</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBIFDIBA" RNoPart="10">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230503165903733000899">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustelleneinrichtung</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Baustelleneinrichtung</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+    <BoQCtgy ID="AAAAAAAAIBIGAAAA" RNoPart="20">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Montage KKS-System (KKS-Arbeiten)</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <Remark ID="AAAAAAAAIBIGBDIA">
+       <Description ID="R20230503155818768000796">
+        <CompleteText>
+         <DetailTxt>
+          <Text>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">GrundlagedesFachteilsKKSdiesesLVsistdieAusführungsplanung,BerichtP1418/22&#x22;Instandsetzungsvariante:KathodischerKorrosionsschutz(KKS)&#x22;.DieKenntnisistfürdieAngebotserstellungobligatorisch.Vorbemerkung / Vertragstext</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);"> </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Regelwerke und zusätzliche technische Vertragsbedingungen:</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);"> </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);"> </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Regelwerke</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);"> </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Für die Installation von kathodischen Korrosionsschutzanlagen im Stahlbetonbau gelten besondere Anforderungen an die Ausführenden. Daher müssen zusätzlich zu den für Instandsetzungsmaßnahmen im Stahlbetonbau obligatorischen Regelwerken, die jeweils aktuelle Fassung folgender Dokumente (Wertung in genannter Reihenfolge) beachtet werden:</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);"> </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- DIN EN ISO 12696 &#x22;Kathodischer Korrosionsschutz von Stahl in Beton&#x22;</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- DIN EN ISO 15257 &#x22;Kathodischer Korrosionsschutz - Qualifikationsgrade von mit </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  kathodischem Korrosionsschutz befassten Personen - Grundlage für ein </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  Zertifizierungsverfahren&#x22; </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Normenreihe DIN EN 1504</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- RiLi-SIB &#x22;DAfStb-Richtliniefür Schutz und Instandsetzung von Betonbauteilen&#x22;</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Technische Regel Instandhaltung von Betonbauwerken (TR Instandhaltung)</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Empfehlungen des DAfStb zu den erforderlichen Nachweisen der Bauprodukte </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  für den kathodischen Korrosionsschutz (KKS) im Betonbau</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);"> </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Nicht explizit aufgeführt werden Normen und Regelwerke deren Anwendung bei Berücksichtigung der o.g. Regelwerke obligatorisch ist.</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);"> </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);"> </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Besondere Anforderungen an die Ausführenden:</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);"> </span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Aufgrund der besonders hohen Anforderungen an die Ausführungsqualität, welche bei Anwendung des kathodischen Korrosionsschutzes erforderlich sind, müssen die im Rahmen der Installation des KKS-Systems beteiligten Firmen über entsprechend ausgebildetes Fachpersonal verfügen. Die Qualifikationsgrade Grad 2 und Grad 3 nach DIN EN ISO 15257, bzw. vergleichbare Qualifikationen, sind daher im Rahmen der Angebotsphase, seitens der Bieter nachzuweisen. Sofern ein Bieter ausschließlich über zertifiziertes Fachpersonal nach Grad 3 oder höher verfügt, muss gewährleistet sein, dass die Bauausführung durch Grad 3, oder höher, zertifizierte Personen durchgeführt wird. In diesem Fall kann auf den Nachweis der Qualifikation nach Grad 2 verzichtet werden.</span>
+           </p>
+           <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+            <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Während der Bauausführung muss seitens der Ausführenden dafür Sorge getragen werden, dass sämtliche KKS-Arbeiten ausschließlich durch zertifiziertes Fachpersonal, bzw. auf Anweisung von zertifiziertem Fachpersonal und im Sinne der DIN EN ISO 15257 durchgeführt werden. Die Wartung und Betreuung der Anlage nach ihrer Fertigstellung sowie das Einregeln muss durch eine nach DIN EN ISO 15257 Grad-3 zertifizierte Person erfolgen.</span>
+           </p>
+          </Text>
+         </DetailTxt>
+         <OutlineText>
+          <OutlTxt>
+           <TextOutlTxt/>
+          </OutlTxt>
+         </OutlineText>
+        </CompleteText>
+       </Description>
+      </Remark>
+      <BoQCtgy ID="AAAAAAAAIBIGCIHI" RNoPart="10">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Planung und Vorbereitung</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <BoQCtgy ID="AAAAAAAAIBIGDKMA" RNoPart="10">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Qualitätsmanagement</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Remark ID="AAAAAAAAIBIGENAI">
+            <Description ID="R20230503155818799000799">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">ImZugederSicherstellungeineshohenAusführungsstandardswährendderBauausführungisteinQualitätsmanagementplan(QM-Plan)zuerstellenunddemBauherrnvorBeginnderArbeitenvorzulegen.EingeeigneterStandardfürdasQualitätsmanagementistdieISO9001.BeiderAngebotserstellungistinsbesonderedasKap.9derDIN EN ISO12696(SystemaufzeichnungenundDokumentation)zubeachten.AlleAusführungsplänesowieProtokolleallerlaufendenMessungensindineinemQM-OrdnerständigaufderBaustellevorzuhaltenundaufVerlangenderBauherrschaftbzw.ihremVertretervorzuzeigen.Hinweistext</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt/>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Remark>
+           <Item ID="AAAAAAAAIBIGFNNI" RNoPart="1">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230503155818834000800">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Alle Komponenten des KKS Systems sowie ihr jeweiliger Einbauort müssen als Teil der Anlagendokumentation in Übersichts- und Positionierungsplänen (Minimum DIN-A3) grafisch dargestellt werden. Die Ausführungspläne sind - falls erforderlich - den örtlichen Gegebenheiten entsprechend anzupassen. Dafür stehen der ausführenden Firma die Ausführungspläne im pdf-Format zur Verfügung.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Jede Schutzzone muss in einem übersichtlichen Plan dargestellt sein.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Positionierung der Anoden, der Sensoren sowie der Anoden- und Kathodenanschlüsse sind, soweit nicht in der Regelplanung festgelegt, in Abstimmung mit der KKS-Fachplanung eindeutig festzulegen, in Pläne einzuzeichnen und zu vermaßen. Es müssen die  Verkabelungspläne angepasst werden, in denen für jede Schutzzone die Positionen der Verteilerkästen sowie den Verlauf der Kabel eindeutig verzeichnet ist. Es müssen Aufbau- und Verdrahtungspläne angepasst werden, welche detaillierte Angaben zu Leiterdimensionierung und -codierung umfassen. Die Farbkodierung ist nach der geltenden Fassung der DIN EN ISO 12696 vorzunehmen. Zusätzlich ist eine Übersichtsliste aller Verteiler- und Einspeisedosen mit detaillierten Angaben zu Art und Position, mit eindeutiger Zuordnung zu den in den Plänen verzeichneten Verteiler- und Einspeisedosen zu erstellen. Die Ausführungspläne sind laufend anzupassen und bei der Abnahme als Bestandspläne mit der Dokumentation dem Bauherrn zu übergeben (Eigene Position).</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Anpassung der Bauausführungspläne</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBIGHLKI" RNoPart="2">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230503155818901000801">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">In dieser Position werden sämtliche Messungen (mit Ausnahme der Messungen, die in nachfolgenden Positionen gesondert aufgeführt sind), die vor, während und nach den KKS-Installationsarbeiten in ausreichender Anzahl durchgeführt werden müssen, erfasst. </span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Hierzu zählen:</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Kontrolle der Referenzelektroden, Widerstandssensoren </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  und Temperatursensoren</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Kontrolle der Bewehrungsanschlüsse</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Kontrolle Anodenanschlüsse</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Kontrolle der Verteilerdosen</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Überprüfung der elektrischen Kontinuität des Anodenkreises </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  einer Schutzzone</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Kurzschlusskontrolle zwischen Anodenkreisen benachbarter </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  Schutzzonen</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Kurzschlussprüfung zwischen Anode und Bewehrung durch </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  Polarisationsmessungen vor und während der Anoden- </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  einbettung</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Kurzschlussprüfung zwischen Anode und Bewehrung durch </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  Polarisationsmessungen nach Fertigstellung des Anoden- </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  systems</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Verdrahtungsprüfung der Gleichrichter</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Überprüfung aller Messleitungen, Schutzstromleitungen, </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  Klemmen und Anschlüsse in/und zwischen Schaltschrank </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  und Verteilerdosen</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Probepolarisationen inkl. Depolarisationsmessung</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Ggf. Nachkontrolle der o.g. Punkte (z.B. nach Auflösung </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  eines Kurzschlusses)</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Ergebnisse der Prüfungen und Messungen sind zu protokollieren und im QM-Ordner abzuheften. Eine Kopie aller Messprotokolle sind mindestens wöchentlich beim AG bzw. bei der Bauleitung vorzulegen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Baubegleitende Messungen zur Sicherung der Ausführungsqualität</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBIGJMHI" RNoPart="20">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Vorbereitenden Arbeiten</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBIGKOMA" RNoPart="1">
+            <Qty>300.000</Qty>
+            <PredQty>300.000</PredQty>
+            <QU>m2</QU>
+            <Description ID="R20230503155818926000803">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Durchführen einer Betondeckungsmessung, im vorgegebenen</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Raster, Bauteil flächenorientiert, Fläche senkrecht, Ausführung in Einzelflächen,</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Bauteile Stützen, Wände ,</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Raster 30 cm / 30 cm.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Auswertung und Darstellung nach DBV Merkblatt</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x22;Betondeckung und Bewehrung&#x22;.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Rohdaten sind zusätzlich in digitaler Form zur</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Verfügung zu stellen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Betondeckungsmessung vollflächig</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBIGMOAI" RNoPart="2">
+            <Qty>120.000</Qty>
+            <PredQty>120.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155818944000804">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Betonwiderstandsmessungen an repräsentativen Bereichen der Stützen und Wandflächen in vier unterschiedlichen Höhen über OK Fundament (3, 40,  80 und 120 cm) mit Wennersonde.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Beschichtungsreste dürfen nicht auf der Betonoberfläche vorhanden sein. Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. Eine Kopie der Messprotokolle ist dem AG bzw. der Bauleitung direkt nach Abschluss der Messungen vorzulegen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">1 Verrechnungseinheit (VE) = 4 Einzelmessungen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Betonwiderstandsmessungen Stützen- und Wandflächen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBIGOJKI" RNoPart="3">
+            <Qty>60.000</Qty>
+            <PredQty>60.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155818964000805">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Kontrollmessung zur elektrischen Durchleitung der Bewehrung innerhalb einzelner Schutzzonen. Der Gleichstrom-Widerstand zwischen zwei beliebigen Punkten innerhalb einer Zone darf maximal 1,0 Ohm betragen. Die Messungen sind an mindestens 5 statistisch über Abwicklung der Stützen und Wandflächen einer Schutzzone durchzuführen. Bei Anwendung einer Gleichstrommessung mit einem Multimeter ist je Messpunkt die Polarität am Messgerät einmal zu wechseln. Im Falle ungenügender elektrischer Durchleitung muss diese hergestellt werden. Die Vergütung für die Erstellung der elektrisch leitenden Verbindung erfolgt in einer gesonderten Position. In diese Position sind die erforderlichen Stemmarbeiten zum Freilegen der Bewehrung [B/L/T ca. 10cm/10cm/7cm] sowie das fachgerechte Verschließen der Stemmstellen mit einem geeigneten, nachweislich dauerhaft leitfähigen Mörtel inklusive erforderlicher Haftbrücke einzukalkulieren. Die vorhandene Bewehrung ist vor Beginn der Arbeiten zu orten und darf durch die Ausführung nicht beschädigt werden. Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. Eine Kopie der Messprotokolle ist dem AG bzw. der Bauleitung direkt nach Abschluss der Messungen vorzulegen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Das gesamte Abbruchmaterial ist in Containern zu lagern</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">und zu entsorgen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Abrechnungseinheit: 1 Messung zwischen zwei unterschiedlichen Punkten, inkl. Geräte, Material, Transport und Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Kontrolle der elektrischen Durchleitung - Stützen und Wandflächen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBINAHMI" RNoPart="4">
+            <Qty>10.000</Qty>
+            <PredQty>10.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155818989000806">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Kontrollmessung zur elektrischen Durchleitung der Einbauteile gegen die Bewehrung der jeweiligen Schutzzone. Der Gleichstrom-Widerstand zwischen dem Einbauteil und einem beliebigen Punkt auf der Bewehrung innerhalb einer Zone darf maximal 1,0 Ohm betragen. Die Messungen sind an allen Einbauteilen im Einflussbereich des KKS (bis 0,5 m ausserhalb einer Schutzzone) Stützen durchzuführen. Bei Anwendung einer Gleichstrommessung mit einem Multimeter ist je Messpunkt die Polarität am Messgerät einmal zu wechseln. Im Falle ungenügender elektrischer Durchleitung muss diese hergestellt werden. Die Vergütung für die Erstellung der elektrisch leitenden Verbindung erfolgt in einer gesonderten Position.  Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. Eine Kopie der Messprotokolle ist dem AG bzw. der Bauleitung direkt nach Abschluss der Messungen vorzulegen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Abrechnungseinheit: 1 Messung zwischen einem Einbauteil und der Bewehrung, inkl. Geräte, Material, Transport und Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Kontrolle der elektrischen Durchleitung der Einbauteile</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Remark ID="AAAAAAAAIBINCENI">
+            <Description ID="R20230503155819012000807">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">BeiKKSmussdiegesamteBewehrunginnerhalbeinerSchutzzoneelektrischmiteinanderverbundensein.AuchmetallischeEinbauteile(z.B.Abflussrohre)schließtdasmitein.Hinweistext</span>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Sind einzelne Bewehrungsstäbe nicht verbunden, so erhalten diese im einfachsten Fall keinen Schutz. Streuströme aus der KKS-Anlage können die Korrosionsgefährdung  an diesen isolierten auch verstärken und im schlimmsten Fall sogar den tatsächlichen Korrosionsabtrag erhöhen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt/>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Remark>
+           <Item ID="AAAAAAAAIBINDFCA" RNoPart="5">
+            <Provis>WithTotal</Provis>
+            <Qty>20.000</Qty>
+            <PredQty>20.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819031000808">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Herstellen einer dauerhaft elektrisch leitenden Verbindung bei örtlich fehlenden elektrischer Kontinuität zwischen Teilen der Bewehrung der zu schützenden Stahlbetonbauteile durch Anschweißen. Ziel ist das Herstellen eines dauerhaft niedrigen elektrischen Widerstandes &#x3c; 1,0 Ohm zwischen den betreffenden Bewehrungsteilen. In diese Position einzukalkulieren sind die erforderlichen Stemm-/Schlitzarbeiten zum Freilegen der Bewehrung [BxLxT ca. 5cmx15cmx7cm] sowie das fachgerechte Verschließen der Stemmstellen mit einem geeigneten, nachweislich dauerhaft leitfähigen Mörtel. Die vorhandene Bewehrung ist vor Beginn der Arbeiten zu orten und darf durch die Ausführung nicht beschädigt werden. Die Abrechnung erfolgt pro Stück hergestellter elektrisch leitender Verbindung. </span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Das gesamte Abbruchmaterial ist in Containern zu lagern</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">und zu entsorgen.</span>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                 <ComplCaption>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt Reprofilierungsmörtel:</span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                  <br/>
+                  <br/>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt Reprofilierungsmörtel:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB1[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Herstellen der elektrischen Durchleitung Stützen- und Wandflächen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBINFDLI" RNoPart="6">
+            <Provis>WithTotal</Provis>
+            <Qty>10.000</Qty>
+            <PredQty>10.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819053000809">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Herstellen der elektrischen Kontinuität mittels geschweißter Verbindung zwischen Stahleinbauteilen und der zu schützenden Bewehrung. In diese Position einzukalkulieren sind die erforderlichen Stemm-/Schlitzarbeiten zum Freilegen der Bewehrung [B/L/T = 5cm/15cm/5cm] sowie das fachgerechte Verschließen der Stemmstellen mit einem geeigneten, nachweislich dauerhaft leitfähigen Mörtel, die erforderliche Haftbrücke ist einzukalkulieren. Die vorhandene Bewehrung ist vor Beginn der Arbeiten zu orten und darf durch die Ausführung nicht beschädigt werden. Die Abrechnung erfolgt pro Stück hergestellter elektrisch leitender Verbindung.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Das gesamte Abbruchmaterial ist in Containern zu lagern</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">und zu entsorgen.</span>
+                 <br/>
+                </p>
+                <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                 <ComplCaption>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt Reprofilierungsmörtel:</span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                  <br/>
+                  <br/>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt zur Reprofilierung:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB1[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Metallische Einbauteile in den Kathodenkreis einbinden</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBINHBKI" RNoPart="7">
+            <Qty>300.000</Qty>
+            <PredQty>300.000</PredQty>
+            <QU>m²</QU>
+            <Description ID="R20230503155819075000810">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die zu schützende Oberfläche ist mittels eines geeigneten Hochspannungsgeräts ganzflächig zu prüfen und die detektierten metallischen Bestandteile (z.B. Bindedrähte) sind zu entfernen oder zu isolieren. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Prüfung auf metallische Bestandteile</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBININPA" RNoPart="8">
+            <Provis>WithTotal</Provis>
+            <Qty>100.000</Qty>
+            <PredQty>100.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819093000811">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Entfernen von Kleineisenteilen (z.B. Bindedrähte, Nägel etc.) z.B. durch Stemmen und Reprofilieren. Das Material zur Reprofilierung muss nachweislich KKS-geeignet sein, die erforderliche Haftbrücke ist einzukalkulieren. Die Betonoberfläche muss nach dem Entfernen wieder hergestellt werden und eine ausreichende Rauheit für den anschließenden Spritzmörtel- bzw. Betonersatzauftrag zur Anodeneinbettung aufweisen.</span>
+                 <br/>
+                </p>
+                <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                 <ComplCaption>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt Reprofilierungsmörtel:</span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                  <br/>
+                  <br/>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt zur Reprofilierung:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB1[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Entfernen von Kleineisenteilen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBINKLBI" RNoPart="9">
+            <Provis>WithTotal</Provis>
+            <Qty>200.000</Qty>
+            <PredQty>200.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819114000812">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Elektrisches und elektrolytisches Isolieren von metallischen Bestandteilen in den mit KKS zu schützenden Bodenflächen der Tiefgarage mit einem geeigneten Verfahren. Z.B. durch Isolieren mit ionendichtem Epoxidharz (AHEAD-BlockCoat). Fläche &#x3c; 0,01 m². Das Epoxidharz ist in zwei Arbeitsgängen, gemäß den Herstellerangaben aufzutragen und zur Gewährleistung des Haftverbundes mit dem  nachträglich zu applizierenden Spritzmörtel / Betonersatzsystem ausreichend abzusanden.</span>
+                 <br/>
+                </p>
+                <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                 <ComplCaption>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt zur Isolierung:</span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                  <br/>
+                  <br/>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt zur Isolierung:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB1[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Isolieren von metallischen Bestandteilen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBINMMAI" RNoPart="20">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Anodeneinbau</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <BoQCtgy ID="AAAAAAAAIBINNOFA" RNoPart="10">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Installationsarbeiten KKS für die Stützen- und Wandflächen</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBINPAIA" RNoPart="1">
+            <Qty>60.000</Qty>
+            <PredQty>60.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819135000815">
+             <CompleteText>
+              <ComplTSA>Yes</ComplTSA>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Messanschluss bis zur Verteilerdose:</span>
+                 <TextComplement MarkLbl="61" Kind="Owner">
+                  <ComplCaption/>
+                  <ComplBody>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Herstellen von Bewehrungs- und Messanschlüssen für die Stützen- und Wandflächen als Schweißverbindung. Der Stahl ist SA 2 nach DIN EN 12944-4 zu strahlen. Die Kabelverbindung muss mechanisch belastbar sein und einen Widerstand kleiner 0,01 Ohm über die gesamte Designlebensdauer haben. Das Anschlusskabel ist in Einem bis zur Verteilerdose zu verlegen. Der Widerstand zwischen Kabelende und einem beliebigen Punkt des Bewehrungsnetzes darf 1,0 Ohm nicht überschreiten.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Nach der Herstellung der Bewehrungsanschlüsse ist die Betonoberfläche wieder mit einem hydraulisch abbindenden Mörtel zu reprofilieren. Der Mörtel muss den Anforderungen der DIN EN ISO 12696 Abs. 5.10 genügen.</span>
+                 <br/>
+                </p>
+                <TextComplement MarkLbl="62" Kind="Bidder" Empty="Yes">
+                 <ComplCaption>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Kabeltypen:</span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                  <br/>
+                  <br/>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Kabeltypen:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Bewehrungsanschluss bis zur Verteilerdose:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB1[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                </p>
+                <TextComplement MarkLbl="63" Kind="Bidder" Empty="Yes">
+                 <ComplCaption>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Messanschluss bis zur Verteilerdose: </span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                  <br/>
+                  <br/>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Messanschluss bis zur Verteilerdose: </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB2[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Das Anschlusskabel wird gesondert vergütet.</span>
+                 <br/>
+                 <br/>
+                 <TextComplement MarkLbl="64" Kind="Bidder" Empty="Yes">
+                  <ComplCaption>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt zur Reprofilierung</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt Reprofilierungsmörtel:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB3[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Bewehrungs- und Messanschlüsse</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBIHAPOA" RNoPart="2">
+            <Qty>275.000</Qty>
+            <PredQty>275.000</PredQty>
+            <QU>m²</QU>
+            <Description ID="R20230503155819156000816">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von Ti/MMO-Netzanoden zum Schutz der Bewehrung in den Stützen- und Wandflächen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Anodengitter auf Titanbasis mit Edelmetallmischoxidbeschichtung (Ti/MMO), Rubidiumbeschichtung , werden umlaufend auf der vorbereiteten und fertig reprofilierten zu schützenden Betonoberfläche (Wandsockel gemäß Regelplanung KKS) mit Hilfe von kreuzförmigen Kunststoffdübeln befestigt, dass die Anodengitter möglichst dicht am Beton anliegen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Der Abstand der Befestigung ist so zu wählen, dass die Gitternetzanoden beim Einbau des Einbettmörtels ortsfest bleiben. Der Bohrstaub beim Bohren der Dübellöcher ist sofort abzusaugen. Die Befestigung ist so zu wählen, dass die Gitternetzanode beim Einbetten ortsfest bleibt und von der später aufgebrachten Haftbrücke sowie dem Einbettmörtel vollständig umhüllt wird. Falls die Einbettung im Spritzverfahren erfolgt, müssen die Anoden derart befestigt, dass die durch den Spritzvorgang eingebrachte Energie nicht zum Verschieben oder Ablösen der Anodengitter führt. Der Abstand der Anodengitter zum Boden darf nicht mehr als 5 cm betagen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Flächen senkrecht, Bodenneigung waagrecht, (bis 5% geneigt)</span>
+                 <br/>
+                </p>
+                <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                 <ComplCaption>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt Ti/MMO-Netzanode:</span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                  <br/>
+                  <br/>
+                  <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt Ti/MMO-Netzanode:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB1[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Ti/MMO Netzanoden Stützen- und Wandflächen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBIHCOJI" RNoPart="3">
+            <Qty>30.000</Qty>
+            <PredQty>30.000</PredQty>
+            <QU>m2</QU>
+            <Description ID="R20230503155819179000817">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Zulage zu Pos. 20.10.02 Anodeneinbettung bei Wandsockeln bis 25% geneigt (Rampe Tiefgarage)</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Zulage zu Pos. 20.10.02 Anodeneinbettung bis 25% geneigt</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBIHEJHI" RNoPart="4">
+            <Qty>130.000</Qty>
+            <PredQty>130.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819196000818">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von Anodenanschlüssen für die Stützen und Wandflächen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Andenanschlüsse dienen gleichzeitig als Primäranoden. Der Anodenanschluss besteht aus ca. 80 cm Titandraht verbunden mit einem Andenanschlusskabel durch Schweißen, Kerben und Schrumpfen angebracht. Die Verbindung Titandraht-Kabel muss vor Feuchtigkeit dauerhaft geschützt werden. Die Kabelverbindung muss mechanisch belastbar sein. Die Verbindung muss einen ausreichenden elektrisch leitenden Kontakt (&#x3c; 0,1 Ohm) dauerhaft gewährleisten. Die Anschlusskabel werden in einem vom Anodenanschluss in im Einbettmörtelan der Wand bis oberhalb der Schutzfläche und von dort in einem Kabelkanal oder Leerrohr bis zur nächsten Abzweigdose geführt. Die Qualitätskontrolle erfolgt an allen hergestellten Verbindungsstellen durch elektrische Gleichstrom- Widerstandsmessung. Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. Eine Kopie der Messprotokolle ist dem AG bzw. der Bauleitung direkt nach Abschluss der Messungen vorzulegen.Die Punktschweißung (Titandraht/Anodengitter) muss an jedem Kreuzungspunkt erfolgen und muss der mechanischen Belastung beim Einbringen des Einbettmörtels standhalten.Es ist eine Widerstandskontrolle zur Überprüfung der elektrischen Anschlüsse durchzuführen.Für Anschlüsse und Zuleitungen zur Ti/MMO-Anode, welche im metallisch direkten Kontakt zu dieser stehen, dürfen nur Komponenten aus Titan verwendet werden.Fabrikat - Primäranode: Titandraht, ASTM B265 Grad 1, Ø = 3 mm</span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotener Kabeltyp Anodenanschluss bis zur Verteilerdose:</span>
+                 <TextComplement MarkLbl="60" Kind="Bidder" Empty="Yes">
+                  <ComplCaption/>
+                  <ComplBody>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Das Anschlusskabel wird gesondert vergütet.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Anodenanschlüsse Stützen- und Wandflächen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBIHGIGI" RNoPart="5">
+            <Qty>300.000</Qty>
+            <PredQty>300.000</PredQty>
+            <QU>m2</QU>
+            <Description ID="R20230503155819222000819">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Flächen aufgehender Bauteile (Wände, Stützen) nach dem Einbau des KKS- Anodengitters reingen, absaugen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Flächen aufgehender Bauteile nach Anodeneinbau reinigen, absaugen.</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBIHIFMI" RNoPart="20">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Anodeneinbettung</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBIHJIBA" RNoPart="1">
+            <Qty>325.000</Qty>
+            <PredQty>325.000</PredQty>
+            <QU>m²</QU>
+            <Description ID="R20230503155819240000821">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die auf den Stützen- und Wandflächen befestigten Anodenbänder müssen mit einem, für den kathodischen Korrosionsschutz geeigneten, PCC-II (bzw. SPCC-II) Einbettmörtel (mit Vornässen), in Übereinstimmung mit den Vorgaben der DIN EN ISO 12696, der DIN EN 1504, der Rili-SIB und der TR Instandhaltung, so eingebettet werden, sodass sie vollflächig überdeckt werden und eine mängelfreie Oberfläche entsteht. Der Einbau des mineralischen Anodeneinbettmörtel an den Stützen- und Wandflächen geschieht im Verbund. Der Auftrag muss frisch in frisch mit der Haftbrücke, entsprechend der Anwendungsvorschriften des Herstellers, sowie der TR Instandhaltung, bzw. DAfStb Richtlinie Schutz und Instandsetzung von Betonbauteilen, zweilagig  erfolgen. Die mechanische Kompatibilität zum Bestandsbeton ist obligatorische Voraussetzung für die Produktwahl (-&#x3e; Altbetonklasse). Die Oberfläche soll feingriffig, verdichtet und geglättet werden (Ausführung am Übergang Wandsockel Bodenplatte als Hohlkehle). Die Kalkulation soll als vollständige Komplettleistung erfolgen. Die Ausführung erfolgt flächig auf den mit der Anodeninstallation versehenen Stützen- und Wandflächen. Der Mörtel dient zur Einbettung der an den Stützen und Wandflächen verlegten Anoden des KKS-Systems. </span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Schichtstärke mindestens 25 mm. </span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Im Regelfall (bei Betondeckungen &#x3e; 15 mm) werden die         25 mm Einbettmörtel auf das am Altbeton befestigte Anodengitter aufgetragen. </span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Bei Minderbetondeckungen, von unter 15 mm, ist die Betondeckung zunächst um 10 mm zu ergänzen. Danach wird das Anodengitter befestigt, und mit einen geeigneten Einbettmörtel, nach erfolger Untergrundvorbereitung und unter der Verwendung einer geeigneten Hafbrücke, mit einer Schichtdicke von 15 mm eingebettet. Die Gesamtschichtdicke beträgt wieder 25 mm. Der zusätzliche Aufwand dieses Verfahrens wird gesondert vergütet. </span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Ein etwaiger Mehrverbrauch der Haftbrücke für die vollständige Umhüllung der Ti/MMO-Gitternetzanoden ist zu berücksichtigen. Beim Einbau der Haftbrücke ist darauf zu achten, dass die Haftbrücke die Anoden vollkommen umhüllt und diese am vorhandenen Untergrund lückenlos verklebt wird. Während des Einbaus ist eine permanente Kurzschlussprüfung zwischen Anoden und Bewehrung durchzuführen und zu protokollieren. Beim Einbau des Einbettmörtels ist darauf zu achten, dass die Umhüllung der Anoden durch die Haftbrücke vollständig und funktionssicher erhalten bleibt. Beim Einbau ist weiterhin darauf zu achten, dass die Ti/MMO Gitternetznoden weder verschoben noch beschädigt werden. Für Schweiß- und Kabelverbindungen gilt selbiges. Dies ist durch geeignete Messungen nachzuweisen und zu protokollieren. Auf eine sorgfältige Nachbehandlung ist zu achten. Die Verwendung von Nachbehandlungsfilmen ist nicht zulässig. Der verwendete Anodeneinbetttmörtel muss einen ausreichenden Verbund zum Untergrund aufweisen. Oberflächenzugfestigkeiten mindestens 1,5 N/mm² (kleinster Einzelwert 1,0 N/mm²) betragen. Rautiefen und Oberflächenzugfestigkeiten sind im Interesse der AN selbstständig im Arbeitsverlauf zu überprüfen. </span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Flächen senkrecht, Bodenneigung waagrecht, (bis 5% geneigt)</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Herstellerangabe Anodeneinbettmörtel:    </span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB1[..............................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Herstellerangabe Anodeneinbettmörtel:  </span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB2[..............................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter auszufüllen </span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Freigabe der Anodeneinbettmörtels erfolgt durch den KKS- und Instandsetzungsplaner. </span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Es ist zu beachten, dass für die Anodeneinbettung dasselbe Material  wie zur Reprofilierung der Betonoberfläche (Schadstellenmörtel) zu verwenden ist. Beim Einbau im Spritzverfahren entfällt die Haftbrücke. In diesem Fall ist ein vollständiges Umhüllen der Anoden mit SPCC-II zu gewährleisten und die Entstehung von Spritzschatten sicher auszuschließen.</span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Einbetten der Anoden an den Stützen- und Wandsockeln</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBIHLLCI" RNoPart="2">
+            <Qty>30.000</Qty>
+            <PredQty>30.000</PredQty>
+            <QU>m2</QU>
+            <Description ID="R20230503155819275000822">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Zulage zu Pos. 20.20.01 Anodeneinbettung bei Wandsockeln bis 25% geneigt (Rampe Tiefgarage)</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Zulage zu Pos. 20.20.01 Wandsockel bis 25% geneigt</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Remark ID="AAAAAAAAIBIHNGEI">
+            <Description ID="R20230503155819293000823">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">BeiMinderbetondeckungen,vonunter15mm,istdieBetondeckungzunächstum10mmzuergänzen.DanachwirddasAnodengitterbefestigt,undmiteinengeeignetenEinbettmörtel,nacherfolgerUntergrundvorbereitungundunterderVerwendungeinergeeignetenHafbrücke,miteinerSchichtdickevon15mmeingebettet.DieGesamtschichtdickebeträgtwieder25mm.DerzusätzlicheAufwanddiesesVerfahrenswirdgesondertvergütet.Hinweis zu nachfolgenden Positionen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt/>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Remark>
+           <Item ID="AAAAAAAAIBIHOGIA" RNoPart="3">
+            <Qty>40.000</Qty>
+            <PredQty>40.000</PredQty>
+            <QU>m2</QU>
+            <Description ID="R20230503155819319000824">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Aufrauen der Bauteiloberfläche (Anodeneinbettmörtel) durch Hochdruckwasserstrahlen, Bauteil flächenorientiert, Bauteil über senkrecht, Deckenunterseite, Normalbeton, Wand- und Stützensockel. Vorbereitung des Untergrundes für die 2. Schicht Anodeneinbettmörtel</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Aufrauen Hochdruckwasserstrahlen Flächen mit Betondeckungserhöhungen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBIOACBI" RNoPart="4">
+            <Qty>40.000</Qty>
+            <PredQty>40.000</PredQty>
+            <QU>m2</QU>
+            <Description ID="R20230503155819337000825">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Aufnehmen, Sammeln und Transportieren der anfallenden verfahrensbedingten Vermischungen, Erschwernis gemäß Vorbemerkungen, sowie fachgerechte Entsorgung.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Für das Aufnehmen und Sammeln des Strahlwassers sind Pumpen und Nasssauger in ausreichender Anzahl und geeignete Absetzvorrichtungen einzusetzen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Eine Genehmigung zur Einleitung von vorgereinigtem Wasser ist vom AN einzuholen, auf der Baustelle vorzuhalten und auf Anforderung dem AG vorzulegen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Das (Ab-)Wasser muss ggf. neutralisiert werden.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Abrechnung erfolgt nach gestrahlter Fläche.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Verfahrensbedingte Vermischungen beseitigen Flächen Betondeckungserh.</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBIOBOHI" RNoPart="5">
+            <Qty>40.000</Qty>
+            <PredQty>40.000</PredQty>
+            <QU>m2</QU>
+            <Description ID="R20230503155819357000826">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Zulage zu Pos, 20.20.001,  Auftrag des Anodeneinbettmörtels in zwei getrennten Arbeitsgängen. </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Arbeitsablauf :</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Dicke der ersten Schicht zur Betondeckungserhöhung </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">10 mm, Erhärtung dieser Schicht, Anodeneinbau</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Untergrundvorbeitung gemäß Pos. 20.20.002, </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Dicke zweite Schicht 15 mm </span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Gesamtschichtstärke 25mm</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Materialkosten sind in Pos. 20.20.001 enthalten</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Zulage zu Pos. 20.20.001  Anodeneinbettm. in zwei getrl. Arbeitsgängen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Remark ID="AAAAAAAAIBIODKNI">
+            <Description ID="R20230503155819375000827">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">OberhalbderWandsockelmitKKSAnodeneinbettung(oberhalb50cmüberBoden)sollbeieventuellemWunschdesAGeinePutzschichtweitere50cmhoch,inderDickedesKKSSystems,25mm,aufgetragenwerden,umbeimein-undausparkendieSichtbarkeitderStützenaufdopplungzuverbessern.Hinweis zu nachfolgendern Eventualpositionen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt/>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Remark>
+           <Item ID="AAAAAAAAIBIOFCBA" RNoPart="6">
+            <Provis>WithoutTotal</Provis>
+            <Qty>50.000</Qty>
+            <PredQty>50.000</PredQty>
+            <QU>m2</QU>
+            <Description ID="R20230503155819393000828">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Haftbrücke mineralisch, kunststoffvergütet, für später aufzubringenden mineralischen Putz, auf Stütze, innen, rechteckig, 4-seitig, Untergrund Beton, </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TA1Hersteller und Typ [&#x27;....................................................&#x27;]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Haftbrücke mineralisch Stütze Beton</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBIOGNIA" RNoPart="7">
+            <Provis>WithoutTotal</Provis>
+            <Qty>50.000</Qty>
+            <PredQty>50.000</PredQty>
+            <QU>m2</QU>
+            <Description ID="R20230503155819413000829">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">2-lagiges Innenputzsystem DIN 18550-2 auf Stütze, rechteckig, 4-seitig, Putzgrund Beton, schalungsrau, Haftbrücke, Grundierung oder Putzverfestiger werden gesondert vergütet, Unterputz DIN EN 998-1 aus Kalkzement-Putzmörtel, Druckfestigkeitsklasse CS III (3,5 bis 7,5 N/mm2), Dicke Unterputz 20 mm, Oberputz aus Kalkzement-Putzmörtel, Putzoberfläche Qualitätsstufe 2 (Q2), gerieben, häuslicher Feuchtraum, Ausführung im 1. Untergeschoss, </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB1Hersteller und Typ [&#x27;....................................................&#x27;]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Innenputz 2lagig Stütze 4-seitig UP Kalkzement-Putzmörtel D 20mm OP</span>
+                  <br/>
+                  <span>Kalkzement-Putzmörtel gerieben</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBIOIJJI" RNoPart="8">
+            <Qty>150.000</Qty>
+            <PredQty>150.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230503155819433000830">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Oberkante des KKS-Einbettmörtels (oder auch KZM - Putzes) an aufgehenden Bauteilen im 45° Winkel abschrägen. Es sind Schleifgeräte mit Staubabsaugung zu verwenden. Anfallenden Verschmutzungen sind zu vollstängig zu beseitigen. Der anfallende Schleifstaub ist gemäß den Positionen 70.10.006 - 70.10.009 zu behandeln. Die Arbeiten sind in nicht zusammenhängenden Klein- und Kleinstflächen zu erledigen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Oberkanten des KKS-Einbettmörtels von aufgehenden Bauteilen abschrägen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBIOKJBA" RNoPart="30">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Installation und Inbetriebnahme der Anlage</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <BoQCtgy ID="AAAAAAAAIBIOLLFI" RNoPart="10">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Elektroinstallation: Sensoren &#x26; Elektrotechnik</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBIOMNKA" RNoPart="1">
+            <Qty>24.000</Qty>
+            <PredQty>24.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819453000833">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern und montieren von Referenzelektroden. Je Referenzelektrode ist ein stromloser Messanschluss in der Nähe der Referenzelektrode (möglichst am selben Bewehrungsstab), jedoch nicht näher als 50 cm von der Referenzelektrode entfernt einzubauen (Eigene Position). Die Referenzelektroden dürfen nicht in reprofilierte Bereiche eingebaut werden. Der Einbau soll so erfolgen, dass die chemische Umgebung des Bewehrungsstahls an der zu messenden Stelle nicht gestört oder verändert wird. Während des Einbaus der Referenzelektroden ist ein eindeutiger Positionierungsplan für die Referenzelektroden zu erstellen, anhand dessen dritte, ohne besondere Anlagenkenntnisse in der Lage sind, den Einbauort der Referenzelektroden zentimetergenau zu erkennen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Anschlusskabel für Referenzelektroden und Messanschlüsse sind in einem bis zur Verteilerdose zu führen. Referenzelektrode, Anschlusskabel, sowie deren Verlegung bis zur Verteilerdose ist in diese Position einzukalkulieren.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Kabel werden teils direkt in den Einbettmörtel eingebettet, teils im Kabelkanal geführt.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Bei der Verlegung und Befestigung der Kabel auf dem Boden und an der Wand im Schutzbereich muss der Abstand zwischen parallel verlegten Kabeln mindestens 15 mm betragen (Auffächerung) um eine optimale Einbettung zu gewährleisten.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Oberhalb der Schutzbereiche an den Wänden werden die Kabel in Kabelkanälen bis zur Verteilerdose geführt.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Leitungen sind mit Aderendhülsen in die Klemmleisten einzuführen.</span>
+                 <br/>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">An den Referenzelektroden ist eine Einbaukontrolle durchzuführen (Messen des Stahl / Beton Potentials sowie der Impedanz zwischen Referenzelektrode und Stahlbewehrung). Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. Eine Kopie der Ergebnisse ist nach Abschluss der Messungen dem AG bzw. der Bauleitung zu übergeben.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Das Einmessen der Referenzelektrode mit einer tragbaren Referenzelektrode basierend auf der flächigen Potentialfeldmessung (wird bauseits zur Verfügung gestellt) ist in diese Position einzukalkulieren.</span>
+                 <br/>
+                 <br/>
+                 <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                  <ComplCaption>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotene Referenzelektrode:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB3[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotener Reprofilierungsmörtel:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB4[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Referenzelektroden</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBIOOOKI" RNoPart="2">
+            <Qty>4.000</Qty>
+            <PredQty>4.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819483000834">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Betonwiderstandssensor zum dauerhaften Einbau in Stahlbeton liefern, einbauen und vermörteln.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Der Mörtel muss den Anforderungen der DIN EN ISO 12696 entsprechen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Anschlusskabel müssen für die Verwendung im Beton und für pH-Werte von 2 bis 14 geeignet sein. Die Anschlusskabel sind in einem bis zur Verteilerdose zu führen. Die Kabel werden teils direkt in den Einbettmörtel eingebettet, teils im Kabelkanal geführt. Bei der Verlegung und Befestigung der Kabel auf dem Boden und an der Wand im Schutzbereich muss der Abstand zwischen parallel verlegten Kabeln mindestens 15 mm betragen (Auffächerung) um eine optimale Einbettung zu gewährleisten.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Oberhalb der Schutzbereiche an den Wänden werden die Kabel in Kabelkanälen bis zur Verteilerdose geführt.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Leitungen sind mit Aderendhülsen in die Klemmleisten einzuführen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die erforderlichen Messknoten (A/D-Wandler) zur Erfassung der analogen Signale vom Messpunkt und der Weitergabe als digitales Signal zur Überwachungseinheit, sowie deren fachgerechte Verdrahtung sind ebenfalls einzukalkulieren.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Widerstandssensoren müssen ausreichend widerstandsfähig für die Installation und Auslagerung unter stark alkalischen Bedingungen sein. Dies gilt ebenfalls für die Kabelverbindungen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern, Einbauen und Einbetten von Widerstandssensoren.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Abgerechnet wird nach Stück Widerstandssensor inkl. Schneide-, Stemm- und Reprofilierungsarbeiten am Beton. </span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                  <ComplCaption>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Material Widerstandssensor:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB1[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Material Reprofilierungsmörtel:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB2[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">angebotener A/D-Wandler:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB3[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Betonwiderstandssensor</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBKAANMI" RNoPart="3">
+            <Qty>4.000</Qty>
+            <PredQty>4.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819509000835">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren eines Temperatursensors in den Beton an zwei repräsentativen Stellen entsprechend der Ausführungsplanung.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Temperatursensor sollen auf der Höhe der Bewehrungslage in den Beton mit Vergussmörtel eingebettet werden. Der Sensor und die Kabelanschlüsse sind ionendicht zu isolieren. Die Anschlusskabel sind in einem bis zur Verteilerdose zu führen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Das Kabel muss für die Verwendung im Beton und für pH-Werte von 2 bis 14 geeignet sein.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Abgerechnet wird nach Stück Temperatursensor inkl. Schneide-, Stemm- und Reprofilierungsarbeiten am Beton. </span>
+                 <br/>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                  <ComplCaption>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">anbebotener Typ Temperatursensor:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB3[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">angebotener A/D-Wandler:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB4[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Temperatursensor</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBHFFAAA" RNoPart="4">
+            <Qty>70.000</Qty>
+            <PredQty>70.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230510105732585000001">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">cab.one LPC (pro Channel)</span>
+                </p>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                  <ComplCaption>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>cab.one LPC (pro Channel)</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBKACKNI" RNoPart="5">
+            <Qty>24.000</Qty>
+            <PredQty>24.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819529000836">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                  <ComplCaption>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>cab.one PMU (pro Ref-Elektrode)</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBKAEIBI" RNoPart="6">
+            <Qty>4.000</Qty>
+            <PredQty>4.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819549000837">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                  <ComplCaption>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>cab.one RMU (pro Widerstand Sensor)</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBKAGFDI" RNoPart="7">
+            <Qty>4.000</Qty>
+            <PredQty>4.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819571000838">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                  <ComplCaption>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>cab.one RMU (pro Temp-Sensor)</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBKAICKI" RNoPart="8">
+            <Qty>20.000</Qty>
+            <PredQty>20.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819592000839">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von Verteilerdosen für die Anschlusskabel der Referenzelektroden und Messanschlüsse inklusive Klemmen und Anbauverschraubungen. In jeder Schutzzone sind Verteilerdosen mit verschraubbarem Deckel, Schutzklasse mindestens IP 54, anzubringen. Die Positionen der Verteilerdosen sind in die laufenden Ausführungspläne einzuzeichnen. Die Verteilerdosen müssen nach der Installation frei zugänglich sein, d.h. sie dürfen nicht in die Decke integriert werden. Die ordnungsgemäße Verdrahtung der Verteilerdosen ist zu überprüfen. Die Verteilerdosen müssen ausreichend dimensioniert sein, um ggf. die Messknoten (A/D-Wandler) aufnehmen zu können. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Auf dem Deckel sind die Verteilerdosen eindeutig zu beschriften.</span>
+                 <br/>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                  <ComplCaption>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB1[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Verteilerdosen für Einspeisung (Menge)</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBKANJAI" RNoPart="9">
+            <Qty>20.000</Qty>
+            <PredQty>20.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230503155819654000842">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern und montieren von Leitungsführungskanälen waagrecht an Wänden oder Deckenunterseiten nach DIN EN 50085 aus PVC hart einschließlich Deckel, systembedingter Form- und Verbindungsstücke für die schutzstromführenden Leitungen, die Sense-Leitungen sowie der Signalleitungen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Höhe x Breite = 60 mm x 40 mm</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Diese Kabelkanäle dienen zur Aufnahme der Kabel zwischen den Abzweigkästen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                  <ComplCaption>
+                   <span style="font-family:Campton Light;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Campton Light;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Campton Light;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Leitungsführungskanal 60 mm x 40 mm (Menge)</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBKAPFAI" RNoPart="10">
+            <Qty>800.000</Qty>
+            <PredQty>800.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230503155819673000843">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von einwandigen Schutzrohren nach EN 61386 (nicht flexibel, inkl. Befestigungselemente), für die einzelnen Zuleitungen. Die Verlegung der Schutzrohre erfolgt auf der Betonoberfläche. Die Querschnitte der Schutzrohre müssen auf die Zuleitungskabel abgestimmt sein. Der Abstand der Befestigungsschellen des Schutzrohres soll 0,5 m nicht überschreiten. Es sind die einschlägigen Richtlinien und Vorschriften einzuhalten.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                  <ComplCaption>
+                   <span style="font-family:Campton Light;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Campton Light;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Campton Light;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Leerverrohrung</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJMEKKI" RNoPart="11">
+            <Qty>100.000</Qty>
+            <PredQty>100.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230503155819732000846">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern, Verlegen und Anschließen des Bewehrungsanschlusskabels vom Bewehrungsanschluss in Einem bis zur Verteilerdose im Leerrohr oder Kabelkanal. Die Kabel werden teils direkt in den Einbettmörtel eingebettet, teils im Kabelkanal geführt.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Bei der Verlegung und Befestigung der Kabel auf dem Boden und an der Wand im Schutzbereich muss der Abstand zwischen parallel verlegten Kabeln mindestens 15 mm betragen (Auffächerung) um eine optimale Einbettung zu gewährleisten.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Oberhalb der Schutzbereiche an den Wänden werden die Kabel in Kabelkanälen bis zur Verteilerdose geführt.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Leitungen sind mit Aderendhülsen in die Klemmleisten einzuführen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Das Kabel muss für die Verwendung im Beton und für pH-Werte von 2 bis 14 geeignet sein.</span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotener Kabeltyp:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;..................................................&#x27;</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Bewehrungsanschlusskabel</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJMGHOI" RNoPart="12">
+            <Qty>300.000</Qty>
+            <PredQty>300.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230503155819754000847">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern, Verlegen und Anschließen des Anodenanschlusskabels vom Anodenanschluss in Einem bis zur Verteilerdose im Leerrohr oder Kabelkanal. Die Kabel werden teils direkt in den Einbettmörtel eingebettet, teils im Kabelkanal geführt.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Bei der Verlegung und Befestigung der Kabel auf dem Boden und an der Wand im Schutzbereich muss der Abstand zwischen parallel verlegten Kabeln mindestens 15 mm betragen (Auffächerung) um eine optimale Einbettung zu gewährleisten.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Oberhalb der Schutzbereiche an den Wänden werden die Kabel in Kabelkanälen bis zur Verteilerdose geführt.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Leitungen sind mit Aderendhülsen in die Klemmleisten einzuführen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Das Kabel muss für die Verwendung im Beton und für pH-Werte von 2 bis 14 geeignet sein.</span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotener Kabeltyp:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;..................................................&#x27;</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Anodenanschlusskabel</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJMIFBI" RNoPart="13">
+            <Qty>100.000</Qty>
+            <PredQty>100.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230503155819775000848">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern, Verlegen und Anschließen des Referenzelektrodenkabels von der Referenzelektrode in Einem bis zur Überwachungsdose im Leerrohr oder Kabelkanal. Die Kabel werden teils direkt in den Einbettmörtel eingebettet, teils im Kabelkanal geführt.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Bei der Verlegung und Befestigung der Kabel auf dem Boden und an der Wand im Schutzbereich muss der Abstand zwischen parallel verlegten Kabeln mindestens 15 mm betragen (Auffächerung) um eine optimale Einbettung zu gewährleisten.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Oberhalb der Schutzbereiche an den Wänden werden die Kabel in Kabelkanälen bis zur Verteilerdose geführt.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Leitungen sind mit Aderendhülsen in die Klemmleisten einzuführen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Das Kabel muss für die Verwendung im Beton und für pH-Werte von 2 bis 14 geeignet sein.</span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotener Kabeltyp:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;..................................................&#x27;</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Referenzelektrodenkabel</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJMKDCA" RNoPart="14">
+            <Qty>100.000</Qty>
+            <PredQty>100.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230503155819799000849">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern, Verlegen und Anschließen des Messanschlusskabels vom Messanschluss in Einem bis zur Überwachungsdose im Leerrohr oder Kabelkanal. Die Kabel werden teils direkt in den Einbettmörtel eingebettet, teils im Kabelkanal geführt.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Bei der Verlegung und Befestigung der Kabel auf dem Boden und an der Wand im Schutzbereich muss der Abstand zwischen parallel verlegten Kabeln mindestens 15 mm betragen (Auffächerung) um eine optimale Einbettung zu gewährleisten.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Oberhalb der Schutzbereiche an den Wänden werden die Kabel in Kabelkanälen bis zur Verteilerdose geführt.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Leitungen sind mit Aderendhülsen in die Klemmleisten einzuführen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Das Kabel muss für die Verwendung im Beton und für pH-Werte von 2 bis 14 geeignet sein.</span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotener Kabeltyp:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;..................................................&#x27;</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Messanschlusskabel</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJMLPPI" RNoPart="15">
+            <Qty>100.000</Qty>
+            <PredQty>100.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230503155819820000850">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern, Verlegen und Anschließen des Kabels vom Widerstands- oder Temperatursensor in Einem bis zur Überwachungsdose im Leerrohr oder Kabelkanal. Die Kabel werden teils direkt in den Einbettmörtel eingebettet, teils im Kabelkanal geführt.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Bei der Verlegung und Befestigung der Kabel auf dem Boden und an der Wand im Schutzbereich muss der Abstand zwischen parallel verlegten Kabeln mindestens 15 mm betragen (Auffächerung) um eine optimale Einbettung zu gewährleisten.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Oberhalb der Schutzbereiche an den Wänden werden die Kabel in Kabelkanälen bis zur Verteilerdose geführt.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Leitungen sind mit Aderendhülsen in die Klemmleisten einzuführen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Das Kabel muss für die Verwendung im Beton und für pH-Werte von 2 bis 14 geeignet sein.</span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotener Kabeltyp:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;..................................................&#x27;</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Kabel für Widerstand und Temperaturmessung</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJLBHCI" RNoPart="16">
+            <Qty>600.000</Qty>
+            <PredQty>600.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230503155819882000853">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Signalübertragungsleitungen zwischen Schaltschrank und Verteilerdosen der Messanschlüsse liefern und verlegen sowie anschließen der Leitungskabel, z.B. YSLCY-OZ mit Querschnitt von mindestens 0,5mm² für die einzelnen Adern. Für digitale Datenübertragung Feldbusleitungen gemäß Herstellervorschriften.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Leitungen sind mit Aderendhülsen in die Klemmleisten einzuführen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Analoge Signalübertragungsleitungen sind zu beschriften. Die korrekte Installation und Verdrahtung ist durch Messungen sind zu protokollieren und in dem QM-Ordner abzuheften. Für die Anforderungen an die Kabel ist insbesondere die DIN EN ISO 12696 zugrunde zu legen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Signalübertragungsleitungen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJLDDNI" RNoPart="17">
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819901000854">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von vollautomatischen, elektronischen Gleichrichtereinheiten gemäß den Anforderungen der DIN EN ISO 12696 samt Schaltkasten. Eine Gleichrichtereinheit besteht aus: Gleichrichter, Schutztrafo, Steuermodule, o. ä., Verkabelung, und Schaltschrank (Je Gleichrichter ein Schrank).</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Schaltkästen müssen versperrbar sein. Die Kühlung der Schutzstromgeräte soll durch natürliche Luftströmung oder durch passive Öffnungen an den Schaltschränken gewährleistet werden. Das Schutzkastenmaterial muss mit einem dauerhaften Korrosionsschutz versehen sein und mindestens der Schutzklasse IP54 entsprechen. Es sind Steckdosen für 230 V Anschlüsse vorzusehen. Der 230 V Netzbetrieb muss durch eine optische Leuchtanzeige sichtbar, durch Hauptschalter aus- und einschaltbar und mit einem Sicherungsautomaten ausgestattet sein. Eine 230 Vac Zuleitung ist vom E-Raum zum jeweiligen Schaltschrank zu verlegen (eigene Position). Die Gleichrichter sind in das BUS-System einzubinden.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die vollautomatischen Gleichrichter, die zur Stromversorgung der Schutzzonen dienen, müssen folgende Eigenschaften aufweisen:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Gleichrichter müssen den Schutzstrombedarf der einzelnen Schutzzonen abdecken können.Eine Kontrolle und Regulierung der Spannungen bzw. Ströme in Stufen muss möglich sein.Die max. Gleichspannung darf 50 V nicht überschreiten.Die Einstellungen müssen begrenzbar sein und als Konstantwerte betrieben werden können.Die Depolarisationsmessung erfordert ein automatisches Ein- und Ausschalten des Schutzstroms.Die Gleichrichter müssen auf Dauerbetrieb bemessen werden.</span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die in der Regelplanung KKS dargestellten Mindestanforderungen an die Gleichrichter sind, ebenso wie die Anforderungen welche aus der Anwendung der DIN EN ISO 12696 resultieren, zu berücksichtigen. Diese Position enthält die Verdrahtungsprüfung der Gleichrichter. Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. Eine Kopie der Ergebnisse ist dem AG bzw. der Bauleitung direkt nach Fertigstellung der Messungen vorzulegen.</span>
+                 <br/>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                  <ComplCaption>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotener Gleichrichtertyp:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB1[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Schaltschrank</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJLFDII" RNoPart="18">
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155819927000855">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von Datenspeichermodulen und der Kontrolleinheit inkl. der erforderlichen Software gemäß den Anforderungen der DIN EN ISO 12696 Abs. 6.4.3.1 und 6.4.3.3 samt Schaltkasten. Der Schaltkasten muss versperrbar sein. Die Kontrolleinheit soll in der Lage sein, alle Gleichrichter zu steuern und folgende Daten aufzuzeichnen:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Ruhepotentiale,Ausgangsspannungen,Ausgangsströme,Einschaltpotentiale,Ausschaltpotentiale,Depolarisationsdaten aller Referenzelektroden innerhalb der SchutzzonenBetontemperatur,Betonwiderstand</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Falls kein Bus-System angeboten wird und die entsprechenden Messknoten nicht bereits in der Pos. &#x22;Referenzelektroden und Messanschlüsse&#x22; einkalkuliert wurden, müssen in dieser Position entsprechende Messeinheiten einkalkuliert werden, welche das Messen und die automatische Weitergabe der relevanten Daten an die Kontrolleinheit ermöglichen.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Überwachungseinheit muss in der Lage sein, sämtliche Gleichrichter und A/D-Wandler zu überwachen und zu steuern. </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Datenspeicherungssysteme müssen so dimensioniert sein, dass sämtliche Messdaten, die von der Datenmesseinrichtung erfasst werden, gespeichert werden können (für einen Zeitraum von 12 Monaten bei stündlicher Datenerfassung). Alle elektronischen Geräte und Messausrüstungen müssen in Übereinstimmung mit den entsprechenden Normen konstruiert und mit  gültigen Kalibrierzertifikaten versehen sein.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die gesamte Anlage muss mittels Fernabfrage über Telefonleitung überprüft und gewartet werden können. Die Datenübertragungsleitung wird bauseits zur Verfügung gestellt. Die Art der Datenübertragung (VoIP, DSL, Analog, ISDN, etc.) ist mit dem Bauherrn abzustimmen. Der Zugang der Fernüberwachung ist mittels Passwort zu schützen.</span>
+                 <br/>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+                  <ComplCaption>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Angebotenes System:</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">[TB1[..................................................]]</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">vom Bieter einzutragen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Überwachungseinheit</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBJLHFPI" RNoPart="20">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Elektrohandwerk Stundenlohnarbeiten</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Remark ID="AAAAAAAAIBJLIHOA">
+            <Description ID="R20230503155819954000857">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">IndienachfolgendenStundensätzesindhandgeführteKleingeräteStandardbeschreibung  Stundenlohnarbeiten Elektrohandwerk</span>
+                </p>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">sowie Rüstpauschalen und Fahrtkosten (km-Sätze) mit einzukalkulieren.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt/>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Remark>
+           <Item ID="AAAAAAAAIBJLJIAI" RNoPart="1">
+            <Provis>WithTotal</Provis>
+            <Qty>30.000</Qty>
+            <PredQty>30.000</PredQty>
+            <QU>h</QU>
+            <Description ID="R20230503155819970000858">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Stundenlohnarbeiten durch Obermonteur/-in, Elektroniker/in</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">der Verrechnungssatz für die jeweilige Arbeitskraft umfasst sämtliche Aufwendungen wie Lohn- und Gehaltskosten, Lohn- und Gehaltsnebenkosten, Zuschläge, lohngebundene und lohnabhängige Kosten, sonstige Sozialkosten, Gemeinkosten, Wagnis und Gewinn.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Obermonteur/-in sämtliche Kosten/Zuschläge</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJLLDFI" RNoPart="2">
+            <Provis>WithTotal</Provis>
+            <Qty>30.000</Qty>
+            <PredQty>30.000</PredQty>
+            <QU>h</QU>
+            <Description ID="R20230503155819988000859">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Stundenlohnarbeiten durch Monteur/-in, Elektroniker/in</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">der Verrechnungssatz für die jeweilige Arbeitskraft umfasst sämtliche Aufwendungen wie Lohn- und Gehaltskosten, Lohn- und Gehaltsnebenkosten, Zuschläge, lohngebundene und lohnabhängige Kosten, sonstige Sozialkosten, Gemeinkosten, Wagnis und Gewinn.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Monteur/-in sämtliche Kosten/Zuschläge</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJLMPAI" RNoPart="3">
+            <Provis>WithTotal</Provis>
+            <Qty>40.000</Qty>
+            <PredQty>40.000</PredQty>
+            <QU>h</QU>
+            <Description ID="R20230503155820006000860">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Stundenlohnarbeiten durch Helfer/-in, Elektroniker/in</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">der Verrechnungssatz für die jeweilige Arbeitskraft umfasst sämtliche Aufwendungen wie Lohn- und Gehaltskosten, Lohn- und Gehaltsnebenkosten, Zuschläge, lohngebundene und lohnabhängige Kosten, sonstige Sozialkosten, Gemeinkosten, Wagnis und Gewinn.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Helfer/-in sämtliche Kosten/Zuschläge</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBJLOMHI" RNoPart="30">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Herstellung Fernüberwachungseinheit LTE Modem inl. Anschluss</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBJOAAAA" RNoPart="1">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230503155820025000862">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Lieferung und Einbau LTE Modem inkl. Dose, Montage im Rampenbereich mit ausreichend Mobilfunkempfang </span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Modem Hersteller </span>
+                 <br/>
+                 <TextComplement MarkLbl="60" Kind="Bidder" Empty="Yes">
+                  <ComplCaption/>
+                  <ComplBody>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">&#x27;</span>
+                   <br/>
+                   <br/>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">....................................................&#x27;</span>
+                  </ComplBody>
+                  <ComplTail>
+                   <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);"> vom Bieter auszufüllen</span>
+                  </ComplTail>
+                 </TextComplement>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Lieferung und Montage LTE Modem inkl. Dose</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJOBLAI" RNoPart="2">
+            <Qty>100.000</Qty>
+            <PredQty>100.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230503155820044000863">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Leerverrohrung M20 von KKS - Steuerung zu Rampe erstellen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Leerverrohrung M20 von KKS Steuerung zu Rampe</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJODFPI" RNoPart="3">
+            <Qty>100.000</Qty>
+            <PredQty>100.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230503155820060000864">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Patchkabel mit PoE verlegen in Leerrohre aus Pos. 30.30.002</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Patchkabel mit PoE verlegen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJOFBAI" RNoPart="4">
+            <Qty>5.000</Qty>
+            <PredQty>5.000</PredQty>
+            <QU>J</QU>
+            <Description ID="R20230503155820077000865">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Kosten für die Daten- SIM - Karte mit Datenvolumen zur Datenübertragung der Fernüberwachungseinheit</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Daten - SIM LTE inkl. Datenvolumen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBJOGNOI" RNoPart="40">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Inbetriebnahme, Wartung und Anlagendokumentation</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Remark ID="AAAAAAAAIBJOIADA">
+            <Description ID="R20230503155820100000867">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">SämtlicheArbeitenzurInbetriebnahmesowiezurFunktionskontrolleundggf.zurRegelungderAnlagemüssendurchFachpersonaldurchgeführtwerden,welchesnachweislichüberausreichendErfahrungaufdemGebietdeskathodischenKorrosionsschutzesverfügtundeinenentsprechendhohenQualifikationsgradvorweisenkann.VorzugsweisesollsolchesPersonalmindestensnachGrad3(DINENISO15257)zertifiziertsein.Hinweis</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt/>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Remark>
+           <Item ID="AAAAAAAAIBJOJALI" RNoPart="1">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230503155820124000868">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Diese Position umfasst die anfängliche Stromeinspeisung der Anfangseinstellung und die anfänglichen Funktionskontrollen nach DIN EN ISO 12696 Abs. 8.3 bis 8.5. Vor der Inbetriebnahme sind sämtliche Einrichtungen und Komponenten des KKS-Systems sorgfältig zu prüfen. Diese anfängliche Funktionskontrolle muss gemäß DIN EN ISO 12696 Abs. 8.5 folgendes beinhalten:</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Messung der Austrittsspannung und der Stromstärke aller Schutzzonen des kathodischen Schutzsystems,</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Messung der Ausschaltpotentiale (IR-frei) mit allen dauerhaft installierten Referenzelektroden,</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Messung des Potentialabfalls, während der Gleichrichter zum kathodischen Korrosionsschutzsystem ausgeschaltet bleibt,</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Messung der Stahl-Potentiale unter Schutzstrom,</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Kontrolle des Funkmodems sowie der Datenfernübertragungsfunktion</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Probepolarisation inkl. anschließender Depolarisationsmessung.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Betontemperatur und Betonwiderstand.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Falls die Auswertung der Funktionskontrolle zeigt, dass die Funktion einzelner Komponenten des KKS-Systems nicht gegeben ist, muss eine entsprechende Nacharbeitung erfolgen. Diese Nacharbeitung wird nicht zusätzlich vergütet. Spätestens 6 Wochen nach der Anfangsspeisung des Systems ist die Funktionskontrolle gemäß DIN EN ISO 12696 Abs. 8,5 erneut durchzuführen. Ein Protokoll sowohl der Funktionskontrollen ist gemäß den Anforderungen der DIN EN ISO 12696 ISO Abs. 8.3 bis 8.5 anzufertigen. Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Inbetriebnahme</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJOKPBI" RNoPart="2">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230503155820149000869">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Sämtliche Leistungsdaten der Anlage sind zu sichten und auszuwerten. Die Leistungsdaten umfassen mindestens folgende Daten, beschränken sich jedoch nicht darauf:</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Ruhepotential,</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Ausgangsspannung,</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Ausgangsstrom,</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Einschaltpotential,</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Ausschaltpotential,</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Depolarisationsdaten aller Referenzelektroden innerhalb der </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  jeweiligen Schutzzone</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Betontemperatur</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Betonwiderstand.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Es müssen die Kriterien nach DIN EN ISO 12696 Abs. 8.6 oder solche Kriterien in zur Beurteilung zugrunde gelegt werden, die den besonderen Anforderungen des Bauwerks, seiner Umgebung oder neuerer Sachkenntnisse entsprechen. Diese Kriterien sind jeweils mit dem planenden Ingenieurbüro abzustimmen. Falls die Auswertung der Schutzkontrolle zeigt, dass die Schutzkriterien nicht eingehalten werden, müssen Stromanpassungen gemäß DIN EN ISO 12696 Abs. 8.7 vorgenommen werden und eine Wiederholung der Schutzkontrolle durchgeführt werden. Ein Protokoll der Schutzkontrolle ist gemäß den Anforderungen der DIN EN ISO 12696 anzufertigen. Die Messungen sind zu protokollieren und Die Ergebnisse im QM-Ordner abzuheften.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Funktion und Schutzkontrolle</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJOMMKI" RNoPart="3">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230503155820171000870">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Diese Position umfasst das Erstellen eines Berichtes über den Einbau und die Inbetriebnahme des KKS-Systems. In diesen Bericht werden die Daten des QM-Ordners integriert. Weiterhin ist eine komplette Dokumentation der Anlage zu erstellen, welche mindestens sämtliche Ausführungspläne, eine detaillierte Beschreibung der Anlage sowie aller Anlagenteile und sämtliche Produktdatenblätter sowie die Ergebnisse aller laufenden Messungen zur Inbetriebnahme und zum Betrieb der Anlage enthält. Die in Kap. 9 der DIN EN ISO 12696 geforderten Angaben müssen im Bericht bzw. der Anlagendokumentation enthalten sein, mindestens jedoch:</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Zustandserfassung und -bewertung</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Regelplanung KKS</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Leistungsbeschreibung</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Datenblätter der verwendeten Materialien</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Messprotokolle</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Handbücher</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Ersatzteilliste der elektronischen Komponenten</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">- Adressen des ausführenden Unternehmens und der </span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">  Lieferanten von Ersatzteilen</span>
+                 <br/>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Die Systemaufzeichnungen und die Dokumentation sind in dreifacher Ausfertigung sowohl in Papierform als auch in digitaler Form auf geeigneten Datenträgern dem Bauherrn zu übergeben.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Ein weiterer Satz der Ausführungs-, Verdrahtungs- und Verkabelungspläne sowie der Positionierungspläne der Referenzelektroden ist permanent im Überwachungsschrank in einer geeigneten Schutzhülle vorzuhalten.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Systemaufzeichnungen und Dokumentation</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJOOKOI" RNoPart="4">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230503155820195000871">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Alle Komponenten des KKS Systems sowie ihr jeweiliger Einbauort müssen als Teil der Anlagendokumentation (Bestandspläne) in Übersichts- und Positionierungsplänen (Minimum DIN-A3) grafisch dargestellt werden. Jede Schutzzone ist, wie ausgeführt, in einem übersichtlichen Plan darzustellen. Die Positionierung der Anoden, der Sensoren sowie der Anoden- und Kathodenanschlüsse sind in Pläne einzuzeichnen und zu vermaßen. Es müssen Verkabelungspläne erstellt werden, in denen für jede Schutzzone die Positionen der Verteilerkästen sowie der Verlauf der Kabel eindeutig verzeichnet ist. Es müssen Aufbau- und Verdrahtungspläne erstellt werden, welche detaillierte Angaben zu Leiterdimensionierung und -codierung umfassen. Die Farbkodierung ist nach der geltenden Fassung der DIN EN ISO 12696 vorzunehmen. Zusätzlich ist eine Übersichtsliste aller Verteiler- und Einspeisedosen mit detaillierten Angaben zu Art und Position, mit eindeutiger Zuordnung zu den in den Plänen verzeichneten Verteiler- und Einspeisedosen zu erstellen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Bestandspläne der Bauausführung</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJPAIMI" RNoPart="5">
+            <Provis>WithTotal</Provis>
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230503155820218000872">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Wartungsvertrag mit dem Bauherrn bezüglich Instandhaltung und Wartung der KKS-Anlage über die Dauer von 4 Jahren (Gewährleistungszeitraum) ab Zeitpunkt der Abnahme gemäß DIN EN ISO 12696 Abs. 10. Nach erfolgreicher Inbetriebnahme und Abnahme der Anlage sind die in DIN EN ISO 12696 Abs. 10 geforderten Funktionsüberprüfungen und -überwachungen sowie die Leistungskontrolle über die Dauer von 5 Jahren eigenverantwortlich durchzuführen. Diese Position beinhaltet die nach DIN EN ISO 12696 Abschnitt 10.1, 10.2 und 10.3 erforderlichen Leistungen. Bei Angebotsabgabe sind sämtliche Intervalle und Verfahrensweisen für Betrieb und Instandhaltung sowie für erforderliche Prüfungen vom Bieter darzulegen. Die Intervalle der Funktionsprüfungen und der</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Leistungskontrolle sind nach den Vorgaben der DIN EN ISO 12696 Abs. 10.1. zu wählen. Im ersten Jahr nach der Inbetriebnahme sind Funktionsprüfungen und die Leistungskontrolle mindestens jeden Monat durchzuführen. In den Folgejahren können die Abstände unter Voraussetzung zufriedenstellender Ergebnisse auf max. 6 Monate verlängert werden. Die durchgeführten Kontrollen sind durch Protokolle und Berichte gemäß Abschnitt 10 der DIN EN ISO 12696 zu dokumentieren. Eine Kopie dieser Protokolle ist jeweils dem Auftraggeber zu übergeben. Nach Ablauf des Wartungsvertrages ist die Software zur Datenaufzeichnung sowie zur Steuerung des KKS-Systems kostenlos an den Bauherrn zu übergeben. Sollten elektrische Bauteile in den ersten beiden Jahren nach Beginn der Gewährleistung ausfallen, sind diese von der ausführenden Firma kostenfrei zu ersetzen. Die ausführende Firma hat eine verbindliche Preisliste für elektrische Einheiten zu erstellen, die ab dem dritten Jahr nach Abnahme gültig ist.</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Für diese Position wird ein eigener Vertrag abgeschlossen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Wartungsvertrag für Betrieb und Instandhaltung</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJPCHDI" RNoPart="6">
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>Jahr</QU>
+            <Description ID="R20230503155820247000873">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Wartungsvertrag gemäß Pos. 30.40.005 für ein weiteres Jahr verlängern</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Wartungsvertrag gemäß Pos. 30.40.005 für ein weiteres Jahr</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJPECFI" RNoPart="7">
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>Jahr</QU>
+            <Description ID="R20230503155820266000874">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Verlängerung der Gewährleistung für alle im vorleigenden LV enthaltenen Arbeiten, sowohl des KKS - Systems als auch der Baumeisterarbeiten.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Verlängerung der Gewährleistung für alle Arbeiten des LV</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBJPFPMI" RNoPart="50">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Elektroinstallationsarbeiten Tiefgarage</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Remark ID="AAAAAAAAIBJPHBGA">
+            <Description ID="R20230503155820286000876">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Kabelnormalentflammbar(TypEca)ausreichend,nachfolgendeArbeitensinddurchgeeigneteselektrotechnischesFachpersonalauszuführen(Elektroniker/in).DieElektroinstalltionderBeleuchtungundsonstigerelektrischerEinrichtungeninderTiefgarageistnebenderzukünftigenKKSSteuerungseinehitineinembestehendenVerteilerkastenvorhanden.Diesersollerneuert,gemäßdenaktuellenanerkanntenRegelnderTechnikertüchtigtundumeineStromzuleitugfürdieKKSSteuerungerweitertwerdenHinweis</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt/>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Remark>
+           <Item ID="AAAAAAAAIBJPICAI" RNoPart="1">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230503155820313000877">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Ausführungsplanung der Elektroinstallation gemäß anerkannten Regeln der Technik (VDE Richtlinien etc. ) gemäß den örtlichen Gegebenheiten anpassen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Anpassung der Ausführungsplanung Elektroinstallation</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJPJNFI" RNoPart="2">
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155820331000878">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Feldverteiler univers.  IP 65, 5 reihig, aufputz  liefern, montieren</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Feldverteiler univers.  IP 65, 5 reihig, aufputz</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJPLIGI" RNoPart="3">
+            <Qty>2.000</Qty>
+            <PredQty>2.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155820348000879">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">FI/LS Schalter 1P+N 6kA B-16A 30 mA, liefern montieren</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>FI/LS Schalter 1P+N 6kA B-16A 30 mA ADS 916 D</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJPNDFI" RNoPart="4">
+            <Qty>2.000</Qty>
+            <PredQty>2.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155820366000880">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">FI Schutzschalter 4 pol.40 A/30mA,6kA, QC liefern, montieren</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>FI Schutzschalter 4 pol.40 A/30mA,6kA, QC</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBJPOOGI" RNoPart="5">
+            <Qty>2.000</Qty>
+            <PredQty>2.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155820383000881">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">FI-Leitungsschutzschalter 4P6kA C 16A 30mA lifern, montieren</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>FI-Leitungsschutzschalter 4P6kA C 16A 30mA</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBHEAJNI" RNoPart="6">
+            <Qty>12.000</Qty>
+            <PredQty>12.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155820402000882">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Leitungsschutzschalter 1p.B-16A 6kA,1m QC liefern montieren</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Leitungsschutzschalter 1p.B-16A 6kA,1m QC</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBHECENI" RNoPart="7">
+            <Qty>0.000</Qty>
+            <PredQty>0.000</PredQty>
+            <QU>??</QU>
+            <Description ID="R20230503155820419000883">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Leitungsschutzschalter 3p.C 16A 6kA, 1M QC liefern montieren</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Leitungsschutzschalter 3p.C 16A 6kA, 1M QC liefern montieren</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBHEDHLA" RNoPart="8">
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155820439000884">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);"> </span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Hauptleitungsabzweigklemme 25qmm 5 po. / 4x Klemm</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBHEFCII" RNoPart="9">
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155820456000885">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">ÜS-Ableiter 2307400V IP 20 liefern einbauen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>ÜS-Ableiter 2307400V IP 20 liefern einbauen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBHEGNII" RNoPart="10">
+            <Qty>0.000</Qty>
+            <PredQty>0.000</PredQty>
+            <QU>??</QU>
+            <Description ID="R20230503155820473000886">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Installationsschütz 40A 230V AC/DC liefern montieren</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Installationsschütz 40A 230V AC/DC liefern montieren</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBHEIAEI" RNoPart="11">
+            <Qty>3.000</Qty>
+            <PredQty>3.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155820490000887">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Zeitschalter für Beleuchtung 230V, IP 20, liefern montieren ,</span>
+                 <br/>
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">Einstellbereich 1-7 min, Nachschaltung nachschaltbar (nach 30s) Dauerlicht Kippschalter, Montageart DIN Schiene</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Zeitschalter für Beleuchtung 230V IP 20, liefern montieren</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBHEJLLI" RNoPart="12">
+            <Qty>2.000</Qty>
+            <PredQty>2.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155820508000888">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">VDE Anlagen Messgerät VDE 0100/610 VDE 1015-je Einsatz</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>VDE Anlagen Messgerät VDE 0100/610 VDE 1015-je Einsatz</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBHELGCI" RNoPart="13">
+            <Qty>300.000</Qty>
+            <PredQty>300.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155820526000889">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">RO Clip Rohrschelle M 25 liefern montieren</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>RO Clip Rohrschelle M 25 liefern montieren</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBHENBCI" RNoPart="14">
+            <Qty>600.000</Qty>
+            <PredQty>600.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230503155820543000890">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">RO Clip Rohrschelle M 25 lifern montieren</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>RO Clip Rohrschelle M 25 lifern montieren</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBHEOMCI" RNoPart="15">
+            <Qty>100.000</Qty>
+            <PredQty>100.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230503155820560000891">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">NYM-J  Mantelleitung Feuchtraum 3x2,5 mm² liefern in Lerrrohr montieren</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>NYM-J Mantelleitung Feuchtraum 3x2,5 mm² liefern in Lerrrohr montieren</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBHFAIBA" RNoPart="16">
+            <Qty>200.000</Qty>
+            <PredQty>200.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230503155820577000892">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">NYM-J  Mantelleitung Feuchtraum 5x1,5 mm² liefern in Lerrrohr montieren</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>NYM-J Mantelleitung Feuchtraum 5x1,5 mm² liefern in Lerrrohr montieren</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBHFCCJI" RNoPart="17">
+            <Qty>50.000</Qty>
+            <PredQty>50.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230503155820595000893">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="margin-left:-70pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Times New Roman;font-size:10pt;Color:rgb(0,0,0);">NYM-J  Mantelleitung Feuchtraum 3x1,5 mm² liefern in Lerrrohr montieren</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>NYM-J Mantelleitung Feuchtraum 3x1,5 mm² liefern in Lerrrohr montieren</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+   </BoQBody>
+  </BoQ>
+ </Award>
+</GAEB>

@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gaeb2md"
+version = "0.1.0"
+description = "Konvertiert GAEB-Dateien (DA XML und GAEB 90) zu Markdown"
+requires-python = ">=3.9"
+
+[project.scripts]
+gaeb2md = "gaeb2md.cli:main"

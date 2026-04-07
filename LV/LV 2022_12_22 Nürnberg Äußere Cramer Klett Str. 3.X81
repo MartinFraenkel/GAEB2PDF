@@ -1,0 +1,2037 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GXML Toolbox V3.3 R20210630;  http://www.gaeb-toolbox.de/ 
+ gtcConverter.dll used version 2021.08.25  -->
+<GAEB xmlns="http://www.gaeb.de/GAEB_DA_XML/DA81/3.2">
+ <GAEBInfo>
+  <Version>3.2</Version>
+  <VersDate>2013-10</VersDate>
+  <Date>2023-03-06</Date>
+  <Time>11:11:59</Time>
+  <ProgSystem>/ GXML Toolbox V3.3 R20210630</ProgSystem>
+  <ProgName>iTWO_64 V11.0.520</ProgName>
+ </GAEBInfo>
+ <PrjInfo>
+  <NamePrj>2022_12_22</NamePrj>
+  <LblPrj>Nürnberg Äußere Cramer Klett Str. 3</LblPrj>
+  <Cur>EUR</Cur>
+  <CurLbl>Euro</CurLbl>
+  <AlterBidPerm>Yes</AlterBidPerm>
+ </PrjInfo>
+ <Award>
+  <DP>81</DP>
+  <AwardInfo>
+   <Cur>EUR</Cur>
+   <CurLbl>Euro</CurLbl>
+  </AwardInfo>
+  <OWN>
+   <Address>
+    <Name1/>
+    <PCode/>
+   </Address>
+  </OWN>
+  <BoQ ID="AAAAAAAAIBAEAAAA">
+   <BoQInfo>
+    <Name>201</Name>
+    <LblBoQ>KKS-System cab.one</LblBoQ>
+    <Date>2023-03-06</Date>
+    <OutlCompl>AllTxt</OutlCompl>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Titel</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Bereich</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Abschnitt</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Item</Type>
+     <Length>4</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Index</Type>
+     <Length>1</Length>
+     <Num>No</Num>
+     <Alignment>left</Alignment>
+    </BoQBkdn>
+   </BoQInfo>
+   <BoQBody>
+    <BoQCtgy ID="AAAAAAAAIBEHAAAA" RNoPart="4">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Instandsetzung Tiefgarage</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="AAAAAAAAIBLCDAAA" RNoPart="1">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Baustelleinrichtung</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <BoQCtgy ID="AAAAAAAAIBLCGAAA" RNoPart="1">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Baustelleneinrichtung</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBEFDIBA" RNoPart="10">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230303124237282000070">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustellenenrichtung</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Baustellenenrichtung</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="AAAAAAAAIBEHBDIA" RNoPart="3">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Kathodischer Korrosionsschutz</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <BoQCtgy ID="AAAAAAAAIBEHCFMI" RNoPart="1">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Systemlayout</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBEHDIBA" RNoPart="10">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230303100528501000005">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Es ist dafür zu sorgen, dass der Schutzstrom über die gesamte Fläche einer Schutzzone mit einer Schutzstromdichte von mindestens 15 mA/m² Stahloberfläche möglichst gleichmäßig verteilt ist.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Eine Strombedarfsberechnung ist nachzuweisen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Positionierung des Anoden sowie der Anoden- und Kathodenanschlüsse ist klar festzulegen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Lage der Sensoren wird gemeinsam mit dem BÜ auf Grundlage der Berechnungen sowie der Potentialfeldmessungen im Vorfeld der Installation abgestimmen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Spannungsabfall innerhalb einer Schutzzone ist in Anlehnung an DIN EN ISO 12696 auf 300 mV zu begrenzen.</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ein entsprechender Nachweis ist im Rahmen der Werkstattplanung zu erbringen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Diese Position beinhaltet sämtliche Berechnungen zur Dimensionierung des gesamten KKS-Systems im Detail.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die im Rahmen der Werkstattplanung durchgeführten Berechnungen und erstellten Pläne sind der Bauleitung eine Wochen vor Beginn der Installation des KKS-Systems in einer nachvollziehbaren, prüffähigen Form zu übergeben.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die vom ausführenden Unternehmen berechneten Bewehrungsgehalte sowie die daraus resultierenden Diskretanoden werden zur Referenzierung mit den im Vorfeld ermittelten Daten des BÜ auf Korrelation überprüft.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Systemlayout, Werkstattplanungen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEHFGCI" RNoPart="20">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230303100528558000006">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Das gesamte Layout jeder Schutzzone ist in einem übersichtlichen Plan darzustellen. Die Elektroverkabelungspläne müssen für jede Schutzzone die Positionen der Anschlussdosen sowie den Verlauf der Kabel zeigen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Es wird ausdrücklich darauf hingewiesen dass die Pläne aufgrund der Form und der Übersichtlichkeit halber mittels CAD (nicht mittels Handzeichnung) zu erstellen sind.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Farbkodierung ist nach DIN EN ISO 12696 vorzunehmen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Mit dieser Pauschale werden alle Leistungen der Planerstellung abgedeckt. Darüber hinaus sind auch alle Überarbeitungen der Plänen enthalten.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Planererstellung mittels CAD</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEHHCJI" RNoPart="30">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230303100528560000007">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">In dieser Position werden sämtliche Messungen (mit Ausnahme der Messungen, die in nachfolgenden Positionen gesondert aufgeführt sind) erfasst, die vor, während und nach der KKS-Installationsarbeiten in ausreichender Anzahl durchgeführt werden müssen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Hierzu zählen:</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Kontrolle der Anodenanschlüsse,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Kontrolle der Verteilerdosen,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Verdrahtungsprüfung der Gleichrichter,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Permanente Kurzschlussmessungen bei der Anodenmontage</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">  und -einbettung,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Kontinuitätsmessung der Anode,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Einbaukontrolle der Referenzelektroden,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Kurzschlusspolarisationsmessungen während der</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">  Anodeneinbettung und nach Fertigstellung des</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">  Anodensystems,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Überprüfung aller Messleitungen,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schutzstromleitungen,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">  Klemmen und Anschlüsse in/und zwischen Schaltschrank</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">  und Verteilerdosen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Eine weitere Vergütung für erforderliche Messungen bei KKS-Arbeiten nach DIN EN ISO 12696 ist nicht vorgesehen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>KKS-vorbereitende und begleitende Messungen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEHIPNI" RNoPart="40">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230303100528562000008">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Erstellung eines übersichtlichen Ordners, indem sämtliche  Messungen protokolliert sind, die vor, während und nach der KKS-Installationsarbeiten durchgeführt werden müssen. Die zu protokollierenden Messungen sind in den nachfolgenden Einzelpositionen explizit genannt. Die einzelnen Messprotokolle müssen übersichtlich und verständlich gestaltet werden.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Im einzelnen muss der QM-Ordner mindestens folgende</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Messprotokolle / Überprüfungsprotokolle enthalten:</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Kontinuitätsmessung der Bewehrung,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Elektrolytwiderstandsmessungen am Beton,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Kontrolle der Bewehrungsanschlüsse,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Einbaukontrolle und Funtionskontrolle der</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">  Referenzelektroden,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Kurzschlusskontrolle während der Anodeneinbettung,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Kontrolle Anodenanschlüsse,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Durchleitende Verbindung aller Bandanoden einer</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">  Schutzzone,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Verdrahtungskontrolle der Verteilerdosen,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Verdrahtungsprüfung der Gleichrichter,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Überprüfung der Zuleitungen,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Überprüfung alle Messleitungen, Schutzstromleitungen,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">  Klemmen und Anschlüsse in/und zwischen Schaltschrank</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">  und Verteilerdosen,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Anschlusskontrolle der Schutzzonen,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Probepolarisation inkl. Depolarisationsmessung,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Inbetriebnahmemessungen und Funktionskontrollen,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Performance Kontrolle.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Erstellung QM-Ordner</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEHKNDI" RNoPart="50">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230303100528563000009">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Einrichtung eines WEB-Zugriffs auf die Daten der Anlage, zur eigenständigen und redundanten Überprüfung der Funktionsweise inkl. Zugangsmöglichkeit.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Hierzu bspw. Einrichtung einer Cloud, in welcher alle Messdaten der verbauten Sensoren tagesaktuell automatisiert gespeichert und veröffentlicht werden bzw. direkten Zugriff auf die Datenbank. Die Daten sollen cloudseitig auswertbare sein und darüber hinaus in einem nutzbaren downloadbaren Format (bspw. *.xls;</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">*.csv) vorliegen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zugriff auf die Daten für den Zeitraum von 5 Jahren.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>WEB-Zugriff auf/Übermittlung der Messdaten</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBEHMLLI" RNoPart="2">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Vorbereitende Arbeiten</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBEHNPPI" RNoPart="10">
+            <Provis>WithoutTotal</Provis>
+            <Qty>5.000</Qty>
+            <PredQty>5.000</PredQty>
+            <QU>m²</QU>
+            <Description ID="R20230303100528565000011">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vorbereiten des Betonuntergrundes im Bereich der Stützen durch Druckluftstrahlen mit festem Strahlmittel, so dass dieser tragfähig ist zum nachfolgenden Auftrag einer Aufdoppelung zur Erreichung der Mindestbetondeckung.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Lunker und Poren sind zu öffnen. Anschließendes Absaugen mit Industriestaubsauger.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Geforderte Oberflächenzugfestigkeit nach dem Strahlen:</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Mittelwert:      1,5 N/mm² ,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kleinster Einzelwert:   1,0 N/mm²</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abgetragenes Material wird Eigentum des AN und ist umweltgerecht nach den Bestimmungen des Gesetzgebers zu entsorgen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Untergrundvorbereitung Stützen - Mindestbetondeckung</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBELAAAA" RNoPart="20">
+            <Provis>WithoutTotal</Provis>
+            <Qty>22.000</Qty>
+            <PredQty>22.000</PredQty>
+            <QU>m²</QU>
+            <Description ID="R20230303100528567000012">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vorbereiten des Betonuntergrundes im Bereich der Stützen durch Druckluftstrahlen mit festem Strahlmittel, so dass dieser tragfähig ist.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Lunker und Poren sind zu öffnen. Anschließendes Absaugen mit Industriestaubsauger.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Geforderte Oberflächenzugfestigkeit nach dem Strahlen:</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Mittelwert:      1,5 N/mm² ,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kleinster Einzelwert:   1,0 N/mm²</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abgetragenes Material wird Eigentum des AN und ist umweltgerecht nach den Bestimmungen des Gesetzgebers zu entsorgen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Untergrundvorbereitung Stützen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBELBJBI" RNoPart="30">
+            <Qty>11.000</Qty>
+            <PredQty>11.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230303100528569000013">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Elektrolytwiderstandsmessungen in repräsentativen Messfeldern der Stützen mit der Wennersonde.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beschichtungsreste dürfen nicht auf der Betonoberfläche vorhanden sein bzw. müssen partiell entfernt werden.</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. Eine Kopie der Messprotokolle ist dem Bauherrn bzw. der Bauleitung direkt nach Abschluss der Messungen vorzulegen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Je Messfeld müssen mindestens 5 Messungen durchgeführt werden um eine statistische Erhebung durchzuführen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Betonwiderstandsmessungen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBELDFGI" RNoPart="40">
+            <Qty>2.000</Qty>
+            <PredQty>2.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230303100528570000014">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Herstellen einer dauerhaft elektrisch leitenden Verbindung bei örtlich fehlenden elektrischer Kontinuität zwischen Teilen der Bewehrung der zu schützenden Stahlbetonbauteile (z.B. durch Anschweißen).</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">In diese Position einzukalkulieren sind neben den Messungen auch die dafür notwendigen Stemmarbeiten zum Freilegen der Bewehrung sowie das fachgerechte Verschließen der Stemmstellen mit einem geeigneten dauerhaft leitfähigen Mörtel.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Das gesamte Abbruchmaterial ist in Containern zu lagern und zu entsorgen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Herstellen der elektrischen Kontinuität</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBELFBLI" RNoPart="50">
+            <Qty>22.000</Qty>
+            <PredQty>22.000</PredQty>
+            <QU>m²</QU>
+            <Description ID="R20230303100528571000015">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die zu schützende Oberfläche ist mittels eines Hochvoltbesens ganzflächig zu prüfen und die detektierten metallischen  Bestandteile (z.B. Bindedrähte) sind zu entfernen oder zu isolieren.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Prüfung auf metallische Bestandteile - Stützen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBELGPFI" RNoPart="3">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Titanband Stützensockel</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBELIBKA" RNoPart="10">
+            <Qty>220.000</Qty>
+            <PredQty>220.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230303100528573000017">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von Ti-MMO Bandanoden mit min.</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">5,3 mA/m. Der Abstand der Befestigung ist so zu wählen,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">dass die Bandanode unverschieblich beim Einbau der Haftbrücke und des Einbettmörtels bleibt.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Anforderung an das Material:</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Maximale Stromdichte an der Anode: FHWA Grenzwert</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">  110mA/m², 220mA/m² Kurzzeitgrenzwert</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Maximale Schutzstromdichte von 5,3 mA/m</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Maximaler Widerstand von 0,22 Ohm/m</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Mindestlebensdauer von 75 Jahren</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Titan Grade 1 nach ASTM B265, mit einer</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">  Mischmetalloxidschicht (MMO für MixedMetallOxide)</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Prüfzeugnis nach NACE TM 0294</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Bohrstaub beim Bohren der Dübellöcher ist sofort abzusaugen. Die Befestigung ist so zu wählen, dass die Bandanode nicht aufschwimmt und von der später aufgebrachten Haftbrücke und Einbettungsmörtel vollständig eingebettet wird.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <TextComplement MarkLbl="61" Kind="Bidder">
+                 <ComplCaption>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x27;Chemical Newtech HISEO 20 mm Ribbon mesh oder gleichwertig&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Sekundäranode Stützensockel, 5,3 mA/m</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBELJPCI" RNoPart="20">
+            <Qty>15.000</Qty>
+            <PredQty>15.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230303100528574000018">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Installieren der Primäranode nach Werkstattplanung.</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Jede Stütze erhält min. zwei Primäranoden zur Einspeisung.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Punktschweißung muss der mechanischen Belastung des Einbringens des Einbettungsmörtels standhalten. Es ist eine Widerstandskontrolle zur Überprüfung der elektrischen Anschlüsse durchzuführen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Verbindungsstellen werden punktgeschweißt.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Primäranode muss mindestens alle 20 cm mit einem Befestigungsdübel, an der Betonoberfläche befestigt werden.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Messungen sind zu protokollieren und im MT-Ordner abzulegen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Abrechnung erfolgt in lfm.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen.</span>
+                 <br/>
+                </p>
+                <TextComplement MarkLbl="61" Kind="Bidder">
+                 <ComplCaption>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x27;DeNora LIDA Titandraht 300 unbeschichtet&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Primäranode</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBELLLKI" RNoPart="30">
+            <Qty>22.000</Qty>
+            <PredQty>22.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230303100528575000019">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Herstellen der Anodenanschlüsse gemäß DIN EN 12696.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">In diese Position ist ein Anodenkabel vom Anodenanschluss bis zur Anschlussdose von bis zu 5 m einzurechnen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Mantelleitung, flexibel, einadrig 4,0mm²; feindrahtige, blanke Kupferlitzen (min. 7 Litzen); Aderisolierung und Außenmantel nach IEC 60502 und DIN EN 12696.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Diese Position beinhaltet zusätzlich das Liefern und Verlegen des Kabels zwischen Anodenanschluss und der jeweiligen Anschlussdose inkl. beidseitiger Kabelbeschriftung.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Mantelfalbe: Rot</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkusiv. Geräte, Material, Transport und Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Anodenanschlüsse</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBELNIBI" RNoPart="40">
+            <Qty>6.000</Qty>
+            <PredQty>6.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230303100528577000020">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Herstellen eines Kathodenanschlusses inkl. aller Stemm- und Reprofilierungsarbeiten mit einem für KKS geeigneten PCC.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zusätzlich inkl. 5 m Kabel für die Stromrückführung.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Mantelleitung, flexibel, einadrig 4,0mm²; feindrahtige, blanke Kupferlitzen (min. 7 Litzen); Aderisolierung und Außenmantel nach IEC 60502 und DIN EN 12696.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Mantelfarbe schwarz.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Anschlusspunkt (Schweißverbindung) muss durch ionendichtes Epoxidharz elektrisch isoliert werden.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Kabelverbindung muss mechanisch belastbar sein und einen ausreichenden elektrischen Kontakt gewährleisten.</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Nach Herstellen des Bewehrungsanschlusses ist die Betonoberfläche wieder mit einem hydraulisch abbindenden Mörtel zu reprofilieren. Der Mörtel muss den Anforderungen der DIN EN ISO 12696 genügen.</span>
+                 <br/>
+                 <br/>
+                 <TextComplement MarkLbl="11" Kind="Bidder">
+                  <ComplCaption>
+                   <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Gewählter PCC: </span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x27;MC Bauchemie Nafufill KM250/Zentrifix KMH oder gleichwertig&#x27;</span>
+                  </ComplBody>
+                  <ComplTail>
+                   <br/>
+                  </ComplTail>
+                 </TextComplement>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">An den Kathodenanschlüssen ist eine Einbaukontrolle in</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Form von elektrischen Widerstandsmessung durchzuführen.</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Messungen sind zu protokollieren und in dem QM-</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ordner abzuheften.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Diese Position beinhaltet zusätzlich das Liefern und</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Verlegen des Kabels zwischen Kathodenanschluss und der</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">jeweiligen Anschlussdose mit beidseitiger</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kabelbeschriftung.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Kathodenanschlüsse</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBEKAAAA" RNoPart="4">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Anodeneinbettung mit SPCC</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBEKAPII" RNoPart="10">
+            <Qty>5.000</Qty>
+            <PredQty>5.000</PredQty>
+            <QU>m²</QU>
+            <Description ID="R20230303100528580000022">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Herstellen einer Mindestbetondeckung im Bereich der Stützensockeln für den nachfolgenden Einbau der KKS-Anlage.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schichtstärke im Mittel:    10 mm.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die notwendige Haftbrücke ist in dieser Position einzurechnen</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Verwendung von Nachbehandlungsfilmen ist nicht zulässig. Der verwendete Mörtel muss einen ausreichenden Verbund zum Untergrund aufweisen, sowohl die Adhäsionsfestigkeit als auch die Kohäsionsfestigkeit des Materials müssen im Mittel mindestens 1,5 N/mm² (kleinster Einzelwert 1,0 N/mm²) betragen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Es ist zu beachten, dass für die Anodeneinbettung dasselbe Material wie zur Reprofilierung der Betonoberfläche (Schadstellenmörtel) zu verwenden ist.</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Materialkennwerte:</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustoffklasse:   Nichtbrennbar, Baustoffklasse A1</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">E-Modul dynamisch:   32.500 N/mm2</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">E-Modul statisch:   22.600 N/mm2</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sollte sich für ein Spritzverfahren entschieden werden ist die notwendige Schutzeinrichtung herzustellen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Anodeneinbettung Stützensockel SRM/RM II, T= 1,0 cm</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEKCIOI" RNoPart="20">
+            <Qty>22.000</Qty>
+            <PredQty>22.000</PredQty>
+            <QU>m²</QU>
+            <Description ID="R20230303100528581000023">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die auf den Oberflächen den Stützensockeln befestigten Anodenbänder müssen mit einem, für den kathodischen Korrosionschutz geeigneten, SRM/RM-II Einbettmörtel (mit vornässen), in Übereinstimmung mir den Vorgaben der DIN EN ISO 12696, der DIN EN 1504 und der Rili-SIB, so eingebettet werden, dass sie vollflächig überdeckt werden und eine mängelfreie Oberfläche entsteht.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Einbau des mineralischen Anodeneinbettmörtel an den Stützen geschieht im Verbund. Der Auftrag muss frisch in frisch mit der Haftbrücke, entsprechend der Anwendungsvorschriften des Herstellers erfolgen. Die Anodenüberdeckung ist in ausreichendem Maß zu verdichten.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Das Material dient zur Einbettung der verlegten Anoden des KKS-Systems.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schichtstärke im Mittel:    25 mm.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ein etwaiger Mehrverbrauch der Haftbrücke für die vollständige Umhüllung der Ti-MMO Bandanoden ist zu berücksichtigen. Beim Einbau der Haftbrücke ist darauf zu achten, dass die Haftbrücke die Anoden vollkommen umhüllt und diese am vorhandenen Untergrund lückenlos verklebt wird.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Verwendung von Nachbehandlungsfilmen ist nicht zulässig. Der verwendete Mörtel muss einen ausreichenden Verbund zum Untergrund aufweisen, sowohl die Adhäsionsfestigkeit als auch die Kohäsionsfestigkeit des Materials müssen im Mittel mindestens 1,5 N/mm² (kleinster Einzelwert 1,0 N/mm²) betragen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Es ist zu beachten, dass für die Anodeneinbettung dasselbe Material wie zur Reprofilierung der Betonoberfläche (Schadstellenmörtel) zu verwenden ist.</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Materialkennwerte:</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Baustoffklasse:   Nichtbrennbar, Baustoffklasse A1</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">E-Modul dynamisch:   32.500 N/mm2</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">E-Modul statisch:   22.600 N/mm2</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sollte sich für ein Spritzverfahren entschieden werden ist die notwendige Schutzeinrichtung herzustellen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport und Leistungen</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Anodeneinbettung Stützensockel SRM/RM II, T= 2,5 cm</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBEKEIMI" RNoPart="5">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Überwachungssensoren</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBEKFLBA" RNoPart="10">
+            <Qty>3.000</Qty>
+            <PredQty>3.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230303100528583000025">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">In diese Position ist die Referenzelektrode, der Messanschluss, das Messmodul sowie die benötigte Anschlussdose einzurechnen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Referenzelektrode:</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Referenzelektroden auf Basis von Mn/MnO2 sind seitlich neben der Bewehrung im möglichst ungestörten Betongefüge anzubringen. Der Abstand zwischen Bewehrung und Referenzelektrode sollte nicht mehr als 1 cm betragen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Für das Einbetten bzw. für das Verschließen der Öffnungen darf nur hydraulisch abbindender Mörtel mit möglichst ähnlichen Eigenschaften wie der Altbeton verwendet werden.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stromloser Anschluss:</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zur Herstellung des stromlosen Anschluss ist der Beton mittels Stemmhammer und unter Berücksichtigung der Bewehrung zerstörungsfrei freizulegen. Der Abstand zwischen Referenzelektrode und stromlosem Anschluss ist entsprechend DIN EN ISO 12696 zu beachten.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Anschlusspunkt (bspw. Schweissverbindung) muss durch ionendichtes Epoxidharz elektrisch isoliert werden. Die Kabelverbindung muss mechanisch belastbar sein und einen ausreichenden elektrischen Kontakt gewährleisten (dauerhaft &#x3c; 1.0 Ohm).</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Nach Herstellen des Bewehrungsanschlusses ist die Betonoberfläche wieder mit einem hydraulisch abbindenden Mörtel zu reprofilieren. Der Mörtel muss den Anforderungen der DIN EN 12696, Abs. 5.10, genügen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Messmodul und Anschlussdose:</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von Anschlussdose mit Messeinheiten für Referenzelektroden.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Materialangaben:</span>
+                 <br/>
+                </p>
+                <TextComplement MarkLbl="61" Kind="Bidder">
+                 <ComplCaption>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angebotene Referenzelektrode:</span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x27;Force ERE20 oder gleichwertig&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <TextComplement MarkLbl="62" Kind="Bidder">
+                 <ComplCaption>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Gewählter PCC zur Einbettung der Referenzelektrode:</span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x27;MC Bauchemie Nafufill KM250/Zentrifix KMH oder gleichwertig&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <TextComplement MarkLbl="63" Kind="Bidder">
+                 <ComplCaption>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Gewählter PCC zur Einbettung des stromlsoen Anschlusses:</span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x27;MC Bauchemie Nafufill KM250/Zentrifix KMH oder gleichwertig&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <TextComplement MarkLbl="64" Kind="Bidder">
+                 <ComplCaption>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Gewählte Messeinheit:</span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x27;cab.one PMU&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">An den Messanschlüssen und den Referenzelektroden ist</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">eine Einbaukontrolle in Form von elektrischen</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Widerstandsmessungen durchzuführen. Die Messungen sind</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">zu protokollieren und im MT-Ordner abzulegen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ebenfalls in diese Position einzukalkulieren ist das</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern und Verlegen eines geeigneten max. 10 m langen</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kabels zwischen Referenzelektrode/Anschlussdose und</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">zwischen stromlosem Anschluss/Anschlussdose.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Positionierung der Referenzelektroden ist</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">baubegleitend in Abstimmung mit dem überwachenden</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ingenieurbüro auf Grundlage der Potentialfeldmessung</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">festzulegen. Im Rahmen der QM-Erstellung ist die genaue</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Lage (sowohl der Referenzelektrode als auch des</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">stromlosen Messanschluss) genau zu dokumentieren und in</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">einem Plan zu verzeichnen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Erschwernisse beim Einbau (Gerüst o.ä.) bis zu einer</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Höhe von 2,5 m sind in den Einheitspreis einzurechnen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Geräte, Material, Transport, Arbeitsgerüste und</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Leistungen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Referenzelektrode inkl. G-Anschluss, Messmodul und Dose</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBEKHNNI" RNoPart="6">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Elektroinstallation</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBEKJACA" RNoPart="10">
+            <Qty>11.000</Qty>
+            <PredQty>11.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230303100528586000027">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren von Anschlussdosen für die Stromzu- bzw. ableitung. An jeder Schutzzone sind Kabeldosen mit verschraubbarem Deckel, die mindestens IP 54 ausgeführt sind, anzubringen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Arbeitshöhe:   ca. 2,30 m</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die ordnungsgemäße Verdrahtung der Verteilerdosen ist zu überprüfen. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+                 <br/>
+                 <br/>
+                 <TextComplement MarkLbl="11" Kind="Bidder">
+                  <ComplCaption>
+                   <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angebotene Verteilerdose: </span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x27;HENSEL DK0400G oder gleichwertig&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Kabeldosen</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEIJGBI" RNoPart="20">
+            <Qty>10.000</Qty>
+            <PredQty>10.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230303140706453000071">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Verdrahtungskabel 1x4mm^2</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Verdrahtungskabel 1x4mm^2</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEKMIPI" RNoPart="30">
+            <Qty>10.000</Qty>
+            <PredQty>10.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230303100528588000029">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Mantelleitung, flexibel, 5 x 6 mm², blanke Kupferlitzen; Aderisolierung aus PVC mit Kennzeichnung durch  Zahlenaufdruck; Außenmantel aus PVC.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren jeweils als eine Kabellänge vom Schaltschrank über die Kabeltrasse oder das Kunststoff-Panzerrohr bis zu den Verteilerdosen und von den Verteilerdosen bis zu den Kabeldosen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Verlegen und Anschließen, mit Beschriftung gemäß KKS-Layoutzeichnung an beiden Kabelenden.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Steuerleitung 5 x 4 mm²</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEJABBI" RNoPart="50">
+            <Qty>120.000</Qty>
+            <PredQty>120.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230303100528590000031">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">BUS-Datenleitungskabel Liefern, Verlegen und Anschließen des Kommunikationsdatenleitungskabels zwischen den einzelnen Mess-Modulen bis zum Controller am Schaltschrank.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Verlegung und Anschlüsse sind auf Funktion und Richtigkeit zu überprüfen. Die Leitungen müssen eindeutig und dauerhaft beschriftet werden.</span>
+                 <br/>
+                 <br/>
+                 <TextComplement MarkLbl="11" Kind="Bidder">
+                  <ComplCaption>
+                   <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angebotebes Produkt</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x27;cab.one Buskabel&#x27;</span>
+                  </ComplBody>
+                  <ComplTail>
+                   <br/>
+                  </ComplTail>
+                 </TextComplement>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Beschriftung gemäß KKS-Layoutzeichnung an beiden</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kabelenden</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>BUS-Datenleitung</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEJBNHI" RNoPart="60">
+            <Qty>120.000</Qty>
+            <PredQty>120.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230303100528592000032">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <TextComplement MarkLbl="61" Kind="Bidder">
+                 <ComplCaption>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x27;Fränkische Rohrwerke FPKU-EM-F25GR oder gleichwertig&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Schutzrohr M25</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEJDJEI" RNoPart="70">
+            <Provis>WithoutTotal</Provis>
+            <Qty>10.000</Qty>
+            <PredQty>10.000</PredQty>
+            <QU>m</QU>
+            <Description ID="R20230303100528593000033">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Leitungsführungskanal aus Kunststoff zur Wand- und Deckenmontage.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Voraussichtliche Montage seitlich im Bereich der Auflager der Unterzüge.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kanalhöhe    60 mm,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kanalbreite   40mm, Liefern und Montieren.</span>
+                 <br/>
+                 <br/>
+                 <TextComplement MarkLbl="11" Kind="Bidder">
+                  <ComplCaption>
+                   <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x27;OBO Bettermann WDK40060RW oder gleichwertig&#x27;</span>
+                  </ComplBody>
+                  <ComplTail/>
+                 </TextComplement>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Leitungsführungskanal LF</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEJFEPI" RNoPart="80">
+            <Provis>WithoutTotal</Provis>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230303100528594000034">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren eines 90°- Winkel für in Vorposition aufgeführten Leitungsführungskanal 60/40.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>90°- Winkel Leitungsführungskanal</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEJHHJA" RNoPart="90">
+            <Provis>WithoutTotal</Provis>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230303100528595000035">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Liefern und Montieren der Endstück für in Vorposition aufgeführten Leitungsführungskanal 60/40.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Endstück für Leitungsführungskanal</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBEJOKLI" RNoPart="7">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Steuer- und Regeltechnik</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBEMAAAA" RNoPart="10">
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230303100528603000040">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der zentrale Schaltschrank muss den Mindestanforderungen der DIN EN 12696 entsprechen.</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Lieferung und Montage des Schaltschranks inkl. interner Verkabelung und aller erforderlicher Komponenten für die Versorgung des KKS- und Monitoring-Systems.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Der Schaltschrank beinhaltet unter anderem den Controller, den Router und das Businterface. </span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Darüber hinaus sind folgende Installationen zwingend im</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Schrank vorzusehen:</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Beleuchtung mit Leuchtstoffröhre 18 W,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- 1 Steckdosen zur Stromversorgung externer Geräte</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Watch Dog</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">- Lüftung</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Lieferung und Montage einschl. Montagematerial.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Leistungsschutzschalter, Fehlerstrom-Leistungsschutzschalter, Befestigungswinkeln, um den Schaltschrank an der Wand zu befestigen, Befestigungsmittel Edelstahlschrauben.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Strom- und Internetanschluss wird bauseits zu Verfügung gestellt.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Inkl. Schaltplan, Bedienungsanleitung und Dokumentation.</span>
+                 <br/>
+                </p>
+                <TextComplement MarkLbl="61" Kind="Bidder">
+                 <ComplCaption>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                 </ComplCaption>
+                 <ComplBody>
+                  <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x27;cab.one Schaltschrank mit CCU und BIU&#x27;</span>
+                 </ComplBody>
+                 <ComplTail/>
+                </TextComplement>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Schaltschrank inkl. Controller</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEMDGLI" RNoPart="30">
+            <Qty>11.000</Qty>
+            <PredQty>11.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230303100528606000042">
+             <CompleteText>
+              <ComplTSB>Yes</ComplTSB>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Gleichrichter-Einheit inkl. Netztransformator.</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Mindestenanforderungen gemäß DIN EN 12696.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ausgang frei wählbar zwischen konstanter Stromstärke (mit einstellbarer maximaler Stromausgangsgrenze) und konstanter Spannung (mit einstellbarer maximaler Spannungsausgangsgrenze).</span>
+                 <br/>
+                 <br/>
+                 <TextComplement MarkLbl="11" Kind="Bidder">
+                  <ComplCaption>
+                   <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Angebotenes Produkt:</span>
+                  </ComplCaption>
+                  <ComplBody>
+                   <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">&#x27;cab.one LPC&#x27;</span>
+                  </ComplBody>
+                  <ComplTail>
+                   <br/>
+                  </ComplTail>
+                 </TextComplement>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">inkl. Konfiguration der Anwender- Software,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bedienungsanleitung und Dokumentation,</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Kalibrierungszertifikat.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Schutzstromgeräte</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEMFDFI" RNoPart="40">
+            <Provis>WithoutTotal</Provis>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230303100528607000043">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Mehrpreis für einen weiteren Kanal (Anodenanschluss)</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Mehrpreis Schutzstromgeräte</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBEMKJKI" RNoPart="8">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Inbetriebnahme und Überwachung</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBEMLLPA" RNoPart="10">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230303100528613000047">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Diese Position umfasst die erste Stromeinspeisung unter der Anfangseinstellung und die ersten Funktionskontrollen nach DIN EN 12696 Kap. 8.2 bis 8.5.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Inbetriebnahme und Einregulierung der Anlage vor der Abnahme gehört zum Leistungsumfang des Auftragsnehmer.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Vor der Abnahme der Anlagen ist eine einmonatige Einstellung der Anlage durchzuführen und zu protokollieren. Falls zum Abnahmetermin der Vollschutz noch nicht in allen Bereichen erreicht ist, jedoch die Funktionalität der Anlage nachweisbar ist, sind nach der Abnahme weitere Einstellungen vorzunehmen, um den Vollschutz zu erreichen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die zur Abnahme angemeldete Leistung ist in allen Teilen fertigzustellen und vorher zu prüfen. Spätestens bei der Abnahme müssen die Revisionsunterlagen, Messprotokolle, Bedienungsanleitungen und Berichte über Inbetriebnahme und Interpretation der Funktionskontrolldaten übergeben werden. Mess- und Prüfgeräte zur Abnahme sind vom AN zu stellen.</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Erforderlichenfalls sind durch Messprotokolle und Herstellerangaben die geforderten Qualitäten nachzuweisen. Abnahme- bzw. genehmigungspflichtige Anlagen und Anlagenbestandteile sind von den zuständigen Genehmigungs- und Abnahmeinstitutionen zu genehmigen und abzunehmen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Inbetriebnahme, Funktionskontrolle und Abnahmezeitraum</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEMNJLI" RNoPart="20">
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>St</QU>
+            <Description ID="R20230303100528614000048">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Ein Handbuch für Betrieb, Überwachung und Instandhaltung des KKS-Systems muss gemäß DIN EN 12696 Kap. 9.3 Handbuch für Betrieb und Instandshaltung erstellt werden.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Handbuch für Betrieb, Instandhaltung</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEMPFAI" RNoPart="30">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230303100528615000049">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Funktionsprüfung und Datenauswertung des KKS-Systems muss gemäß DIN EN 12696 Kap. 10.1 erfolgen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">In diese Position ist die erstmalige Datenauswertung nach erfolgter Inbetriebnahme gemäß der DIN EN ISO</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">12696 einzurechnen.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Beauftragung eines Wartungsvertrages erfolgt separat.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Abrechnung Pauschal für die Baumaßnahme.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Datenauswertung nach Inbetriebnahme</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBEIBDCI" RNoPart="9">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Stundenlohnarbeiten</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBEICFHA" RNoPart="10">
+            <Qty>5.000</Qty>
+            <PredQty>5.000</PredQty>
+            <QU>h</QU>
+            <Description ID="R20230303100528618000051">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stundenansatz für Regieleistungen welche nicht mit den Einheitspositioen abgedeckt werden können für einen KKS-Techniker Grad 2 (Optional Grad 1 nach alter Norm)</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stundenlohnarbeiten nur auf Weisung des Auftraggebers nach Vorankündigung durch den AN.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Stundenmittelsatz KKS Grad 2</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+           <Item ID="AAAAAAAAIBEIEBGI" RNoPart="20">
+            <Qty>5.000</Qty>
+            <PredQty>5.000</PredQty>
+            <QU>h</QU>
+            <Description ID="R20230303100528619000052">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stundenansatz für Regieleistungen welche nicht mit den Einheitspositioen abgedeckt werden können für einen KKS-Spezialisten Grad 3 (Optional Grad 2 nach alter Norm)</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Stundenlohnarbeiten nur auf Weisung des Auftraggebers nach Vorankündigung durch den AN.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Stundenmittelsatz KKS Grad 3</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+        <BoQCtgy ID="AAAAAAAAIBEIFONI" RNoPart="10">
+         <LblTx>
+          <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+           <span>Wartungsvertrag</span>
+          </p>
+         </LblTx>
+         <BoQBody>
+          <Itemlist>
+           <Item ID="AAAAAAAAIBEIHBAA" RNoPart="10">
+            <LumpSumItem>Yes</LumpSumItem>
+            <Qty>1.000</Qty>
+            <PredQty>1.000</PredQty>
+            <QU>PSCH</QU>
+            <Description ID="R20230303100528620000054">
+             <CompleteText>
+              <DetailTxt>
+               <Text>
+                <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Wartungsvertrag mit dem Bauherrn für die Pflege, Überprüfung, Wartung und Messung der gesamten KKS-Anlage gemäß DIN EN ISO 12696 Abs. 10. Die Intervalle der Funktionsprüfungen und der Performance Kontrolle ergeben sich nach DIN EN ISO 12696 Abs. 10.1.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Dauer: 5 Jahre</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Diese Position beinhaltet alle erforderlichen Leistungen gemäß DIN EN ISO 12696 Abschnitte 10.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Im ersten Halbjahr nach der Inbetriebnahme sind Funktionsprüfungen und die Performance Kontrolle mindestes  monatlich durchzuführen. Danach können die Abstände unter Voraussetzung zufrienden stellender Ergebnisse auf max. 6 Monate verlängert werden.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die durchgeführten Kontrollen sind durch Protokolle und Berichte gemäß DIN EN 12696 Abschnitt 10 zu dokumentieren. Eine Kopie dieser Protokolle ist jeweils dem Auftraggeber zu übergeben.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Nach Ablauf des Wartungsvertrag ist die Software inkl.</span>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Installaltionsdateien zur Datenaufzeichnung sowie zur Steuerung des KKS-Systems kostenlos an den Bauherrn zu übergeben.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Es wird ausdrücklich darauf hingewiesen, dass im Rahmen des Wartungsvertrages für Softwareupdates im Zeitraum von 5 Jahren keine gesonderten Kosten in Rechnung gestellt werden können. Alle notwendigen Updates in diesem Zeitraum sind mit dieser Position abgegolten.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Die Stundensätze, welche dem Wartungsvertrag zu Grunde gelegt werden entsprechen den Stundensätzen des Leistungsverzeichnisses mit der Option einer Erhöhung angelegt an die Tariferhöhung des Baugewerbes.</span>
+                 <br/>
+                 <br/>
+                 <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Sollten elektrische Einheiten (Gleichrichter, Kontroller, usw.) in den ersten beiden Jahren nach Beginn der Gewährlesitung ausfallen, sind diese von der ausführenden Firma kostenfrei zu ersetzen.</span>
+                </p>
+               </Text>
+              </DetailTxt>
+              <OutlineText>
+               <OutlTxt>
+                <TextOutlTxt>
+                 <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                  <span>Wartungsvertrag für Betrieb und Instandhaltung</span>
+                 </p>
+                </TextOutlTxt>
+               </OutlTxt>
+              </OutlineText>
+             </CompleteText>
+            </Description>
+           </Item>
+          </Itemlist>
+         </BoQBody>
+        </BoQCtgy>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+    <BoQCtgy ID="AAAAAAAAIBENAAAA" RNoPart="6">
+     <LblTx>
+      <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+       <span>Sonstige Leistungen</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="AAAAAAAAIBENBDIA" RNoPart="7">
+       <LblTx>
+        <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+         <span>Baubegleitende Untersuchungen</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="AAAAAAAAIBENCFMI" RNoPart="10">
+          <Qty>3200.000</Qty>
+          <PredQty>3200.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20230303100528624000057">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Potentialfeldmessung von waagerechte Flächen im Raster von 0,15 x 0,15 m einschließlich aller erforderlichen Nebenarbeiten.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Darstellung der Ergebnisse farbig im Grundriss. Übergabe der Daten als PDF-Plan und im dwg-Format.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Potentialfeldmessung, Raster 0,15 x 0,15 m</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBENEBNI" RNoPart="20">
+          <Qty>200.000</Qty>
+          <PredQty>200.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20230303100528625000058">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Potentialfeldmessung von senkrechten Flächen im Raster von 0,15 m mit je 3 Bahnen einschließlich aller erforderlichen Nebenarbeiten.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Darstellung der Ergebnisse farbig im Grundriss. Übergabe der Daten als PDF-Plan und im dwg-Format.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Potentialfeldmessung, Stützen, senkrecht, 3 Bahnen, Raster 0,15 m</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBENFNII" RNoPart="30">
+          <Qty>500.000</Qty>
+          <PredQty>500.000</PredQty>
+          <QU>m</QU>
+          <Description ID="R20230303100528626000059">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Potentialfeldmessung von senkrechten Flächen im Raster von 0,15 m mit je 3 Bahnen einschließlich aller erforderlichen Nebenarbeiten.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Darstellung der Ergebnisse farbig im Grundriss. Übergabe der Daten als PDF-Plan und im dwg-Format.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Potentialfeldmessung, Wände, senkrecht, 3 Bahnen, Raster 0,15 m</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBENHJDI" RNoPart="40">
+          <Qty>3200.000</Qty>
+          <PredQty>3200.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20230303100528627000060">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Messung der Betondeckung von waagerechte Flächen im Raster von 0,50 x 0,50 m.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Darstellung der Ergebnisse farbig im Grundriss als Flächenscan. Übergabe der Daten als PDF-Plan und im dwg-Format.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Messung der Betondeckung, Raster 0,50 x 0,50 m</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBENJELI" RNoPart="50">
+          <Qty>500.000</Qty>
+          <PredQty>500.000</PredQty>
+          <QU>m²</QU>
+          <Description ID="R20230303100528629000061">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Messung der Betondeckung von senkrechten Flächen.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">2 Messlinien, Raster 0,30 m</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Darstellung der Ergebnisse farbig im Grundriss als Flächenscan. Übergabe der Daten als PDF-Plan und im dwg-Format.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Messung der Betondeckung,aufgehende Bauteile</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBENLADI" RNoPart="60">
+          <Qty>50.000</Qty>
+          <PredQty>50.000</PredQty>
+          <QU>St</QU>
+          <Description ID="R20230303100528630000062">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Entnahme von Bohrmehlproben in Tiefenstufen je 20 mm auf Weisung des AG.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bohrdurchmesser 40 mm Abrechnung je Tiefenstufe</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Entnahme Bohrmehlproben</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBENMLNI" RNoPart="70">
+          <Qty>50.000</Qty>
+          <PredQty>50.000</PredQty>
+          <QU>St</QU>
+          <Description ID="R20230303100528631000063">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Bestimmung Chloridgehalt durch heißen Säureausschluss. Abrechnung pro 1 Stück Probe Zementgehalt 300 kg/m³</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Bestimmung Chloridgehalt</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="AAAAAAAAIBENOJCI" RNoPart="80">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <PredQty>1.000</PredQty>
+          <QU>PSCH</QU>
+          <Description ID="R20230303100528633000064">
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;Color:rgb(0,0,0);">Zusammenstellung der baubegleitenden Bauwerksuntersuchung in Berichtsform und Darstellung im Grundriss. Übergabe in dwg und PDF.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Prüfbericht und Dokumentation</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+   </BoQBody>
+  </BoQ>
+ </Award>
+</GAEB>

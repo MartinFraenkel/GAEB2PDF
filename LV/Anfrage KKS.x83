@@ -1,0 +1,2796 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GXML Toolbox V3.3 R20201103;  http://www.gaeb-toolbox.de/ 
+ gtcConverter.dll used version 2018.09.27  -->
+<GAEB xmlns="http://www.gaeb.de/GAEB_DA_XML/200407">
+ <GAEBInfo>
+  <Version>3.1</Version>
+  <VersDate>2009-12</VersDate>
+  <Date>2026-03-18</Date>
+  <Time>11:32:39</Time>
+  <ProgSystem>Bau für Windows / GXML Toolbox V3.3 R20201103</ProgSystem>
+  <ProgName>Bau für Windows</ProgName>
+ </GAEBInfo>
+ <PrjInfo>
+  <NamePrj>INFAN03</NamePrj>
+  <LblPrj>Infanteriestr. TG Sanierung</LblPrj>
+  <Cur>EUR</Cur>
+  <CurLbl>Euro</CurLbl>
+  <UPFracDig>2</UPFracDig>
+ </PrjInfo>
+ <Award>
+  <DP>83</DP>
+  <AwardInfo>
+   <Cur>EUR</Cur>
+   <CurLbl>Euro</CurLbl>
+  </AwardInfo>
+  <OWN>
+   <Address>
+    <Name1>HSG Hochbau- und San. GmbH</Name1>
+    <Name2/>
+    <Name3/>
+    <Name4/>
+    <Street>Thea-Knorr-Str. 16</Street>
+    <PCode>80999</PCode>
+    <City>München</City>
+    <Country>DE</Country>
+    <Contact/>
+    <Phone/>
+    <Fax/>
+    <Email/>
+    <VATID/>
+   </Address>
+   <AwardNo>26-010493</AwardNo>
+  </OWN>
+  <BoQ ID="BFW00000">
+   <BoQInfo>
+    <Name>INFAN03</Name>
+    <LblBoQ>Infanteriestr. TG Sanierung</LblBoQ>
+    <Date>2026-03-13</Date>
+    <OutlCompl>AllTxt</OutlCompl>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Bereich1</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Bereich2</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Item</Type>
+     <LblBoQBkdn>Position</LblBoQBkdn>
+     <Length>4</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <NoUPComps>0</NoUPComps>
+   </BoQInfo>
+   <BoQBody>
+    <BoQCtgy RNoPart="8" ID="BFW00001">
+     <LblTx>
+      <span>KKS- Betoninstandsetzung</span>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy RNoPart="1" ID="BFW00002">
+       <LblTx>
+        <span>Allgemeines</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="BFW00003" RNoPart="1">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Baustelleneinrichtung KKS</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern, Aufbauen, Vorhalten und Abbauen der Baustelleneinrichtung für die Montage und die Inbetriebnahme der nachfolgend ausgeschriebenen KKS- Anlage. Nach Fertigstellung der Arbeiten vollständiges Räumen des Arbeitsbereiches und der zugewiesenen BE- Fläche.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Baustelleneinrichtung kann auf der Außenfläche analog dem ersten LV- Teil &#x22;konventionelle Betoninstandsetzung&#x22; oder in der Tiefgarage außerhalb der zu bearbeitenden Flächen aufgestellt werden.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Alle Leistungen einschließlich Vorhaltung beachten, welche bis Abschluss der Installation und Inbetriebnahme der KKS- Anlage erforderlich sind (Anfahrten, Bauleitung, Baustrom- Verteilung in der TG; erforderliche Beleuchtung; Abfallentsorgung, etc.).</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die weiteren Leistungen (Feuerlöscher, Baustellen- WC, Baucontainer, etc.) werden in separater Position gemäß dem ersten LV- Teil &#x22;konventionelle Betoninstandsetzung&#x22; vergütet.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Baustelleneinrichtung KKS</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy RNoPart="2" ID="BFW00004">
+       <LblTx>
+        <span>SYSTEMLAYOUT UND PRÜFUNGEN</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="BFW00005" RNoPart="1">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Systemlayout, Werkstattplanungen</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Werkstattplanung für die gemäß Instandsetzungsplan und Ausführungsplanung KKS-B Nr. 2405-02 in den Kapiteln 8 sowie den Ausführungsplänen beschriebene Anlage erstellen und dokumentieren.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die KKS- Anlage ist derart auszulegen, dass über die gesamte Fläche einer Schutzzone eine Schutzstromdichte von mindestens 15 mA/m² Stahloberfläche möglichst gleichmäßig verteilt erreicht wird. Dies ist mit einer Strombedarfsberechnung nachzuweisen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die in der Ausführungsplanung beschriebene Regelplanung ist durch den Auftragnehmer in eine Werkstattplanung umzusetzen. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Hierbei sind die genaue Lage der Anoden, der Überwachungssensoren sowie der Anoden- und Kathodenanschlüsse festzulegen, sofern dies in der Regelplanung noch nicht erfolgt ist. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Eine Begrenzung des Spannungsabfalls innerhalb einer Schutzzone ist in Anlehnung an DIN EN ISO 12696 auf 300 mV zu begrenzen und im Rahmen der Werkstattplanung nachzuweisen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Das gesamte Layout jeder Schutzzone muss in einem übersichtlichen Plan dargestellt werden. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Elektroverkabelungspläne müssen für jede Schutzzone die Positionen der Verteilerkästen sowie den Verlauf der Kabel zeigen. Die Farbkodierung muss nach DIN EN ISO 12696 erfolgen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mit dieser Position sind sämtliche Berechnungen zur Dimensionierung des gesamten KKS-Systems im Detail abgegolten.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Werkstattplanung einschließlich der durchgeführten Berechnungen und erstellten Pläne sind der Bauleitung spätestens drei Wochen vor Beginn der Installation des KKS-Systems zu übersenden.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Aus mangelhafter oder unvollständiger Werkstattplanung sich ergebende Zeitverzögerungen sind durch den Auftragnehmer zu verantworten und gehen nicht zu Lasten des Auftraggebers.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Systemlayout, Werkstattplanungen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00006" RNoPart="2">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">KKS-vorbereitende und begleitende Messungen</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mit dieser Position werden sämtliche Messungen (Ausgenommen Messungen, die in den nachfolgenden Positionen gesondert ausgeschrieben sind) vergütet, die im Rahmen der KKS-Installationsarbeiten durchgeführt werden müssen. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Messungen sind in ausreichender Anzahl vorzunehmen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Im Regelfall sind folgende Messungen durchzuführen:</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Elektrolytwiderstandsmessungen am Beton, mindestens jeweils im Einbaubereich der Referenzelektroden</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Widerstandsmessungen am Beton (flächige Messung des Widerstands der Bewehrung zur Betonoberfläche),</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Kontrolle der Anodenanschlüsse,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Kontrolle der Verteilerdosen,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Verdrahtungsprüfung der Gleichrichter,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Permanente Kurzschlussmessungen bei der Anodenmontage und -einbettung,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Kontinuitätsmessung der Anode,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Einbaukontrolle der Referenzelektroden,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Kurzschlusspolarisationsmessungen während der Anodenmontage und -einbettung sowie nach Fertigstellung des Anodensystems,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Überprüfung aller Messleitungen, Schutzstromleitungen, Klemmen und Anschlüsse in und zwischen Schaltschrank und Verteilerdosen.</span>
+               <br/>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Eine weitere Vergütung für erforderliche Messungen bei KKS-Arbeiten nach DIN EN ISO 12696 erfolgt nicht. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Messungen sind zu protokollieren und in dem QM-Ordner zu dokumentieren.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>KKS-vorbereitende und begleitende Messungen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00007" RNoPart="3">
+          <Qty>5.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Kontinuitätsmessung der Bewehrung</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Vergütung für die Kontinuitätsmessungen der Bewehrung als Nachweis der elektrisch leitenden Verbindung (elektrischer Stromdurchgang) zwischen den Bewehrungsstählen innerhalb des zu schützenden Bauteils.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Anforderung nach DIN EN ISO 12696: stabile Messwerte und ein maximaler Widerstand &#x3c; 1 Ohm oder eine maximale Potentialdifferenz &#x3c; 1 mV</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Messung ist pro Schutzzone mindestens zehn mal an statistisch über die Fläche verteilten Punkten durchzuführen. Im Falle einer ungenügenden durchleitenden Verbindung muss diese hergestellt werden. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Abrechnungseinheit: 1 Schutzzone</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kontinuitätsmessung der Bewehrung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00008" RNoPart="4">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Kurzschlussmessungen bei Anodenmontage</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Vergütung für die erforderlichen Kurzschlussmessungen während der Anodenmontage zur Ortung eventuell entstehender Kurzschlüsse einschließlich aller erforderlichen Messungen, Geräte und Arbeiten.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kurzschlussmessungen bei Anodenmontage</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00009" RNoPart="5">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Kurzschlussmessungen bei Anodeneinbettung</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Vergütung für die erforderlichen Kurzschlussmessungen während der Einbettung der Bandanoden zur Ortung eventuell entstehender Kurzschlüsse einschließlich aller erforderlichen Messungen, Geräte und Arbeiten.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kurzschlussmessungen bei Anodeneinbettung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00010" RNoPart="6">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Erstellung QM-Ordner</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Erstellung eines übersichtlichen Ordners, in dem sämtliche Messungen protokolliert sind, die vor, während und nach den KKS-Installationsarbeiten durchgeführt werden müssen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die zu protokollierenden Messungen sind in den nachfolgenden Einzelpositionen explizit genannt. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die einzelnen Messprotokolle müssen übersichtlich und verständlich gestaltet werden. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Im Einzelnen muss der QM-Ordner mindestens folgende Protokolle enthalten:</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Kontinuitätsmessung der Bewehrung,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Elektrolytwiderstandsmessungen am Beton,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Kontrolle der Bewehrungsanschlüsse,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Einbaukontrolle und Funktionskontrolle der Referenzelektroden, </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Kurzschlusskontrolle während der Anodeneinbettung,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Kontrolle Anodenanschlüsse, </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Durchleitende Verbindung aller Bandanoden einer Schutzzone,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Verdrahtungskontrolle der Verteilerdosen, </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Verdrahtungsprüfung der Gleichrichter,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Überprüfung der Zuleitungen,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Überprüfung alle Messleitungen, Schutzstromleitungen, Klemmen und Anschlüsse in/und zwischen Schaltschrank und Verteilerdosen,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Anschlusskontrolle der Schutzzonen,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Probepolarisation inkl. Depolarisationsmessung,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Inbetriebnahmemessungen und Funktionskontrollen, </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Performance-Kontrolle.</span>
+               <br/>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Erstellung QM-Ordner</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00011" RNoPart="7">
+          <LumpSumItem>Yes</LumpSumItem>
+          <RefRNo IDRef="BFW00010"/>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">[gem</span>
+               <span style="font-family:Arial;font-size:10pt;">äß Bezugsposition 08.02.0006]</span>
+              </p>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Erstellung QM-Ordner digital</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Erstellung QM-Ordner, jedoch in digitaler Form. Übergabe per E-Mail und Datenträger.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Erstellung QM-Ordner digital</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy RNoPart="3" ID="BFW00012">
+       <LblTx>
+        <span>KKS- vorbereitende und begleitende Maßnahmen</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="BFW00013" RNoPart="1">
+          <Qty>85.000</Qty>
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Untergrundvorbereitung Kugelstrahlen für KKS-Einbettung, Rampe</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Betonuntergrund für den Einbau eines Einbettungsmörtels mittels Kugelstrahlen im Kreuzgang sowie durch sorgfältiges Absaugen vorbereiten.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Lage: im oberen Rampenteil</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Untergrund: Beton, Altbetonklasse A4, ggf. gefräst gemäß Vorposition</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Rampenneigung: ca. 10 % bis 15 %.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Es ist eine Haftzugfestigkeit von im Mittel 1,5 N/mm² nachzuweisen. Der kleinste Einzelwert darf 1,0 N/mm² nicht unterschreiten.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Der Untergrund muss tragfähig, frei von Schlämme, Staub, losen Teilen, Öl, Fett, sonstigen Verunreinigungen, Trennmitteln, Altanstrichen sein. Lunker und Poren öffnen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Einschließlich Entfernung des abgestrahlten Materials. Es dürfen keine trennend wirkenden Substanzen (z. B. Sinterfilm) auf der bearbeiteten Betonoberfläche verbleiben.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Transportweg Arbeitsort - Container bis ca. 150m.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Untergrundvorbereitung Kugelstrahlen für</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00014" RNoPart="2">
+          <Qty>85.000</Qty>
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Untergrundvorbereitung für Einbettmörtel, Sockelbereiche</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Aufgehenden Bauteile im Bereich der sanierungsbedürftigen Wand- und Stützensockel in einem geeigneten Verfahren nach Wahl des AN durch z. B. Behandeln mit Stockmeißel, Nadelpistole oder Strahlen mit festen Strahlmitteln für den nachfolgenden Einbettungsmörtel vorbereiten.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Untergrund: Beton</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Altbetonklasse: A4</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Sockelhöhe: bis 50 cm über OK FB</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Vorbehandlungsziel:</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Der Untergrund ist mit geeigneten Verfahren, z.B. Strahlen mit festem Strahlmittel, so abzutragen, dass grobe Gesteinskörner erhaben sichtbar sind. Es dürfen keine trennend wirkenden Substanzen (z. B. Sinterfilm) auf der bearbeiteten Bodenoberfläche verbleiben. Der Untergrund muss tragfähig, frei von Schlämme, Staub, losen Teilen, Öl, Fett, sonstigen Verunreinigungen, Trennmitteln und von schlecht haftenden Altanstrichen sein.Einschließlich anschließendem gründlichem Absaugen der Betonoberfläche mit Industriestaubsauger.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Oberfläche muss eine Haftzugfestigkeit von 1,5 N/mm² im Mittel erreicht werden. Der kleinste Einzelwert muss 1,0 N/mm² betragen. Dies ist eigenverantwortlich vom AN nachzuweisen und zu dokumentieren.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Transportweg zum Container bis zu 250 m</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Einschließlich aller erforderlichen Geräte und Arbeiten. Notwendige Schutzmaßnahmen sind im Vorgriff einzubauen!</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Untergrundvorbereitung für Einbettmörtel,</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00015" RNoPart="3">
+          <Qty>30.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Einschlitzen für Kabel</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Herstellen von Kabelschlitzen zur Verlegung der nachstehenden elektronischen Anschlüsse und Verkabelungen im Bereich der Boden-, Stützen- oder Wandfläche. Die vorhandene Bewehrung ist zu orten und darf bei der Ausführung nicht beschädigt werden.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Abmessung [B x T]: bis 5 x 2 cm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Untergrund: Beton, ggf. Putz</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Altbetonklasse: A4</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Kabelschlitze sind nach den Fräsarbeiten sorgfältig zu reinigen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Transportweg TG - Container: bis ca. 250 m</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Einschlitzen für Kabel</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00016" RNoPart="4">
+          <Qty>15.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Bohrungen für Kabeldurchführung</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Bohrungen für die Kabeldurchführung im erforderlichen Durchmesser bis 20 mm herstellen. Die vorhandene Bewehrung ist zu orten und darf bei der Ausführung nicht beschädigt werden.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Untergrund: Stahlbeton</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Bauteilstärke: bis 30 cm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Altbetonklasse: A4</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Transportweg TG - Container: bis ca. 250 m</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Bohrungen für Kabeldurchführung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00017" RNoPart="5">
+          <Qty>2.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Kernbohrungen Ø100 für Kabeldurchführung</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:9pt;">Kernbohrung für die Kabeldurchführung im erforderlichen Durchmesser bis 100 mm herstellen . Die vorhandene Bewehrung ist zu orten und darf bei der Ausführung nicht beschädigt werden.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Untergrund: Stahlbeton / Mauerwerk</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Bauteilstärke: bis 30 cm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Durchmesser: bis 100 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Altbetonklasse: A4</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Ausführung: horizontal</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Transportweg TG - Container: bis ca. 250 m</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kernbohrungen Ø100 für Kabeldurchführung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00018" RNoPart="6">
+          <Qty>30.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Abziehlehre für KKS- Einbettung, aufgehende Bauteile</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern, Aufbauen, Abbauen und Entsorgen von Schalungen entlang des Bauteils als Begrenzung und Abziehlehre für den Auftrag des KKS- Einbettungsmaterials erstellen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Lage: sanierungsbedürftige Sockelbereiche, gemäß Planunterlagen</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Auftragsstärke Einbettungsmaterial: bis 20 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Auftragshöhe Einbettungsmaterial: bis ca. 50 cm von OK FB</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Schaloberfläche: sägerau</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Abrechnung je Meter á Abziehlehre.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Abziehlehre für KKS- Einbettung, aufgehende Bauteile</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00019" RNoPart="7">
+          <Qty>63.400</Qty>
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">RM/SRM- Einbettungsmaterial KKS A4 d=2cm, vertikale Flächen</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Nachfolgend beschriebene Anodensysteme durch den Einbau eines KKS geeigneten RM/SRM- Betonersatzes fachgerecht einbetten.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Vorbereitete Flächen säubern. Vorbereitungsarbeiten für Einbringen des RM/SRM- Betonersatzes - sehr sorgfältiges Vornässen bis zur Wassersättigung des Untergrundes. Den Betonersatz einbauen und sehr sorgfältig nachbehandeln durch Befeuchten, anschließendes Einschlagen in Folie und dicht verkleben.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Lage: Stützen- und Wandflächen in instand zu setzenden Bereichen; die in den Planunterlagen gekennzeichneten Bereiche</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Verfahren: im Handauftrag (RM) oder im Spritzverfahren (SRM) nach Wahl des AN</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Beanspruchbarkeitsklasse: M 2</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Altbetonklasse A4</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Auftragsstärke: 20 mm, ggf. 2-lagig bzw. gemäß Herstellerangaben</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Bei Handauftrag:</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Verwendung eines KKS- fähigen Instandsetrzungsmaterials mit bekannter oder unbekannter Zusammensetzung inklusive einer systemkonformen Haftbrücke  nach DIN EN 14487/DIN 18551 sowie DAfStn-RL SIB in Verbindung mit dem Teil 1, Abschnitt 8.4 und Teil 2, Anhang C, Tabelle C.2 der TR- Instandhaltung: RM-A4, XALL, XSTAT, XC4, XD1. Das Prüfzeugnis ist unaufgefordert vor Beginn der Ausführung bei der Bauleitung zur Freigabe vorzulegen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Haftbrücke ist unmittelbar vor dem Mörtelauftrag aufzubringen und sorgfältig in den Untergrund einzuarbeiten.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Oberfläche des Betonersatzes nach dem Auftrag für die nachfolgende Sockelbeschichtung abziehen und glätten.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Bei Spritzverfahren:</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Verwendung und Verarbeitung eines KKS- fähigen SPCC- Systems mit bekannter oder unbekannter Zusammensetzung mit Prüfzeugnis gemäß RILI SIB bzw. ZTV ING. Das Produkt muss zusätzlich folgende Anforderungen gemäß TR- Instandhaltung, Teil 1, Abschnitt 8.4 und Teil 2, Anhang C, Tabelle C.3 erfüllen: SRM-A4, XALL, XSTAT, XC4, XD1. Das Prüfzeugnis ist unaufgefordert vor Beginn der Ausführung bei der Bauleitung zur Freigabe vorzulegen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Oberfläche des Spritzmörtels nach dem Auftrag abziehen und ohne Glätten für nachfolgenden Auftrag von systemverträglichen Feinspachtel sprtizrau belassen. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Transportweg bis 250 m.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>RM/SRM- Einbettungsmaterial KKS A4 d=2cm, vertikale</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00020" RNoPart="8">
+          <Qty>63.400</Qty>
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Feinspachtelung auf KKS-Spritzmörtel</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Auftragen einer Feinspachtelung mittels eines zementgebundenen, elastifizierten PCC/RM -Feinspachtels nach Instandsetzungs-Richtlinie:</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">- ausreichendes Vornässen gemäß ZTV-ING / RiLi SIB</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">- Egalisierung, Verschluß von Lunker/Poren durch Aufkratzen auf mattfeuchtem Beton.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">- Auftrag des Feinspachtels</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">- Verarbeitung, Verbrauch und Nachbehandlung gemäß technischem Merkblatt. </span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Zahl der Arbeitsgänge: 2</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Anforderung an das Produkt: </span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Produkt muss den Anforderungen gemäß EN 1504 entsprechen sowie ein gültiges Allgemeines bauaufsichtliches Prüfzeugnis nach Instandsetzungs-Richtlinie, Ausgabe 10/2001 haben.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Feinspachtelung auf KKS-Spritzmörtel</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00021" RNoPart="9">
+          <Qty>85.000</Qty>
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Betonersatz im Handauftrag für Einbettung d=2 cm, Rampe</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern und Einbauen eines geeigneten, KKS- fähigen Betonersatz (RM) einschließlich einer systemkonformen Haftbrücke das nachfolgend beschriebenes Anodensystem fachgerecht einbetten.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Vorbereitete Flächen säubern und sorgfältig vornässen (Definition - feucht - nach Instandsetzungs- Richtlinie 2001-10).</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Lage: im oberen Rampenteil, ggf. auch in Teilbereichen</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Verfahren: 10.1 und 3.1 nach TR IH Teil 1, im Handauftrag</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Untergrund: Beton</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Altbetonklasse: A4</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Rampenneigung: ca. 10 %</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Größtkorn: ≤ 4 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Beanspruchbarkeitsklasse: M 2</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Auftragsstärke: mind. 2 cm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Ausführung und Verarbeitung nach Herstellerangaben.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Verwendung eines KKS- fähigen Instandsetrzungsmaterials mit bekannter oder unbekannter Zusammensetzung inklusive einer systemkonformen Haftbrücke  nach DIN EN 14487/DIN 18551 sowie DAfStn-RL SIB in Verbindung mit dem Teil 1, Abschnitt 8.4 und Teil 2, Anhang C, Tabelle C.2 der TR- Instandhaltung: RM-A4, XALL, XSTAT, XC4, XD1. Das Prüfzeugnis ist unaufgefordert vor Beginn der Ausführung bei der Bauleitung zur Freigabe vorzulegen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Oberfläche des Betonersatzes nach dem Auftrag abziehen und glätten und für den Einbaue der nachfolgenden Schweißbahnabdichtung mit Gussasphaltestrich ohne zusätzliche Vorbehandlungsmaßnahmen (Rautiefenausgleich) vorbereiten.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Transportweg Arbeitsort - Container bis 150 m.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Betonersatz im Handauftrag für Einbettung d=2 cm,</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00022" RNoPart="10">
+          <Qty>110.000</Qty>
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Nachbehandlung KKS-Einbettung</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Nach Abschluss der Oberflächenbearbeitung ist unverzüglich besonders sorgfältige Nachbehandlung des Betons/Mörtels nach DBV- Merkheft durchführen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Nachbehandlung durch sofortiges Abdecken mit Folie. Folie geeignet fixieren, so dass z. B. ein Aufdecken durch Luftzug nicht möglich ist oder Malerarbeiten durchgeführt werden können.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Dauer der Nachbehandlung mindestens 14 Tage, Freigabe des Nachbehandlungsendes durch die Bauleitung.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Bei nicht ausreichender Fixierung muss die Folienabdeckung nachgerichtet werden.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Vergütet wird je Quadratmeter nachbehandelter Fläche.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Nachbehandlung KKS-Einbettung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00023" RNoPart="11">
+          <Qty>30.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Wiederverschließen Kabelschlitze</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die in Stahlbeton oder Putz hergestellten Schlitze nach der Kabelverlegung mit einem KKS-fähigen Mörtel einschließlich einer systemgeeigneten Haftbrücke hohlraumfrei verschließen. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Abmessung Kabelschlitze [B x T]: bis 5 x 2 cm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Untergrund: Beton, ggf. Putz</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Altbetonklasse: A4</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Nach Abschluss der Oberflächenbearbeitung unverzüglich besonders sorgfältige Nachbehandlung des Betons/Mörtels durch sofortiges Abdecken mit Folie nach DBV- Merkheft durchführen.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Einschließlich Anbringen, Befeuchten, Vorhalten, Abnehmen und Entsorgen der Schutzbahnen. Nach Abschluss der Nachbehandlung Folie entfernen und entsorgen. Bei nicht ausreichender Fixierung muss die Folienabdeckung nachgerichtet werden.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Transportweg TG - Container: bis ca. 250 m</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Wiederverschließen Kabelschlitze</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00024" RNoPart="12">
+          <Qty>2.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Brandschutz herstellen</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern und Einbauen eines geeigneten Brandschutzmaterial für die Herstellung des baulichen Brandschutzes (Kabelabschottung) an den Kabeldurchführungen zum Anschlussraum.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Anforderungen: Feuerwiderstandsklasse REI 90 </span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Kabeldurchführungen: bis Ø100 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Untergrund: Stahlbeton, Mauerwerk</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Bauteilstärke: bis 30 cm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Ausführung: horizontal</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Produktanforderungen:</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Das zu verwendete Produkt muss nach DIN 4102-9 / DIN EN 1366-3 geprüft und zugelassen werden und muss eine gülige bauaufsichtliche Zulassung besitzen. Alle Produkte sind nach dem Einbau am Bauteil zu kennzeichnen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Der Nachweis für die Brandschotte ist dem Fachplaner unaufgefordert vorzulegen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Transportweg TG - Container: bis ca. 250 m</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Brandschutz herstellen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy RNoPart="4" ID="BFW00025">
+       <LblTx>
+        <span>KKS- Installationsarbeiten</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="BFW00026" RNoPart="1">
+          <Qty>72.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Montieren Titanbandanode b=13 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Titan- Anodenbänder auf die vorbereitete Oberfläche verlegen und mit Kunststoffdübeln fachgerecht befestigen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Lage: Wandsockel in Teilbereichen (Schutzzone 3), gemäß den Planunterlagen</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Abmessung Altbetonklasse: A4</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Anodenmaterial: Titan mit Metalloxidbeschichtung</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Bandbreite: 13 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mindeststrombelastung: 3,5 mA/m bezogen auf 75 Jahre </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Das Anodenband muss nach der Befestigung möglichst nah am Beton anliegen. Der Abstand der Befestigung ist so zu wählen, dass die Bandanode beim Einbau des Einbettmörtels mit ggf. einer Haftbrücke nicht verschoben werden kann und eine vollständige Einbettung sichergestellt ist.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Einbau des Einbettungsmörtels wird in separater Position vergütet.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Anordnung gemäß Regel- und Werkstattplanung.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Es sind ausschließlich nach NACE TN 0294 geprüfte Anodenmaterialien zugelassen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Der Bohrstaub beim Bohren der Dübellöcher ist sofort abzusaugen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Abrechnung je Meter á eine Bandanode.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Transportweg bis 250 m.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Montieren Titanbandanode b=13 mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00027" RNoPart="2">
+          <RefRNo IDRef="BFW00026"/>
+          <Qty>566.670</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">[gem</span>
+               <span style="font-family:Arial;font-size:10pt;">äß Bezugsposition 08.04.0001]</span>
+              </p>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Montieren Titanbandanode b=15 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">wie vor, jedoch die nachfolgend beschriebenen Titan- Anodenbänder auf die vorbereitete Oberfläche verlegen und mit Kunststoffdübeln fachgerecht befestigen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Lage: Rampenoberseite in Teilbereichen (Schutzzone 5), gemäß den Planunterlagen</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Abmessung Altbetonklasse: A4</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Anodenmaterial: Titan mit Metalloxidbeschichtung</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Bandbreite: 15 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mindeststrombelastung: 3,9 mA/m bezogen auf 75 Jahre</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Montieren Titanbandanode b=15 mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00028" RNoPart="3">
+          <RefRNo IDRef="BFW00026"/>
+          <Qty>164.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">[gem</span>
+               <span style="font-family:Arial;font-size:10pt;">äß Bezugsposition 08.04.0001]</span>
+              </p>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Montieren Titanbandanode b=20 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">wie vor, jedoch die nachfolgend beschriebenen Titan- Anodenbänder auf die vorbereitete Oberfläche verlegen und mit Kunststoffdübeln fachgerecht befestigen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Lage: Stützensockel in Teilbereichen (Schutzzone 5) sowie in Randbereichen einzelner Schutzzone als Ringleitung, gemäß den Planunterlagen</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Abmessung Altbetonklasse: A4</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Anodenmaterial: Titan mit Metalloxidbeschichtung</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Bandbreite: 20 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mindeststrombelastung: 5,28 mA/m bezogen auf 75 Jahre</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Montieren Titanbandanode b=20 mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00029" RNoPart="4">
+          <Qty>240.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Einbauen und Vergießen Titanstabanoden Gesamtlänge 200 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Konstruktionsbeton mit einem geeigneten Gerät nach Wahl des AN bohren, Diskret- Stabanode einbauen und kraftschlüssig mit einem systemkonformen Vergussmaterial vergießen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Lage: Rampenuntersicht und angrenzende Konsolträger (Schutzzone 4), gemäß den Planunterlagen</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Verfahren: 10.1 und 3.2 nach TR IH Teil 1, im Vergussverfahren</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Vorhandene Betondeckung in Regelbereichen: ca. 20 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Anordnung Bewehrung in Regelbereichen: Ø14-16 / 10,0 cm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Altbetonklasse: A4</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Anodenmaterial: Titan mit Metalloxidbeschichtung</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Gesamtlänge Stabanode: 200 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Wirksame Länge Stabanode: 150 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mindeststrombelastung: 10,4 mA/m aktive Anodenlänge bezogen auf 75 Jahre bzw. 1,6 mA je Anode</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Größtkorn Vergussmaterial: ≤ 4 mm (Ausführung und Verarbeitung nach Herstellerangaben)</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die vorhandene Bewehrung ist zu orten und darf bei der Ausführung nicht beschädigt werden. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Der nach DIN EN ISO 12696 geforderte Mindestabstand (15 mm) zwischen Anode und Bewehrung muss eingehalten werden. Dieser Abstand muss in jedem Bohrloch mit einem geeigneten Gerät nachgewiesen und dokumentiert werden. Außerdem sind Kurzschlussmessungen während der Anodenmontage durchzuführen. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Es sind ausschließlich nach NACE TN 0294 geprüfte Anodenmaterialien zugelassen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Befestigung der Stabanoden ist so zu wählen, dass sie nicht aufschwimmt und von der später eingebrachten Verfüllung vollständig umhüllt wird.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Bohrungen sind vor dem Anoden- Einbau sorgfältig zu reinigen. Dabei sind auch Verunreinigungen an den Titanstäben zu beseitigen. Wenn erforderlich, sind diese nochmals zu lösen und nach Entfernen des Staubes wieder zu befestigen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Verwendung eines Instandsetrzungsmaterials mit bekannter oder unbekannter Zusammensetzung nach DIN EN 14487/DIN 18551 sowie DAfStb-RL SIB in Verbindung mit dem Teil 1, Abschnitt 8.4 und Teil 2, Anhang C, Tabelle C.2 der TR- Instandhaltung. Das Prüfzeugnis ist unaufgefordert vor Beginn der Ausführung bei der Bauleitung zur Freigabe vorzulegen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Oberfläche des Betonersatzes nach dem Auftrag abziehen und ggf. glätten.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Nach Abschluss der Oberflächenbearbeitung unverzüglich besonders sorgfältige Nachbehandlung des Betons/Mörtels nach DBV- Merkheft durchführen. Bei nicht ausreichender Fixierung muss die Folienabdeckung nachgerichtet werden.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Transportweg bis 250 m.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Einbauen und Vergießen Titanstabanoden Gesamtlänge 200</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00030" RNoPart="5">
+          <RefRNo IDRef="BFW00029"/>
+          <Qty>192.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">[gemäß Bezugsposition 08.04.0004]</span>
+              </p>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Einbauen und Vergießen Titanstabanoden Gesamtlänge 450 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">wie vor, jedoch Bohren, Einbauen und Vergießen der nachfolgend beschriebenen Diskret- Stabanode.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Anordnung Bewehrung in Regelbereichen: Ø10-12 / 10,0 cm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Altbetonklasse: A4</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Anodenmaterial: Titan mit Metalloxidbeschichtung</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Gesamtlänge Stabanode: 450 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Wirksame Länge Stabanode: 400 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mindeststrombelastung: 10,4 mA/m aktive Anodenlänge bezogen auf 75 Jahre bzw. 4,2 mA je Anode</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Einbauen und Vergießen Titanstabanoden Gesamtlänge 450</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00031" RNoPart="6">
+          <Qty>120.600</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Montieren Titandraht- Primäranode d≥3 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Titandrähte als primäre Anoden werden an die Titanbänder/das Titannetz in dem im Rahmen der Detailplanung des AN ermittelten Abstand punktgeschweißt. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Dabei sind folgende Konstruktionsregeln zu beachten:</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Jede Bandanode ist durch mindestens zwei unabhängige Primäranodenbänder/-drähte zu speisen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Es müssen mindestens zwei unabhängige Einspeisepunkte pro Primäranodenband/-draht angeschlossen werden.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Um eine möglichst gleichmäßige Spannungsverteilung innerhalb einer Schutzzone zu gewährleisten, darf der maximale Spannungsabfall innerhalb einer Schutzzone einen Maximalwert von 300 mV nicht überschreiten.</span>
+               <br/>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Der Anschlusspunkt (Löt- oder Schweißverbindung) muss durch PC-Mörtel (zementfrei) elektrisch isoliert werden. Die Punktschweißung muss der mechanischen Belastung des Einbringens des Einbettungsmörtels/-betons standhalten. Es ist eine Widerstandskontrolle zur Überprüfung der elektrischen Anschlüsse durchzuführen. Für Anschlüsse und Zuleitungen zur Anode dürfen nur Komponenten aus Titan verwendet werden.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">d ≥ 3 mm oder Flachmaterial  größer gleich 7mm² Querschnitt, für Punktschweißverbindungen geeignet, Qualität Grad 1</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Bei Verwendung von Anoden- Netzen ist das Flachmaterial zu verwenden.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Abrechnung je Meter á Titandraht.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Montieren Titandraht- Primäranode d?3 mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00032" RNoPart="7">
+          <RefRNo IDRef="BFW00031"/>
+          <Qty>124.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">[gemäß Bezugsposition 08.04.0006]</span>
+              </p>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Montieren Titandraht- Primäranode d=1,5 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">wie vor, jedoch Titandraht als primäre Anode d = 1,5 mm.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Montieren Titandraht- Primäranode d=1,5 mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00033" RNoPart="8">
+          <Qty>124.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Zulage Titandraht für Einschlitzen und Vergießen </span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Zulage zu den Vorpositionen Titandraht- Primäranode für das Einschlitzen und Vergießen der Titandrähte in Bereichen außerhalb der eingebetteten Anodensysteme.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Den Konstruktionsbeton mit einem geeigneten Gerät nach Wahl des AN einschlitzen und die montierten Anodenbänder kraftschlüssig mit einem systemkonformen Vergussmaterial vergießen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Verfahren: 10.1 und 3.2 nach TR IH Teil 1, im Vergussverfahren</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Abmessung Fräsnut [B x T]: ca. 5 x max. 30 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Durchmesser Drähte: bis 3,0 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Altbetonklasse: A4</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Größtkorn Vergussmaterial: ≤ 4 mm (Ausführung und Verarbeitung nach Herstellerangaben)</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die vorhandene Bewehrung ist zu orten und darf bei der Ausführung nicht beschädigt werden. Die Anodenschlitze sind nach den Fräsarbeiten sorgfältig zu reinigen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Das Anodenband muss auf der Unterseite des Schlitzes liegen und Lage gesichert sein. Der Abstand der Anodenbänder ist im Rahmen der Werkstattplanung von der ausführenden Firma genau zu ermitteln.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Befestigung der Drähte ist so zu wählen, dass sie nicht aufschwimmen und von der später eingebrachten Schlitzverfüllung vollständig umhüllt wird.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Nach dem Verlegen der Anode ist unmittelbar vor dem Verfüllen der Schlitze der Untergrund von Schmutz- und Reststoffen aus der Verlegung der Titananode im geeigneten Verfahren zu reinigen.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Dabei sind auch Verunreinigungen an den Titandrähten zu beseitigen. Wenn erforderlich, sind diese nochmals zu lösen und nach Entfernen des Staubes wieder zu befestigen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Kurzschlussmessung zwischen Anode und Bewehrung sowie die Kontinuitäts-messung bei der Anodenverlegung und Kurzschlusspolarisationsmessung gemäß separater Position.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Verwendung eines Instandsetrzungsmaterials mit bekannter oder unbekannter Zusammensetzung nach DIN EN 14487/DIN 18551 sowie DAfStb-RL SIB in Verbindung mit dem Teil 1, Abschnitt 8.4 und Teil 2, Anhang C, Tabelle C.2 der TR- Instandhaltung. Das Prüfzeugnis ist unaufgefordert vor Beginn der Ausführung bei der Bauleitung zur Freigabe vorzulegen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Oberfläche des Betonersatzes nach dem Auftrag abziehen und ggf. glätten.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Nach Abschluss der Oberflächenbearbeitung unverzüglich besonders sorgfältige Nachbehandlung des Betons/Mörtels nach DBV- Merkheft durchführen. Bei nicht ausreichender Fixierung muss die Folienabdeckung nachgerichtet werden.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Transportweg bis 250 m.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Zulage Titandraht für Einschlitzen und Vergießen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00034" RNoPart="9">
+          <Qty>145.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Herstellen Anodenanschlüsse</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Zur Stromeinspeisung werden an jede Primäranode Kabelverbindungen mit einem Mindestquerschnitt 1 x 4 mm² angebracht, z.B. durch Löten oder Schweißen. Der Anschlusspunkt (Löt- oder Schweißverbindung) muss vor Feuchtigkeit geschützt werden (z.B. Epoxidharz-Spachtel). Die Kabelverbindung muss mechanisch belastbar sein. Die Verbindung muss einen ausreichenden Kontakt gewährleisten. Nach der Herstellung des Anodenanschlusses wird dieser in den Verguss- oder Einbettmörtel/-beton eingebunden. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Jede Primäranode ist mit mindestens einem Anodeneinspeisepunkt zu versehen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Diese Position beinhaltet zusätzlich das Liefern und Verlegen des Kabels zwischen Anodenanschluss und der jeweiligen Verteilerdose (Kabellänge bis ca. 20 m) und Anschluss in der Dose mit beidseitiger Kabelbeschriftung.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Herstellen Anodenanschlüsse</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00035" RNoPart="10">
+          <Qty>75.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Herstellen Kathodenanschlüsse</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">An die Bewehrungsstäbe müssen Kabelverbindungen für die Stromrückführung mit Mindestquerschnitt 1 x 4 mm² durch Schweißen angebracht werden. Der Anschlusspunkt (Schweißverbindung) muss durch ionendichtes Epoxidharz elektrisch isoliert werden. Die Kabelverbindung muss mechanisch belastbar sein und einen ausreichenden elektrischen Kontakt gewährleisten. Nach Herstellen des Bewehrungsanschlusses ist die Betonoberfläche wieder mit einem hydraulisch abbindenden Mörtel zu reprofilieren. Der Mörtel muss den Anforderungen der DIN EN ISO 12696:2012 genügen. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mantelleitung, flexibel, einadrig 4 mm²; feindrahtige, blanke Kupferlitzen (min 7 Litzen); Aderisolierung und Außenmantel aus PVC nach IEC 60502 und DIN EN ISO 12696:2012; Außendurchmesser mindestens 5 mm; Mantelfarbe schwarz.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">An den Kathodenanschlüssen ist eine Einbaukontrolle in Form von elektrischen Widerstandsmessung durchzuführen. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Diese Position beinhaltet zusätzlich das Liefern und Verlegen des Kabels zwischen Kathodenanschluss und der jeweiligen Verteilerdose (Kabellänge bis ca. 20 m) und Anschluss in der Dose mit beidseitiger Kabelbeschriftung.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Herstellen Kathodenanschlüsse</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00036" RNoPart="11">
+          <Qty>20.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Montieren Referenzelektroden</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:9pt;">Die Referenzelektroden gemäß DIN EN ISO 12696 sind seitlich neben der Bewehrung außerhalb des Stromflusses anzubringen, wobei der Kontakt mit der Bewehrung unbedingt zu vermeiden ist. Der Bewehrungsstahl ist so weit freizulegen, dass die Messelektroden möglichst nahe anliegen können. Der Abstand zum Überwachungssensor sollte nicht mehr als 1 cm betragen. Für die Montage soll möglichst wenig bestehender Beton abgetragen werden. Referenzelektroden sind nicht in den instand gesetzten Beton einzubauen. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Für das Einbetten der Überwachungselemente bzw. für das Verschließen der Öffnungen darf nur hydraulisch abbindender Mörtel mit möglichst ähnlichen Eigenschaften wie der Altbeton verwendet werden. Die Zuleitung zu der Verteilerdose ist zu isolieren. </span>
+               <span style="font-family:Arial;font-size:9pt;">Einschließlich Zuleitung bis zur Messdose.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Referenzelektroden müssen ausreichend widerstandsfähig und dauerhaft für die Installation und Auslagerung unter stark alkalischen Bedingungen sein. Dies gilt ebenfalls für die Kabel und Kabelverbindung. Die Dauerhaftigkeit für die Anwendung in Beton ist nachzuweisen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Positionierung der Referenzelektroden ist baubegleitend in Abstimmung mit dem planenden Ingenieurbüro festzulegen. An den Referenzelektroden ist eine Einbaukontrolle sowie eine Funktionsprüfung durchzuführen. Die Messungen sind zu protokollieren und im QM-Ordner abzuheften.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Diese Position umfasst die Anordnung von Referenzelektroden an der Oberseite der sanierungsbedürftigen Bauteilen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Montieren Referenzelektroden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00037" RNoPart="12">
+          <Qty>20.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Herstellen Messanschlüsse</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">An die Bewehrungsstäbe muss pro Referenzelektrode mindestens eine Kabelverbindung für den stromfreien Messanschluss mit Mindestquerschnitt 1 x 2,5 mm² durch Schweißen angebracht werden. Die Messanschlüsse für Referenzelektroden sind an dem Bewehrungsstab in einem Abstand von rd. 0,5 m von der Referenzelektrode anzubringen. Der Anschlusspunkt (Schweißverbindung) muss durch ionendichtes Epoxidharz elektrisch isoliert werden. Die Kabelverbindung muss mechanisch belastbar sein und einen ausreichenden elektrischen Kontakt gewährleisten. Nach Herstellen des Bewehrungsanschlusses ist die Betonoberfläche wieder mit einem hydraulisch abbindenden Mörtel zu reprofilieren. Der Mörtel muss den Anforderungen der DIN EN ISO 12696 genügen. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:9pt;">Einschließlich Mantelleitung bis zur Messdose, flexibel, einadrig 2,5 mm²; feindrahtig, blanke Kupferlitzen (min 7 Litzen); Aderisolierung und Außenmantel aus PVC nach IEC 60502 und DIN EN ISO 12696; Außendurchmesser mindestens 5 mm; Mantelfarbe grau.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">An den Messanschlüssen ist eine Einbaukontrolle in Form von elektrischen Widerstandsmessungen durchzuführen. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Diese Position umfasst die Herstellung von Messanschlüssen sowie pro Messanschluss das Anschlusskabel zur Verteilerdose inkl. Verlegung und Anschluss in der Dose mit beidseitiger Kabelbeschriftung. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Abrechnungseinheit: 1 Messanschluss</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Herstellen Messanschlüsse</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00038" RNoPart="13">
+          <Qty>50.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Herstellen metalldurchleitender Verbindung</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Herstellen einer örtlich fehlenden durchleitenden Verbindung der Bewehrung der zu schützenden Stahlbetonbauteile (z.B. durch Anschweißen) zur Erlangung eines Langzeitwiderstandes &#x3c; 1,0 Ohm.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">An die Bewehrungsstäbe muss dazu ein Kabel mit Mindestquerschnitt 1 x 2,5 mm² durch Schweißen angebracht werden. Der Anschlusspunkt (Schweißverbindung) muss durch ionendichtes Epoxidharz elektrisch isoliert werden. Die Kabelverbindung muss mechanisch belastbar sein und einen ausreichenden elektrischen Kontakt gewährleisten. Nach Herstellen des Bewehrungsanschlusses ist die Betonoberfläche wieder mit einem hydraulisch abbindenden Mörtel zu reprofilieren. Der Mörtel muss den Anforderungen der DIN EN ISO 12696 genügen. Lokales Freilegen der Bewehrung und das anschließende Verschließen der Öffnungsstelle beachten.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Erfordernis der durchleitenden Verbindung ergibt sich aus der Kontinuitätsmessung.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mantelleitung, flexibel, einadrig 2,5 mm²; feindrahtige, blanke Kupferlitzen (min 7 Litzen); Aderisolierung und Außenmantel aus PVC mach IEC 60502 und DIN EN ISO 12696; Außendurchmesser mindestens 5 mm.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Abrechnung erfolgt pro Stück hergestellter durchleitender Verbindung.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Herstellen metalldurchleitender Verbindung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00039" RNoPart="14">
+          <Qty>10.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Anschließen Einbauteile</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Herstellen der elektrisch leitenden Verbindung (z.B. über Schweißanschluss) zwischen Stahleinbauteilen (z.B. Gullys u.ä.) und der Kathode (Bewehrung).</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Abrechnung erfolgt pro Stück hergestellten Anschlusses.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Anschließen Einbauteile</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy RNoPart="5" ID="BFW00040">
+       <LblTx>
+        <span>Module Elektrotechnik</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Remark ID="BFW00041">
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">HINWEIS: LAGE SCHALTSCHRANK</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Der Schaltschrank soll im Heizungsraum angebracht werden.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Stromanschluss wird bauseits bereit gestellt.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>HINWEIS: LAGE SCHALTSCHRANK</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Item ID="BFW00042" RNoPart="1">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Schaltschrank KKS- Steuerung</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern und Montieren einer elektronischen, vollautomatischen Anlage samt Transformator(en) (230V AC / 24-48 V DC), Schaltschrank und aller erforderlichen Komponenten inklusive interner Verkabelung für eine zentrale Anordnung und die erforderliche Versorgung des KKS- und Monitoring-Systems sowie für die gesamten dezentralen Geräte gemäß den Anforderungen der DIN EN ISO 12696 und der Normen, auf die in DIN EN ISO 12696:2016, Kap. 6.9 verwiesen wird.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Der Schaltschrank muss Platz für Trafos, Switch-Einheiten, Netzanschluss, Leistungszähler, Absicherung, GSM- und ggf. LAN- Router sowie für alle zu einem dezentralen Steuerungssystem erforderlichen Komponenten bieten.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Der Schaltschrank muss einen Griff mit Schlüsselverriegelung, um die verbauten Komponenten vor Berührung, Witterung und unbefugtem Zugriff zu schützen. Die Kühlung der Schutzstromgeräte ist durch natürliche Luftströmung oder durch passive Öffnungen am Schaltschrank zu gewährleisten.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Der Schaltschrank muss mit einem dauerhaften Korrosionsschutz beschichtet sein. Schutzklasse mindestens IP54.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Zwei Schuko- Steckdosen für 230 V- Geräte sind einzubauen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Der Netzbetrieb muss durch eine optische Kontrollleuchte angezeigt werden und durch einen Hauptschalter aus- und einschaltbar sein. Eine Absicherung mit einem zweiphasigen 10 A-Sicherungsautomaten ist ebenso vorzusehen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Der Schaltschrank ist so auszulegen, dass weitere Kabel und Steckverbindungen, unabhängig vom KKS-Systems eingebaut werden können.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Eine 230 V- Zuleitung mit Absicherung 16 A wird bauseits zur Verfügung gestellt.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die gesamte Anlage muss mittels Fernabfrage z. B. über eine GSM- Datenverbindung oder gleichwertig überprüft und gewartet werden können. Der Zugang der Fernüberwachung ist mittels Passwort zu schützen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Schaltschrank KKS- Steuerung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00043" RNoPart="2">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">KKS-Controller</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern, Montieren und Verkabeln von Einheiten, die die Zentrale für die Erkennung, Ansteuerung und Datenerfassung aller Komponenten des Kathodischen Korrosionsschutzsystems bilden.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Einheit verfügt über alle erforderlichen Schnittstellen für die Aufschaltung der Verwendeten Module vor-Ort, als auch für die Steuerung, Überwachung aus der Ferne und Auswertung der aufgezeichneten Daten. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Einheit ermöglicht die Schaltung von potentialfreien Kontakten zur Signalgebung für Fremdsysteme und verfügt über einen wechselbaren Speicher.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Einschließlich Konfiguration der Anwender- Software, Bedienungsanleitung und Dokumentation.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Internetverbindung wird über einen separat anzubietenden GSM-Router erfolgen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>KKS-Controller</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00044" RNoPart="3">
+          <Qty>5.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">BIU/Bus-Isolationsmodul</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern, Montieren und Verkabeln eines BIU/Bus- Isolationsmoduls, das über einen extern angeschlossenen Transformator (230V AC / 24-48 V DC) die restlichen Komponenten des KKS-Systems über die Hybridleitung verbindet und die Steuerung und Datenübertragung zwischen den dezentralen Geräten ermöglicht.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die integrierte galvanisch trennende Isoliereinheit ermöglicht es</span>
+               <span style="font-family:calibri;font-size:10pt;">,</span>
+               <span style="font-family:Arial;font-size:10pt;"> Bauteile, die auf einem eigenen Ground-Potential liegen, störungsfrei ansteuern zu können. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Durch die auf der Platine applizierten Federklemmenkontaktbuchsen wird ein sicherer Kontakt für den Anschluss der Hybridleitung dauerhaft gewährleistet.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>BIU/Bus-Isolationsmodul</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00045" RNoPart="4">
+          <Qty>5.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Netzteil Bus Isolation Unit</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern, Montieren und Verkabeln eines geeignetes Netzteils für die Versorgung der Bus Isolation Unit.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Eingangsspannung: 100-240 V,  AC, 50/60 Hz</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Ausgangsspannung: 24 V, DC, 10 A,  240 Watt</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Netzteil Bus Isolation Unit</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00046" RNoPart="5">
+          <Qty>5.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Schutzstromgeräte LPC4</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern, Montieren und Verkabeln der Schutzstromgeräte LPC des KKS-Systems, die über die Steuer-, Aufzeichnungs- und Betriebssoftware eingestellte Schutzspannung oder -strom zwischen Anode und Bewehrung einspeisen. </span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Einspeisung kann strom- oder spannungsgeregelt erfolgen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">4-kanalige Ausführung.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Schutzstromgeräte LPC4</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00047" RNoPart="6">
+          <Qty>1.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Schutzstromgeräte LPC</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern, Montieren und Verkabeln der Schutzstromgeräte LPC des KKS-Systems, die über die Steuer-, Aufzeichnungs- und Betriebssoftware eingestellte Schutzspannung oder -strom zwischen Anode und Bewehrung einspeisen. </span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Einspeisung kann strom- oder spannungsgeregelt erfolgen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">1-kanalige Ausführung</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Schutzstromgeräte LPC</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00048" RNoPart="7">
+          <Qty>7.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Messmodul für Referenzelektrode PMU3</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern, Montieren und Verkabeln eines Messmoduls PMU3 mit drei integrierten voneinander unabhängig arbeitenden A/D-Wandlern, welche jeweils galvanisch einzeln getrennt sind, dient zum Anschluss von in den Beton eingebauten Referenzelektroden (Halbzellen) und ermöglicht die Messung und Aufzeichnung von Bewehrungspotentialen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">3-kanalige Ausführung.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Messmodul für Referenzelektrode PMU3</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00049" RNoPart="8">
+          <Qty>2.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Messmodul für Referenzelektrode PMU</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern, Montieren und Verkabeln eines Messmoduls PMU3 mit drei integrierten voneinander unabhängig arbeitenden A/D-Wandlern, welche jeweils galvanisch einzeln getrennt sind, dient zum Anschluss von in den Beton eingebauten Referenzelektroden (Halbzellen) und ermöglicht die Messung und Aufzeichnung von Bewehrungspotentialen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">1-kanalige Ausführung.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Messmodul für Referenzelektrode PMU</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00050" RNoPart="9">
+          <Qty>1.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Messmodul für Messprobe CMU</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern, Montieren und Vekabeln eines Messmoduls CMU, das zum Anschluss von in den Beton eingebauten Korrosionsproben (Makrozellelemente) dient und ermöglicht die Messung und Aufzeichnung von Strömen im nA-Bereich.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">inkl. Montage und Konfiguration der Anwender- Software, Bedienungsanleitung und Dokumentation.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Messmodul für Messprobe CMU</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00051" RNoPart="10">
+          <Qty>5.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Überprüfen der Zuleitungen</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Zuleitungen zwischen Schaltschrank und Verteilerdosen bzw. Verteielrdosen und der jeweiligen Schutzzonenanschlüsse sind auf Funktion, Durchgängigkeit und Richtigkeit zu überprüfen. Um das spätere verwechslungsfreie Anschließen an das KKS-Steuermodul (Steuerungseinheit) sicherzustellen, sind die Leitungen schutzzonenweise zu beschriften.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Im Fall einer Unstetigkeit sind vom AN die Leitungen entsprechend auszuwechseln.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mit dem Einheitspreis ist sämtlicher Aufwand zur Herstellung der fertigen Leistung inkl. Geräteeinsatz und Material abgegolten.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Vergütung je Schutzzone.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Überprüfen der Zuleitungen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00052" RNoPart="11">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Überprüfen der Zuleitungen</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern, Montieren, und Anschließen von Datenspeichermodulen einschließlich der benötigten Software, die den Forderungen der DIN EN ISO 12696 entspricht.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Folgende Daten müssen aufgezeichnet werden:</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Ruhepotential,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Ausgangsspannung,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Ausgangsstrom,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Einschaltpotential,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Ausschaltpotential,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Depolarisationsdaten,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Potentialmessung durch Sensormessung als IR-freies Potential,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Temperatur.</span>
+               <br/>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Der Datenspeicher muss so ausgelegt sein, dass über einen Zeitraum von mindestens zwölf Monaten bei stündlicher Datenerfassung sämtliche erfasste Messdaten gespeichert werden können.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Alle elektronischen Geräte und Messausrüstungen müssen in Übereinstimmung mit den entsprechenden Normen konstruiert und mit gültigen Kalibrierzertifikaten versehen sein.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die gesamte Anlage muss mittels Fernabfrage über DSL oder Telefonleitung überprüft und gewartet werden können. Die hierzu erforderliche Leitung wird bauseits zum Standort des Schaltschranks verlegt. Der Zugang der Fernüberwachung muss mit einem Passwort geschützt werden.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Datenaufzeichnungssystem</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00053" RNoPart="12">
+          <Qty>1.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">GSM- Modul</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern und Einbau eines GSM- DFÜ- Moduls einschließlich SIM- Karte für die Datenübertragungen im Rahmen des Fernwartungs- Zugriffs in den Steuerungsschrank. Die Stromversorgung erfolgt über die Stromversorgung des Schaltschranks bzw. über den Steuerungs- Computer.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Das GSM- Modul ist mit einer externen Antenne auszustatten, die z. B. in einem Lichtschacht der Tiefgarage installiert wird.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Länge Schaltschrank-Antenne: bis zu 25 m</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>GSM- Modul</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy RNoPart="6" ID="BFW00054">
+       <LblTx>
+        <span>Verkabelung</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Remark ID="BFW00055">
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">HINWEIS: VERKABELUNG</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:9pt;">Es wird darauf hingewiesen, dass alle Kabel, Dosen und Verbindungen staub- und spritzwassergeschützt sein müssen.</span>
+               <br/>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>HINWEIS: VERKABELUNG</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Item ID="BFW00056" RNoPart="1">
+          <Qty>13.000</Qty>
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Verteilerdosen für Schutzstrom</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern und Montieren von Verteilerdosen für die Stromzu- bzw. ableitung (Nebenverteilerdosen). An jeder Schutzzone sind Verteilerdosen mit verschraubbarem Deckel, die mindestens IP 55 ausgeführt sind, anzubringen.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Befestigung der Verteilerdosen ist mit Kunststoffteilen zu realisieren (Befestigungsschrauben sind in der Verteilerdose abzudecken).</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die ordnungsgemäße Verdrahtung der Verteilerdosen ist zu überprüfen.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Messungen sind zu protokollieren und in dem MT-Ordner abzuheften.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Verteilerdosen müssen nach der Installation frei zugänglich sein, d.h. sie dürfen nicht in die Deckenplatte integriert werden.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Verteilerdosen für Schutzstrom</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00057" RNoPart="2">
+          <Qty>600.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">BUS-Datenleitung (Hybridleitung)</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Liefern, Verlegen und Anschließen eines Hybridkabels, das die einzelnen Komponenten des KKS-Systems verbindet und sowohl für die Leitung des Schutzstromes / -spannung, als auch der Ansteuerung und Datenübertragung der einzelnen Komponenten sorgt, inklusiven Potentiallage der Bewehrung.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Aufbau Bus + 2 Adern zur Stromversorgung, Mantel PVC violett aus verzinnten Kupferlitzenleitern, </span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Temperaturbereich: -40 bis + 80°C, </span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Prüfspannung: 600 V, Nennspannung: 100 V, </span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Isolationswiderstand der Adern zur Datenübertragung mindestens 5 GΩ x km, Isolationswiderstand der Adern zur Stromversorgung mindestens 20 MΩ x km.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Adern für BUS- Signal mindestens 1 x 2 x 0,34mm², 7 Litzen, Adernfarbe weiß</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">und braun nach DIN 47100, Schirmung verzinntes Kupferdrahtgeflecht, De-</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">ckung 85 Prozent.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Adern für Stromversorgung 2 x 1,0 mm², Mehrdrähtiges Kupferkabel der Klasse</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">5 nach VDE 0295, Nenndurchmesser 2,0 mm, Nennspannung 250 V, Farbe</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">grün und gelb.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>BUS-Datenleitung (Hybridleitung)</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00058" RNoPart="3">
+          <Qty>350.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Verdrahtungskabel 4 mm² rot</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mantelleitung flexibel, einadrig 4 mm²; feindrahtige, blanke Kupferlitzen (mind. 7 Litzen); Aderisolierung und Außenmantel aus PVC nach IEC 60502 und DIN EN12696; Außendurchmesser mind. 5 mm; Mantelfarbe rot.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Verdrahtungskabel 4 mm² rot</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00059" RNoPart="4">
+          <Qty>550.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Verdrahtungskabel 4 mm² schwarz</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mantelleitung flexibel, einadrig 4 mm²; feindrahtige, blanke Kupferlitzen (mind. 7 Litzen); Aderisolierung und Außenmantel aus PVC nach IEC 60502 und DIN EN12696; Außendurchmesser mind. 5 mm; Mantelfarbe schwarz.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Verdrahtungskabel 4 mm² schwarz</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00060" RNoPart="5">
+          <Qty>450.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Verdrahtungskabel 2,5 mm² blau bzw gelb</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mantelleitung flexibel, einadrig 2,5 mm²; feindrahtige, blanke Kupferlitzen (mind. 7 Litzen); Aderisolierung und Außenmantel aus PVC nach IEC 60502 und DIN EN12696; Außendurchmesser mind. 5 mm; Mantelfarbe blau bzw. gelb</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Verdrahtungskabel 2,5 mm² blau bzw gelb</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00061" RNoPart="6">
+          <Qty>700.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Verdrahtungskabel 2,5 mm² grau</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mantelleitung flexibel, einadrig 2,5 mm²; feindrahtige, blanke Kupferlitzen (mind. 7 Litzen); Aderisolierung und Außenmantel aus PVC nach IEC 60502 und DIN EN12696; Außendurchmesser mind. 5 mm; Mantelfarbe grau.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Verdrahtungskabel 2,5 mm² grau</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00062" RNoPart="7">
+          <Qty>120.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Kabelschutzrohr Aluminium 25 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Elektroinstallationsrohr Aluminiumrohr S25W ALU ohne Gewindeenden nach EN 61386-1, für den mechanischen Schutz von Kabeln und Leitungen. Mit gratfreier Innenwand.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Klassifizierungscode: 44561 </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Korrosionsschutz: Aluminium, </span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Durchmesser aussen: 25 mm / M25</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Länge: 3000mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Materialstärke: 1,3mm</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">einschließlich aller erforderlichen Befestigungs- und Verbindungsmittel liefern und an Stahlbetondecken, -wänden und -stützen fachgerecht montieren.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kabelschutzrohr Aluminium 25 mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00063" RNoPart="8">
+          <RefRNo IDRef="BFW00062"/>
+          <Qty>120.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">[gem</span>
+               <span style="font-family:Arial;font-size:10pt;">äß Bezugsposition 08.06.0007]</span>
+              </p>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;"/>
+              <p style="font-family:Arial;font-size:10pt;text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Kabelschutzrohr Aluminium 32 mm</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">wie vorstehende Position, jedoch Durchmesser 32 mm</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Kabelschutzrohr Aluminium 32 mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy RNoPart="7" ID="BFW00064">
+       <LblTx>
+        <span>Inbetriebnahme</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="BFW00065" RNoPart="1">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Inbetriebnahme und Funktionskontrolle</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Diese Position umfasst die anfängliche Stromeinspeisung der Anfangseinstellung und die anfänglichen Funktionskontrollen nach DIN EN ISO 12696 Abs. 8.3 bis 8.5.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Vor der Inbetriebnahme sind sämtliche Einrichtungen und Komponenten des KKS-Systems sorgfältig zu prüfen. Diese anfängliche Funktionskontrolle muss gemäß DIN EN ISO 12696, Abs. 8.5 folgendes beinhalten:</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Messung der Austrittsspannung und -stromstärke aller Bereiche des kathodischen Schutzsystems,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Messung der Ausschaltpotentiale (IR-frei) mit allen dauerhaft installierten Referenzelektroden,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Messung des Potentialabfalls, während der Gleichrichter zum kathodischen Korrosionsschutzsystem ausgeschaltet bleibt,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Messung der Stahl-Beton-Potentiale unter Schutzstrom,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Kontrolle des Funkmodems sowie der Datenfernübertragungsfunktion</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Probepolarisation inkl. anschließender Depolarisationsmessung.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Falls die Auswertung der Funktionskontrolle zeigt, dass die Funktion einzelner Komponenten des KKS-Systems nicht gegeben ist, muss eine entsprechende Nacharbeitung erfolgen. Diese Nacharbeitung wird nicht zusätzlich vergütet.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Nach ein bis zwei Monaten der Anfangsspeisung des Systems ist die Funktionskontrolle gemäß DIN EN ISO 12696, Abs. 8,5 erneut durchzuführen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Ein Protokoll sowohl der Funktionskontrollen ist gemäß den Anforderungen der DIN EN ISO 12696 anzufertigen. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Inbetriebnahme und Funktionskontrolle</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00066" RNoPart="2">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Performance Kontrolle</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die im Rahmen der Inbetriebnahme und Funktionskontrolle erfassten Daten sind zu sichten und auszuwerten. Dabei müssen die Kriterien nach DIN EN ISO 12696, Abs. 8.6 oder solche Kriterien in Betracht gezogen werden, die den besonderen Anforderungen des Bauwerks, seiner Umgebung oder neuerer Sachkenntnisse entsprechen. Diese Kriterien sind jeweils mit dem planenden Ingenieurbüro abzustimmen.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Falls die Auswertung der Performance Kontrolle zeigt, dass die Schutzkriterien nicht eingehalten werden, müssen Stromanpassungen gemäß DIN EN ISO 12696, Abs. 8.7 vorgenommen werden und eine Wiederholung der Performance Kontrolle durchgeführt werden.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Ein Protokoll der Performance Kontrolle ist gemäß den Anforderungen der DIN EN ISO 12696 anzufertigen. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Performance Kontrolle</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00067" RNoPart="3">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Nachregelung</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Zusätzlich erforderlicher Ortstermin, um Funktionskontrolle und Performance Kontrolle nach entsprechender Nachregelung durchzuführen. Inkl. Protokoll.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Nachregelung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00068" RNoPart="4">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Systemaufzeichnung und Dokumentation</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Erstellen von Berichten über den Einbau und die Inbetriebnahme des KKS-Systems. </span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Diese Position beinhaltet alle erforderlichen Leistungen nach DIN EN ISO 12696 Abs. 9.1 und 9.2. Zusätzlich dazu ist eine Ausführungsdokumentation zu erstellen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Systemaufzeichnung und Dokumentation</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00069" RNoPart="5">
+          <LumpSumItem>Yes</LumpSumItem>
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Handbuch für Betrieb, Überwachung und Instandhaltung</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Handbuch für Betrieb, Überwachung und Instandhaltung des KKS-Systems erstellen. Dieses muss gemäß DIN EN 12696, Abs. 9.3 folgendes beinhalten:</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Detaillierte Systembeschreibung und Ist-Zustandszeichnungen,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Details der empfohlenen Routineinstandhaltung und Inspektionsintervalle sowie Verfahrensweisen,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Empfohlene Intervalle und Verfahrensweisen für zukünftige Funktionsprüfungen und Performance Kontrollen,</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Messformulare für jede empfohlene Instandsetzungsroutine. Die einzelnen Messprotokolle müssen übersichtlich und verständlich gestaltet werden.</span>
+               <br/>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Handbuch für Betrieb, Überwachung und Instandhaltung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy RNoPart="8" ID="BFW00070">
+       <LblTx>
+        <span>KKS- Regiearbeiten</span>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Remark ID="BFW00071">
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Verrechnungssätze für Löhne</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Verrechnungssätze für die nachstehenden Lohn- und</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Berufsgruppen sind unaufgegliedert anzubieten.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">In ihnen sind enthalten:</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">- Lohn- und Gehaltskosten,</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">- Lohn- und Gehaltsnebenkosten,</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">- Sozialkosten einschließlich Sozialkassenbeiträge,</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">- Gemeinkostenanteile,</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">- Gewinn.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Zuschläge zu den Verrechnungssätzen für vom Auftrag-</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">geber angeordnete oder zu vertretende Nacht-, Sonn-</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">tags-, Feiertags- und Mehrarbeit (Überstunden) sind</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">gesondert nachzuweisen; sie werden in Höhe der tarif-</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">lichen Vereinbarung vergütet.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Für Nacht-, Sonntags- und Feiertagsarbeit wird als</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Zuschlag nur der Beitrag zur gesetzlichen Unfallver-</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">sicherung vergütet. Für Mehrarbeit werden zusätzlich</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">die Sozialkosten vergütet.</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Beschäftigt der Bieter bei einer der nachstehenden</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Lohn-/Berufsgruppen keine Arbeitskräfte, hat er dies</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">anzugeben und statt dessen den Einsatz möglichst</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">gleichwertiger Arbeitskräfte anzubieten.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Verrechnungssätze</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Item ID="BFW00072" RNoPart="1">
+          <Qty>50.000</Qty>
+          <QU>h</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Regiearbeiten Elektriker</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Regiearbeiten wie vorstehend beschrieben, Elektriker.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Regiearbeiten Elektriker</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+         <Item ID="BFW00073" RNoPart="2">
+          <Qty>40.000</Qty>
+          <QU>h</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+               <span style="font-family:Arial;font-size:10pt;">Regiearbeiten Elektriker</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Regiearbeiten wie vorstehend beschrieben, jedoch KKS-Spezialist.</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Anforderungen an KKS-Spezialist:</span>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Mindestens fünf Jahre Berufserfahrung in der Detailprojektierung, Ausführung und Wartung von KKS-Systemen</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Mitarbeit an mindestens fünf Projekten vergleichbarer Schwierigkeit in den zuvor genannten Projektphasen (Detailprojektierung, Ausführung und Wartung)</span>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">  ·    </span>
+               <span style="font-family:Arial;font-size:10pt;">Zertifizierung Grad 3 nach DIN EN ISO 15257:2017</span>
+               <br/>
+               <br/>
+               <br/>
+               <span style="font-family:Arial;font-size:10pt;">Die Erfüllung dieser Anforderungen ist entsprechend nachzuweisen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="text-align:left;margin-top:0pt;margin-bottom:0pt;">
+                <span>Regiearbeiten KKS-Spezialist</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+   </BoQBody>
+  </BoQ>
+ </Award>
+</GAEB>

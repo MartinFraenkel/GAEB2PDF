@@ -1,0 +1,2408 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GXML Toolbox V3.3 R20200715;  http://www.gaeb-toolbox.de/  -->
+<GAEB xmlns="http://www.gaeb.de/GAEB_DA_XML/DA83/3.2" xmlns:MWM="MWM">
+ <GAEBInfo>
+  <Version>3.2</Version>
+  <VersDate>2013-10</VersDate>
+  <Date>2024-04-15</Date>
+  <Time>17:27:56</Time>
+  <ProgSystem>pds software/ GXML Toolbox V3.3 R20200715</ProgSystem>
+  <ProgName>Vorgang-Bearbeitung / MWM-Primo Import/Export für PDS 7.7.0 </ProgName>
+ </GAEBInfo>
+ <PrjInfo>
+  <NamePrj>1. - 3.UG inkl. Spindel</NamePrj>
+  <LblPrj>17601002016</LblPrj>
+  <Cur>EUR</Cur>
+  <CurLbl>Euro</CurLbl>
+  <BidCommPerm>No</BidCommPerm>
+ </PrjInfo>
+ <Award>
+  <DP>83</DP>
+  <AwardInfo>
+   <Cur>EUR</Cur>
+   <CurLbl>Euro</CurLbl>
+   <ContrNo/>
+  </AwardInfo>
+  <BoQ ID="LV">
+   <BoQInfo>
+    <Name>Leistungsverzeichnis</Name>
+    <LblBoQ>1. - 3.UG inkl. Spindel</LblBoQ>
+    <Date>2024-04-15</Date>
+    <OutlCompl>AllTxt</OutlCompl>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Ebenenstufe1</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Ebenenstufe2</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Item</Type>
+     <Length>3</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <Ctlg>
+     <CtlgID>DefaultCtlgID</CtlgID>
+     <CtlgType>miscellaneous</CtlgType>
+     <CtlgName>default</CtlgName>
+    </Ctlg>
+   </BoQInfo>
+   <BoQBody>
+    <BoQCtgy ID="ID40" RNoPart="02">
+     <LblTx>
+      <p>
+       <span>LOS 1 - Arbeiten im 1.Untergeschoss - Südblock</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="ID41" RNoPart="14">
+       <LblTx>
+        <p>
+         <span>Arbeiten auf Nachweis und Wartungsvertrag</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="ID1" RNoPart="040">
+          <Qty>70.000</Qty>
+          <QU>h</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Regiearbeiten KKS-Spezialist</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Regiearbeiten wie in oben beschrieben, jedoch KKS-Spezialist</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Anforderungen an KKS-Spezialist</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Mindestens fünf Jahre Berufserfahrung in der Detailprojektierung, Ausführung und Wartung von KKS-Systemen</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Mitarbeit an mindestens fünf Projekten vergleichbarer Größe in den zuvor genannten Projektphasen</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">(Detailprojektierung, Ausführung und Wartung)</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Erfüllung dieser Anforderungen ist entsprechend nachzuweisen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>KKS-Spezialist</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>02.14.040</MWM:OZ>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+       <MWM:OZ>02.14</MWM:OZ>
+      </BoQCtgy>
+     </BoQBody>
+     <MWM:OZ>02</MWM:OZ>
+    </BoQCtgy>
+    <BoQCtgy ID="ID42" RNoPart="09">
+     <LblTx>
+      <p>
+       <span>LOS 8 - Fachteil KKS-Schutzsystem Stützensockel 1.UG - 3.UG (Stabanoden)</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="ID43" RNoPart="01">
+       <LblTx>
+        <p>
+         <span>Vorbereitende Maßnahmen und baubegleitende KKS-Untersuchungen - Stützensockel</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="ID2" RNoPart="010">
+          <Qty>40.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Kontrollmessung zur elektrischen Kontinuität der Bewehrung innerhalb jeder einzelnen Stütze sowie zwischen unterschiedlichen Stützen untereinander. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der Gleichstrom-Widerstand zwischen zwei beliebigen am weitesten auseinanderliegenden Punkten innerhalb der jeweiligen Stütze muss weniger als 1,0 Ohm betragen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Elektrische Kontinuität ist ebenfalls zwischen den übereinanderliegenden Ebenen zu prüfen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Je Stütze ist die elektrische Kontinuität mindestens einmal zu prüfen. Sofern die Messungen mit einem Multimeter durchgeführt werden, ist je Messpunkt die</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Polarität am Multimeter ein mal zu wechseln. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Vergütung für die Erstellung der elektrisch leitenden</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Verbindung erfolgt in einer gesonderten Position.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">In diese Position einzukalkulieren sind der erforderlichen Stemmarbeiten zum Freilegen der Bewehrung [B/L/T = 10cm/10cm/5cm] sowie das fachgerechte Verschließen der Stemmstellen mit einem geeigneten, nachweislich dauerhaft leitfähigen Mörtel. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die vorhandene Bewehrung ist vor Beginn der Arbeiten zu orten und darf durch die Ausführung nicht beschädigt werden.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">abzuheften. Eine Kopie der Messprotokolle ist dem AG bzw. der Bauleitung direkt nach Abschluss der Messungen vorzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Das gesamte Abbruchmaterial ist in Containern zu lagern und zu entsorgen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bauteil: 		Stützen:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Altbetonklasse:	A4</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">1) Expositionsklassen:	1) Xall, XC3, WF</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		2) Xstat, </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		Besonderheit: Zulassung für den					Kathodischen Korrosionsschutz</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Angebotenes Produkt Reprofilierungsmörtel: </span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Abrechnungseinheit: 1 freigelegtes Bewehrungseisen zur Kontinuitätsprüfung inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Annahme: 40 Stück verteilte auf drei Untergeschosse und der Spindel</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Kontrolle der elektrischen Kontinuität (Stützen)</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.01.010</MWM:OZ>
+         </Item>
+         <Item ID="ID3" RNoPart="020">
+          <Provis>WithoutTotal</Provis>
+          <Qty>25.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Herstellen einer dauerhaft elektrisch leitenden Verbindung bei örtlich fehlenden elektrischer Kontinuität zwischen Teilen der Bewehrung der zu</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">schützenden Stahlbetonbauteile (z.B. durch Anschweißen). </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Ziel ist das Herstellen eines dauerhaft niedrigen Widerstandes &#x3c; 1,0 Ohm zwischen den betreffenden Bewehrungseisen. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">In diese Position einzukalkulieren sind der erforderlichen Stemm-/Schlitzarbeiten zum Freilegen der Bewehrung [B/L/T = 5cm/15cm/5cm] sowie das fachgerechte Verschließen der Stemmstellen mit einem geeigneten, nachweislich dauerhaft leitfähigen Mörtel. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die vorhandene Bewehrung ist vor Beginn der Arbeiten zu orten und darf durch die Ausführung nicht beschädigt werden. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Abrechnung erfolgt pro Stück hergestellter elektrisch leitender Verbindung.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Das gesamte Abbruchmaterial ist in Containern zu lagern und zu entsorgen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Angebotenes Produkt Reprofilierungsmörtel: </span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bauteil: 		Stützen:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Altbetonklasse:	A4</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">1) Expositionsklassen:	1) Xall, XC3, WF</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		2) Xstat, </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		Besonderheit: Zulassung für den					Kathodischen Korrosionsschutz</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Herstellen der elektrischen Kontinuität (Stützensockel)</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.01.020</MWM:OZ>
+         </Item>
+         <Item ID="ID4" RNoPart="030">
+          <Qty>210.000</Qty>
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Betonoberfläche der zu schützenden Stützensockel ist mittels eines geeineten Verfahrens (bspw. Spannungsmessung. Befestigung Schalung durch Bewerungsstab oder Dübel) und zusätzlich optisch ganzflächig zu prüfen und mit einer geeigneten Farbe zu markieren. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bauteil: Stützensockel</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Oberfläche: vertikal</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Untergrund: Bestandsbeton</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Ziel der Prüfung ist die Detektion und Beseitigung jeglicher metallischer Teile, die ohne und mit elektrischen Kontakt zur Betonstahlbewehrung innerhalb des Stromkreises liegen. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die detektierten metallischen Bestandteile (z.B. Bindedrähte) sind zu entfernen oder zu isolieren (s. nachfolgende Position). </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Prüfung auf metallische Bestandteile (Stützensockel)</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.01.030</MWM:OZ>
+         </Item>
+         <Item ID="ID5" RNoPart="040">
+          <Qty>20.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Kleineisenteile, z.B: Bindedraht oder Bewehrungsstab für Schalung etc, welche nicht verbunden sind, durch z.B. Stemmen, entfernen. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bauteil: Stützensockel</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Oberfläche: vertikal</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Untergrund: Bestandsbeton</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Stemmstellen sind fachgerecht mit einem nachweislich für den kathodischen Korrosionsschutz geeigneten Produkt zu reprofilieren. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Eignung des  Mörtels inkl. Haftbrücke zur Anwendung beim KKS gemäß DIN EN ISO 12696 und TR-Instandhaltung ist anhand von Prüfzeugnissen, Gutachten oder Referenzen nachzuweisen. Anwendung im konstruktiv tragenden Bereich.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die  Prüfzeugnisse sind dem Auftraggeber ohne Aufforderung vorzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Fläche &#x3c; 0,01 m², Tiefe bis 3 cm</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Angebotenes Produkt: </span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bauteil: 		Stützen:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Altbetonklasse:	A4</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">1) Expositionsklassen:	1) Xall, XC3, WF</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		2) Xstat, </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		Besonderheit: Zulassung für den					Kathodischen Korrosionsschutz</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Hinweis: Aufgrund des Einbaues von Stabanoden ist eine Isolierung der Kleineistenteile nicht zulässig.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Metallische Bestandteile entfernen und verschließen, bis 0,1 m²</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.01.040</MWM:OZ>
+         </Item>
+         <Item ID="ID6" RNoPart="050">
+          <Qty>5.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Herstellen und ggf. Prüfen der elektrischen Kontinuität vor und nachm Einbau</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">(z.B. mittels geschweißter Verbindung) zwischen Stahleinbauteilen (z.B. Fenster, Fugenprofile, Gullys, Geländer, etc.) und der zu schützenden Bewehrung. Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">In diese Position einzukalkulieren sind die erforderlichen Stemm- /Schlitzarbeiten zum Freilegen der Bewehrung {B/L/T = 10cm/15cm/5cm} sowie das fachgerechte Verschließen der Stemmstellen mit einem </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">geeigneten, nachweislich dauerhaft leitfähigen Mörtel.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Eignung des Mörtels inkl. Haftbrücke zur Anwendung beim KKS gemäß DIN EN ISO 12696 und TR-Instandhaltung ist anhand von Prüfzeugnissen, Gutachten oder Referenzen nachzuweisen. Anwendung im konstruktiv tragenden Bereich. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Prüfzeugnisse sind dem Auftraggeber ohne Aufforderung vorzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bauteil: 		Stützen:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Altbetonklasse:	A4</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">1) Expositionsklassen:	1) Xall, XC3, WF</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		2) Xstat, </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		Besonderheit: Zulassung für den					Kathodischen Korrosionsschutz</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die vorhandene Bewehrung ist vor Beginn der Arbeiten zu orten und darf durch die Ausführung nicht beschädigt werden. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Abrechnung erfolgt pro Stück hergestellter elektrisch leitender Verbindung.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Das gesamte Abbruchmaterial ist in Containern zu lagern und zu entsorgen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Angebotenes Produkt: </span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Metallische Einbauteile in den Kathodenkreis einbinden</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.01.050</MWM:OZ>
+         </Item>
+         <Item ID="ID7" RNoPart="060">
+          <Provis>WithoutTotal</Provis>
+          <Qty>1.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Herstellen eines Brandschotts mit Brandschutzmörtel. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Durch eine Kernlochbohrung d= 70 cm Kabelführung zum Schaltschrank herstellen. Wanddicke ca. 25 cm. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Diese Kernlochbohrung ist mit Brandschutzmörtel zu schotten. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Aufwand für Schalung etc. ist in dieser Position zu berücksichtigen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Angebotenes Produkt: </span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Herstellen eines Brandschotts mit Brandschutzmörtel</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.01.060</MWM:OZ>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+       <MWM:OZ>09.01</MWM:OZ>
+      </BoQCtgy>
+      <BoQCtgy ID="ID44" RNoPart="02">
+       <LblTx>
+        <p>
+         <span>Qualitätsmanagement</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Remark ID="ID8">
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Im Zuge der Sicherstellung eines hohen Ausführungsstandards während der Bauausführung ist ein Qualitätsmanagementplan (QM-Plan) zu erstellen und dem Bauherrn vor Beginn der Arbeiten vorzulegen. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Ein  geeigneter Standard für das Qualitätsmanagement ist die ISO 9001. Bei der Angebotserstellung ist insbesondere das Kap. 9 der DIN EN ISO 12696 zu beachten. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Alle Ausführungspläne inkl. der laufenden Revisionsdokumente mit eindeutiger chronologischer Zuordnung sowie Protokolle aller laufenden Messungen sind in einem QM-Ordner ständig auf der Baustelle vorzuhalten und auf Verlangen der Bauherrenschaft bzw. ihres Vertreters vorzuzeigen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Zum Qualitätsmanagementplan gehören insbesondere, jedoch nicht ausschließlich sämtliche Verfahrensbeschreibungen aller Teilleistungen inklusive der zu verwendenden Geräte und Abnahmekriterien.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Vorbemerkung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Item ID="ID9" RNoPart="010">
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Alle Komponenten des KKS Systems sowie ihr jeweiliger Einbauort müssen als Teil der Anlagendokumentation in Übersichts- und Positionierungsplänen (Minimum DIN-A3) grafisch dargestellt werden. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Jede Schutzzone ist, wie ausgeführt, in einem übersichtlichen Plan darzustellen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Positionierung der Anoden, der Sensoren sowie der Anoden- und Kathodenanschlüsse sind, soweit nicht in der Regelplanung festgelegt, in Abstimmung mit der KKS-Fachplanung eindeutig festzulegen, in Pläne einzuzeichnen und zu vermaßen. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Es müssen Verkabelungspläne erstellt werden, in denen für jede Schutzzone die Positionen der Verteilerkästen sowie den Verlauf der Kabel eindeutig verzeichnet ist. Es müssen Aufbau- und Verdrahtungspläne erstellt werden, welche detaillierte Angaben zu Leiterdimensionierung und -codierung umfassen. Die Farbkodierung ist nach der geltenden Fassung der DIN EN ISO 12696 vorzunehmen.</span>
+               <span style="Background:#FFFFFF;">Zusätzlich ist eine Übersichtsliste aller Verteiler- und Einspeisedosen mit detaillierten Angaben zu Art und Position, mit eindeutiger Zuordnung zu den in den Plänen verzeichneten Verteiler- und Einspeisedosen zu erstellen. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Ausführungspläne sind dem Bauherrn mindestens zwei Wochen vor Ausführungsbeginn zur Genehmigung vorzulegen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Bauausführungspläne</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.02.010</MWM:OZ>
+         </Item>
+         <Item ID="ID10" RNoPart="020">
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Herstellen einer Entwurfsplanung gemäss DIN EN 12696 Kap. 4.3. Entwurf für das Kathodische Korrosionsschutzsystem auf Grundlage der Auschreibungsunterlagen und der Ist-Zustands-Analyse.</span>
+               <span style="text-decoration:underline;Background:#FFFFFF;">Der Entwurf muß folgendes beinhalten:</span>
+               <span style="Background:#FFFFFF;">- Detaillierte Berechnungen (Spannungsabfallberechnung)</span>
+               <span style="Background:#FFFFFF;">- Detaillierte Zeichnungen für den Einbau</span>
+               <span style="Background:#FFFFFF;">- Detaillierte Materialfestlegung</span>
+               <span style="Background:#FFFFFF;">- Detaillierte Stahloberflächenberechnungen</span>
+               <span style="Background:#FFFFFF;">Die im Rahmen der Entwurfsplanung durchgeführten Berechnungen und erstellten Pläne sind dem Auftraggeber mindestens drei Wochen vor Beginn der Installation des KKS-Systems in einer nachvollziehbaren, prüffähigen Form zu übergeben zwecks Freigabe durch den AG und zur Überprüfung der Richtigkeit der Unterlagen vorliegen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Werksplanung des KKS- Systems</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.02.020</MWM:OZ>
+         </Item>
+         <Item ID="ID11" RNoPart="030">
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">In dieser Position werden sämtliche Messungen (mit Ausnahme der Messungen in den anderen Einzelpositionen gesonmdert aufgeführt sind), die vor, während und nach der KKS-Installationsarbeiten in ausreichender Anzahl durchgeführt werden müssen, erfasst.</span>
+               <span style="Background:#FFFFFF;">Hierzu zählen:</span>
+               <span style="Background:#FFFFFF;">1) Kontrolle der Referenzelektroden (Eingangskontrolle bei Lieferung, Kontrolle vor dem Einbau, max 2 Monate vor Einbau)</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">2) Kontrolle der elektrischen Kontunität (durchtleitende Bewehrung)</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">3) Kontrolle der Bewehrungsanschlüsse vor und nach dem Einbau</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">4) Kontrolle der Anodenanschlüsse vor und nach dem Einbau</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">5) Kontrolle der Referenzelektrode nach ca. 1 Woche Einbau</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">--&#x3e; Messung der Impedanz inkl. Phasenwinkel, Messung der Spannung und Messung des spezifischen Betonwiderstandes im Einbauort der Referenzelektrode</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">6) Kontrolle der Stabanode:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Messung der Betondeckung zwischen Oberfläche des Loches für die Stabanoder und der Bewehrung</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Kurschlussprüfung für zwischen jede Stabanode und Bewehrung durch Protokilierung der Impedanz jeder Stabanode und Polraisationmessung jeder Stabanode vor Montage der Primäranode</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Prüfung des Anschlusses der Primäranaode zwischen allen Stabanoden durch Wirderstandsmessung </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Erneute Kurzschlussprüfung zwischen Ringleitung und Bewehrungsanschlüsse durch Impedanz und Polarisationsmessung</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">7) Kontrolle der Verteilerdose</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">8) Verdrahtungsprüfung der Gleichtichter bzw. Schutzstromgeräte</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">9) Überprüfung aller Messleitungen, SChutzstromleitungen, Klemmen und Anschlüsse in/und zwischen SChaltschrank und Verteilerdosen</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">10) Probepolarisiation inkl. Depolarisationsmessung (vor der Inbetriebnahme,)</span>
+               <span style="Background:#FFFFFF;">11) Ggf. Nachkontrolle der o.g. Punkte</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Zusätzlich sind die Messungen mit einem Multimeter und einem mobilen Gleichrichter vor den Beschichtungsarbeiten durchzuführen und der Bauüberwachung zu übergeben.</span>
+               <span style="Background:#FFFFFF;">Eine weitere Vergütung für erforderliche Messungen bei</span>
+               <span style="Background:#FFFFFF;">KKS-Arbeiten nach DIN EN ISO 12696 ist nicht vorgesehen. Die Ergebnisse der Prüfungen und Messungen sind zu protokollieren und im QM-Ordner abzuheften.</span>
+               <span style="Background:#FFFFFF;">Eine Kopien aller Messprotokolle sind mindestens wöchentlich beim AG bzw. bei der Bauleitung vorzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Baubegleitende Messungen zur Sicherung der Ausführungsqualität</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.02.030</MWM:OZ>
+         </Item>
+         <Item ID="ID12" RNoPart="040">
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Herstellen eines QM-Handbuchs gemäß DIN EN 12696 Kap. 4.1 Qualitätsmanagementsystem für den Einbau, die Stromversorgung, die Inbetriebnahme, den Betrieb und die Dokumentation aller Teile des Kathodischen Korrosionsschutzsystems in 3-facher Ausfertigung.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Erstellen QM-Handbuch</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.02.040</MWM:OZ>
+         </Item>
+         <Item ID="ID13" RNoPart="050">
+          <Qty>3.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Fremdüberwachung hat über einen neutralen, anerkannten Fachplaner oder Institut zu erfolgen.</span>
+               <span style="text-decoration:underline;Background:#FFFFFF;">Entscheidend für die Fremdüberwachung sind:</span>
+               <span style="Background:#FFFFFF;">- Überprüfung der Detailplanung auf Basis der Grobplanung</span>
+               <span style="Background:#FFFFFF;">- Überprüfung der  Ausführungsplanung und Bestandsplanung</span>
+               <span style="Background:#FFFFFF;">- Besichtigungstermine während des KKS- Einbaus.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Für die KKS-Überwachung sind voraussichtlich bis zu 2 Termine erforderlich.</span>
+               <span style="Background:#FFFFFF;">Bei jedem Termin ist ein Protokoll zu verfassen. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Ein weiterer Termin vor Ort nach ca. 4 Wochen nach der Inbetriebnahme; Einladung erfolgt durch den Auftragnehmer.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Zusammenfassender Bericht über den Einbau und Betrieb des KKS- Systems.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die zuvor genannten Punkte sind zwingend umzusetzen und werden Bestandteil der Abnahme.</span>
+               <span style="Background:#FFFFFF;">Abrechnung erfolgt je Termin.</span>
+               <span style="Background:#FFFFFF;">vorgesehener Gutachter:</span>
+               <span style="Background:#FFFFFF;">inkl. Fahrkosten, Übernachtungskosten, Spesen, anfallender Kosten bei der Erstellung von Berichten.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Fremdüberwachung und gutachterliche Ausführung und Inbetriebnahme</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.02.050</MWM:OZ>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+       <MWM:OZ>09.02</MWM:OZ>
+      </BoQCtgy>
+      <BoQCtgy ID="ID45" RNoPart="03">
+       <LblTx>
+        <p>
+         <span>Installationsarbeiten Stabanoden - Stützensockel</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="ID14" RNoPart="010">
+          <Qty>3900.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Vor dem Bohren der Löcher für die Montage der Diskretanoden ist die Bewehrung mit einem geeigneten Bewehrungsortungsgerät gemäss Rili-SIB 2001, Teil 3, Abschnitt 3.2.2, im Bereich der vorgesehenen Bohrposition einzumessen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Messungen sind zu protokollieren und im MT/QM-Ordner abzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Verwendetes Gerät</span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport, Arbeitsgerüste und Leistungen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Bewehrungsortung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.03.010</MWM:OZ>
+         </Item>
+         <Item ID="ID15" RNoPart="020">
+          <Qty>2500.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bohrungen im 45 Grad Winkel im Stützensockel im Abstand vom Bestandsoberfläche 10 - 12 cm nach Bewehrungslage zur Montage von durAnode4 100 mm V</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bohrtiefe: 		150 mm</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Durchmesser: 	14 mm</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Betongüte:		größer C35/45</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bohrrichtung:	45 Grad Winkel im Stützensockel</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Zusätzlich ist ein Aufbohren des 14 mm Durchmesser auf 26 mm bis zu einer Tiefe von 4 cm einzukallkieren, sodass die Stabanode bündig mit der Oberfläche ist. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Bohrlöcher sind im Trockenbohrverfahren herzustellen. Die Bohrgeräte müssen über eine integrierte Bohrstaubabsaugung verfügen und mit einer Abschaltautomatik ausgestattet sein, die bei einem geringstem Eisenkontakt den Bohrvorgang sofort unterbricht. Die Geräte und der Arbeitsablauf sind so zu wählen, dass eine Beschädigung der Bewehrung auszuschließen ist. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der nach der DIN EN 12696 geforderte Mindestabstand (15 mm) zwischen Anode und Bewehrung muss eingehalten werden.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bei der Herstellung der Bohrlöcher sind zur Sicherstellung des Mindestabstandes ständig geeignete Geräte einzusetzen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Messungen sind zu protokollieren und im MT/QM-Ordner</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">abzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Angaben im Bieterangabenverzeichnis über:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bohrgerät:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Hersteller / Typ / Bohrungsdurchmesser</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Abschaltautomatik:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Hersteller / Typ</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bewehrungdeckungsmessgerät mit Bohrtiefensonde:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Hersteller/Typ</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Bohrlöcher müssen nach erfolgreicher Herstellung ausgesaugt, gebrüstet und erneut ausgesaugt werden. Der anfallende Bohrstaub wird Eigentum des AN uns ist ordnungsgemäß zu beseitigen. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Abgerechnet wird die Anzahl der hergestellten Bohrungen. Hergestellte Fehlbohrungen und das ordnungsgemäße Verschliessen dieser wird nicht gesondert vergütet, erforderliche Arbeitsgerüste hierfür sind zu berücksichtigen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Für das Verfüllen der Bohrlöcher, bei denen keine Diskretanode eingebaut werden, baldmöglichst mit einem zementgebundenen, schwindarmen, ggfs. kunstoffvergütteten Werktrockenmörtel, der frei von korrosionsfördernden Einflüssen ist, ohne Lufteinschlüsse und eben mit der Betonoberfläche abschließend verfüllen. Das Reinigen der Löcher sowie die für einen dauerhaften Verbund zwischen Füllmörtel und Bohrlochwandung ggf. erforderliche Vorbehandlung</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">der Bohrlöcher (Vornässen, etc.) ist einzurechnen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Bohrungen herstellen für durAnode4 100 mm (45 Grad Winkel in den Stützensockel)</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.03.020</MWM:OZ>
+         </Item>
+         <Item ID="ID16" RNoPart="030">
+          <Qty>1400.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bohrungen im 45 Grad Winkel im Stützensockel im Abstand vom Bestandsoberfläche 10 - 12 cm nach Bewehrungslage zur Montage von durAnode4 100 mm V</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bohrtiefe: 		200 mm</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Durchmesser: 	14 mm</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Betongüte:		größer C35/45</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bohrrichtung:	45 Grad Winkel im Stützensockel</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Zusätzlich ist ein Aufbohren des 14 mm Durchmesser auf 26 mm bis zu einer Tiefe von 4 cm einzukallkieren, sodass die Stabanode bündig mit der Oberfläche ist. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Bohrlöcher sind im Trockenbohrverfahren herzustellen. Die Bohrgeräte müssen über eine integrierte Bohrstaubabsaugung verfügen und mit einer Abschaltautomatik ausgestattet sein, die bei einem geringstem Eisenkontakt den Bohrvorgang sofort unterbricht. Die Geräte und der Arbeitsablauf sind so zu wählen, dass eine Beschädigung der Bewehrung auszuschließen ist. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der nach der DIN EN 12696 geforderte Mindestabstand (15 mm) zwischen Anode und Bewehrung muss eingehalten werden.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bei der Herstellung der Bohrlöcher sind zur Sicherstellung des Mindestabstandes ständig geeignete Geräte einzusetzen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Messungen sind zu protokollieren und im MT/QM-Ordner</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">abzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Angaben im Bieterangabenverzeichnis über:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bohrgerät:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Hersteller / Typ / Bohrungsdurchmesser</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Abschaltautomatik:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Hersteller / Typ</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bewehrungdeckungsmessgerät mit Bohrtiefensonde:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Hersteller/Typ</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Bohrlöcher müssen nach erfolgreicher Herstellung ausgesaugt, gebrüstet und erneut ausgesaugt werden. Der anfallende Bohrstaub wird Eigentum des AN uns ist ordnungsgemäß zu beseitigen. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Abgerechnet wird die Anzahl der hergestellten Bohrungen. Hergestellte Fehlbohrungen und das ordnungsgemäße Verschliessen dieser wird nicht gesondert vergütet, erforderliche Arbeitsgerüste hierfür sind zu berücksichtigen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Für das Verfüllen der Bohrlöcher, bei denen keine Diskretanode eingebaut werden, baldmöglichst mit einem zementgebundenen, schwindarmen, ggfs. kunstoffvergütteten Werktrockenmörtel, der frei von korrosionsfördernden Einflüssen ist, ohne Lufteinschlüsse und eben mit der Betonoberfläche abschließend verfüllen. Das Reinigen der Löcher sowie die für einen dauerhaften Verbund zwischen Füllmörtel und Bohrlochwandung ggf. erforderliche Vorbehandlung</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">der Bohrlöcher (Vornässen, etc.) ist einzurechnen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Bohrungen herstellen für durAnode4 150 mm (45 Grad Winkel in den Stützensockel)</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.03.030</MWM:OZ>
+         </Item>
+         <Item ID="ID17" RNoPart="040">
+          <Qty>2500.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Liefern und Montieren der Diskretanoden. Die Anoden besitzten folgende Eigenschaften:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">aktive Länge:	100 mm | 510 Ohm</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Durchmesser:	10 mm</span>
+              </p>
+              <p>
+               <span style="Background:#FFFFFF;">Hersteller: 		</span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Diskretanoden werden in die vorab hergestellten Löcher montiert und eingebettet.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Bohrlöcher sind vor dem Einbettmörtel der Diskretanoden von Bohrstaub zu befreien und mit Wasser vorzunässen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der Einbettungsmörtel muss kompatibel sein mit der Stabanode und den Forderungen der DIN EN ISO 12696 entsprechen. Der Einbettungsmörtel, bspw. Masterprotect 815, besteht aus hydraulisch abbindenden Zementsorten und</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Zuschlagstoffen. Werden Zusatzmittel verwendet, ist das Produkt und die Dosierung anzugeben und der Nachweis zu erbringen, dass die elektrolytische Leitfähigkeit und die Pufferkapazität (Alkalität) des Einbettmörtels in ausreichendem Maße gegeben ist. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der elektrische Widerstand der Einbettmasse muss 50 bis 200 % des bestehenden Betons betragen und innerhalb 5.000 bis 15. 000 ohm x cm liegen. Der Zementmörtel darf keine latent hydraulischen Zusatzstoff enthalten. Der Zementmörtel hat frosttausalzbeständig sein und soll ein geringes Schwindverhalten aufweisen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Verarbeitung des Mörtels muss strikt gemäß Herstelleranweisung erfolgen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der Einbau erfolgt im 45 Grad Winkel in den hergestellten Löcher in den Stützensockel.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Verfüllmenge ist zu überprüfen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Messungen sind zu protokollieren und im MT/QM-Ordner abzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Angebotenes Material:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Anoden: </span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Einbettungsmörtel: </span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport, Arbeitsgerüste und Leistungen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Montage durAnode4 100 mm V</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.03.040</MWM:OZ>
+         </Item>
+         <Item ID="ID18" RNoPart="050">
+          <Qty>1400.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Liefern und Montieren der Diskretanoden. Die Anoden besitzten folgende Eigenschaften:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">aktive Länge:	100 mm | 510 Ohm</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Durchmesser:	10 mm</span>
+              </p>
+              <p>
+               <span style="Background:#FFFFFF;">Hersteller: 		</span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Diskretanoden werden in die vorab hergestellten Löcher montiert und eingebettet.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Bohrlöcher sind vor dem Einbettmörtel der Diskretanoden von Bohrstaub zu befreien und mit Wasser vorzunässen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der Einbettungsmörtel muss kompatibel sein mit der Stabanode und den Forderungen der DIN EN ISO 12696 entsprechen. Der Einbettungsmörtel, bspw. Masterprotect 815, besteht aus hydraulisch abbindenden Zementsorten und</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Zuschlagstoffen. Werden Zusatzmittel verwendet, ist das Produkt und die Dosierung anzugeben und der Nachweis zu erbringen, dass die elektrolytische Leitfähigkeit und die Pufferkapazität (Alkalität) des Einbettmörtels in ausreichendem Maße gegeben ist. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der elektrische Widerstand der Einbettmasse muss 50 bis 200 % des bestehenden Betons betragen und innerhalb 5.000 bis 15. 000 ohm x cm liegen. Der Zementmörtel darf keine latent hydraulischen Zusatzstoff enthalten. Der Zementmörtel hat frosttausalzbeständig sein und soll ein geringes Schwindverhalten aufweisen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Verarbeitung des Mörtels muss strikt gemäß Herstelleranweisung erfolgen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der Einbau erfolgt im 45 Grad Winkel in den hergestellten Löcher in den Stützensockel.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Verfüllmenge ist zu überprüfen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Messungen sind zu protokollieren und im MT/QM-Ordner abzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Angebotenes Material:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Anoden: </span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Einbettungsmörtel: </span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport, Arbeitsgerüste und Leistungen</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Montage durAnode4 150 mm V</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.03.050</MWM:OZ>
+         </Item>
+         <Item ID="ID19" RNoPart="060">
+          <Qty>480.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Liefern der Primäranode an den Stützensockel in Schlitz in bestehender Stahlbetonoberfläche.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der Titandraht (Durchmesser:1,2 mm) als Primäranode wird an den Diskretanoden mit einer Titanmutter befestigt. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Zuleitungen von der Kabeldose zum Anodenanschluss müssen doppeltisoliert sein (alkalischer PH-Wert).</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Um eine gleichmäßige Spannungsverteilung innerhalb einer Schutzzone zu gewährleisten, darf der maximale Spannungsabfall innerhalb einer Diskretanodenreihe oder -kette und innerhalb mehrere Diskretanodenreihen 10 % nicht überschreiten.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Eine Spannungsabfallberechnung ist vorzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Diese Position beinhaltet die Gesamtlänge der Primäranodenkabel zwischen Diskretanoden und dem Anodenanschluss.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Angebotenes Produkt</span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport, Arbeitsgerüste und Leistungen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Liefern und Montieren der Primäranode (Stabanode)</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.03.060</MWM:OZ>
+         </Item>
+         <Item ID="ID20" RNoPart="070">
+          <Qty>30.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Kathodenanschlüsse am Stützensockel herstellen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">An den Bewehrungsstäben müssen mindestens zwei Kabelverbindungen pro Schutzzone, Mindestquerschnitt 1 x 4 mm², durch Schweißen angebracht werden. Der Anschlusspunkt (Schweißverbindung) muss durch ionendichtes Epoxidharz elektrisch isoliert werden. Die Kabelverbindung muss mechanisch belastbar sein und einen ausreichend elektrischen Kontakt gewährleisten (dauerhaft &#x3c; 1,0 Ohm).</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Nach Herstellung des Bewehrungsanschlusses ist die Betonoberfläche mit einem hydraulisch abbindenden Mörtel entsprechend der Anforderungen der DIN EN ISO 12696 Abs. 5.10 sowie der TR-Instandhaltung, zu reprofilieren. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Eignung des Mörtels inkl. Haftbrücke zur Anwendung beim KKS gemäß DIN EN ISO 12696 und TR-Instandhaltung ist anhand von Prüfzeugnissen, Gutachten oder Referenzen nachzuweisen. Anwendung im konstruktiv tragenden B reich. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Prüfzeugnisse sind dem Auftraggeber ohne Aufforderung vorzulegen. Es ist</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">zu beachten, dass für die Anodeneinbettung dasselbe Material wie zur Reprofilierung der Betonoberfläche (Schadstellenmörtel) zu verwenden ist.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bauteil: 		Stützen:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Altbetonklasse:	A4</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">1) Expositionsklassen:	1) Xall, XC3, WF</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		2) Xstat, </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		Besonderheit: Zulassung für den					Kathodischen Korrosionsschutz</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Mantelleitung, flexibel, einadrig 4 mm², feindrathige, blanke Kupferlitzen (min. 7 Litzen), Aderisolierung und Außenmantel PVC nach IEC 60502 und DIN EN 12696, Außendurchmesser mindestens 5mm, Mantelfarbe schwarz.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">An den Kathodenanschlüssen ist eine Einbaukontrolle in Form von elektrischen Widerstandsmessungen durchzuführen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Messungen sind zu protokollieren und im MT/OM Ordner abzulegen-</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Position beinhaltet zusätzlich:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Orten der Bewehrung</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Bewehrung freilegen</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Kathodenanschluss montieren</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Liefern und Verlegen des Kabels zwischen Kathodenanschluss und 		  Kabelkanal / Leerohr max. 15 m</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Anschluss mit beidseitiger Beschriftung</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Ausführungsqualität der Kathodenanschlüsse ist in Form von elektrischen Gleichstrom-Widerstandsmessungen nachzuweisen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. Eine Kopie der Messprotokolle ist dem AG bzw. der Bauleitung direkt nach Abschluss der Messungen vorzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Diese Position beinhaltet außerdem erforderliche  Stemmarbeiten {B/L/T = 10cm/15cm/5cm} zum freilegen des Anschlusspunktes, das fachgerechte Verschließen der Stemmstelle mit einem nachweislich dauerhaftleitfähigen Mörtel. Das Verschließen der Stemmstellen erfolgt vor dem Verlegen der Anoden. Eine erneute ggf. partielle Untergrundvorbereitung der reprofilierten Stellen ist einzukalkulieren.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Angebotenes Produkt: </span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport, Arbeitsgerüste und Leistungen.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Kathodenanschlüsse herstellen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.03.070</MWM:OZ>
+         </Item>
+         <Item ID="ID21" RNoPart="080">
+          <Qty>486.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Herstellen der Anodenanschlüsse an den Stützensockel gemäß DIN EN 12696.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">An die Primäranoden einer Schutzzone werden je Primäranode, sofern in der Regelplanung anders festgelegt, mindestens einer Kabelverbindung mit Mi ndestquerschnitt 1 x 2,5 mm², z.B durch Kerben und Schrumpfen angebracht.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der Anschlusspunkt muss vor Feuchtigkeit geschützt werden (z.B. Epoxidharz-Spachtel). Die Kabelverbindung muss mechanisch belastbar sein. Die Verbindung muss einen ausreichenden elektrisch leitenden Kontakt (&#x3c; 0,1 Ohm) dauerhaft gewährleistet. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Qualitätskontrolle erfolgt an allen hergestellten Verbindungsstellen durch elektrische Gleichstrom-Widerstandsmessung (DC).</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. Eine Kopie der Messprotokolle ist dem AG bzw. der Bauleitung direkt nach Abschluss der Messungen vorzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Das Liefern und Verlegen der Kabel zwischen Anodenanschluss und nächstgelegener Kabeldose sind einzukalkulieren mit max. Kabellänge 15 m. Die Kabel müssen doppelisoliert sein (Ph-Wert).</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Anodenanschlüsse herstellen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.03.080</MWM:OZ>
+         </Item>
+         <Item ID="ID22" RNoPart="090">
+          <Qty>480.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Schlitze am Stützensockel herstellen für die Primäranode entlang des Sockel (kompletter Umfang)</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Für die Verlegung der Primäranaode sind am Stützensockel in Hlöhe der Stabanoden in bewertem Beton bis zum vertikalen Schlitz für das Hochführen der Verkabelung in geeigneten Verfahren herzustellen:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Primäranode (Titandraht Durchmesser 1.2mm) muss entsprechend geeignet fixiert werden. Das Verschließen der Schlitze ist in die Pos. miteinzurechnen (Mörteln, ggf. Spachteln)</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Eignung des Repriflierungmörtels oder Feinspachtelung inkl. Haftbrücke zur Anwendung beim KKS gemäß DIN EN ISO 12696 und TR-Instandhaltung ist anhand von Prüfzeugnissen, Gutachten oder Referenzen nachzuweisen. Anwendung im konstruktiv tragenden Bereich. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Prüfzeugnisse sind dem Auftraggeber ohne Aufforderung vorzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bauteil: 		Stützen:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Altbetonklasse:	A4</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">1) Expositionsklassen:	1) Xall, XC3, WF</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		2) Xstat, </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		Besonderheit: Zulassung für den					Kathodischen Korrosionsschutz</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Abmessungen [Breite/Tiefe]: 5 / 8 mm</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Schlitze herstellen für Primäranode/ Titandraht 1.2mm</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.03.090</MWM:OZ>
+         </Item>
+         <Item ID="ID23" RNoPart="100">
+          <Qty>130.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Schlitze an Stützensockel herstellen für Verkabelung der KKS-Sensoren und Anschlüsse bis Oberkante Abdichtungssystem (H = 50 cm oberhalb Bodenbeschichtungsfläche) an den Stützen</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Für die Verlegung der Anschlusskabel der Referenzelektroden, Kathodenanschlüsse und stromlosen Anschlüsse im Bereich der Stützensockel im 1.UG + 2.UG und 3.UG in bewehrtem Beton Schlitze zum -hochführen der Veerkabelung oberhalb der Abdichtunsschicht und Einführen die Kabelkanäle in geeignetem Verfahren herstellen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Anschlusskabel mit Ummantelung aus XLPE/ PVC mit einem max. Außendurchmesser von 7mm müssen im Schlitz entsprechend fixiert werden.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Das Verschließen der Schlitze ist in die Pos. miteinzurechnen (Mörteln, ggf. Spachteln)</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Eignung des Repriflierungmörtels oder Feinspachtelung inkl. Haftbrücke zur Anwendung beim KKS gemäß DIN EN ISO 12696 und TR-Instandhaltung ist anhand von Prüfzeugnissen, Gutachten oder Referenzen nachzuweisen. Anwendung im konstruktiv tragenden Bereich. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Prüfzeugnisse sind dem Auftraggeber ohne Aufforderung vorzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bauteil: 		Stützen:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Altbetonklasse:	A4</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">1) Expositionsklassen:	1) Xall, XC3, WF</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		2) Xstat, </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		Besonderheit: Zulassung für den					Kathodischen Korrosionsschutz</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Abmessungen (Breite/ Tiefe): 60/ 15 mm</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Höhe:	&#x3c; 55 cm oberhalb Bodenbeschichtungsfläche</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Schlitze herstellen für die Verkabelung der KKS-Sensoren und Anschlüsse (vertikale Schlitze , Hochführen der Verkablung im Sockelbereich)</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.03.100</MWM:OZ>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+       <MWM:OZ>09.03</MWM:OZ>
+      </BoQCtgy>
+      <BoQCtgy ID="ID46" RNoPart="04">
+       <LblTx>
+        <p>
+         <span>Elektroinstallation: Sensoren und Elektronik</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="ID24" RNoPart="010">
+          <Qty>180.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bohrungen für Elektroverkabelung fachgerecht herstellen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bohrungen herstellen bis 30 mm Durchmesser an bewehrtem Beton in Bodenfläche, Deckenuntersicht, mit einer Bohrtiefe von max. 300 mm für die Durchführung der KKS-Elektroverkablung zum Medienkanal.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Fehlbohrungen sind einzukalkulieren  und werden nicht gesondert vergütet. Die Fehlbohrungen sind wieder fachgerecht zu verschließen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inklusive Geräte, Material, Arbeitsgerüste, Transport und Bauschuttentsorgung.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Bohrungen für Elektroverkabelung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.04.010</MWM:OZ>
+         </Item>
+         <Item ID="ID25" RNoPart="020">
+          <Qty>1.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Die Schaltschränke für die dezentralen KKS- Stationen müssen den Mindestanforderungen der DIN EN 12696 entsprechen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Lieferung und Montage der Schaltschränke inkl. interner Verkabelung und aller erforderlicher Komponenten für die Versorgung des KKS- und Monitoring- Systems. Die Stationen sind so zu bestücken, dass sie für das Anschließen der jeweils genannten Schutzzonen eingerichtet sind. Inkl. Anschluss der Schutzzonen an die Station.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Monitoring-Controller: für Controller, Modem, Netztransformator, etc.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Generelle Mindestanforderungen:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Dreiteiliges Wandgehäuse, bestehend aus:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Wandelement mit geschlossener Flanschplatte oben und unten, optional austauschbar gegen Varianten zur Kabeleinführung (Zubehör), Bohrungen zur Wandbefestigung, eine Montageplatte, Schwenkteil mit zwei Stück 482,6mm (19&#x22;) Profilschienen vorn montiert, mit umlaufender 25mm Profillochung in Front- und Rückrahmen, Tür mit Mini-Komfortgriff und Verschlusseinsätze, mit Sicherheitsschließung 3524E.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Schutzart: 			IP 55 nach EN 60 529</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Belastbarkeit Schwenkteil: 	60kg</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Material Gehäuse: 		Stahlblech 1,5mm,</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Montageplatte: 		Stahlblech 2,5mm,</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Montageplatte:		verzinkt</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Abmessungen (B x H x T): 	entsprechend gewähltem Produktsystem 				für 4 Schutzzonen</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Schaltschrankbeleuchtung mit Leuchtstoffröhre 18 W, 1 Schukosteckdose 10 A und Türkontaktschalter; Lieferung und Montage einschl. Montagematerial.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Inkl. Leistungsschutzschalter, Fehlerstrom-Leistungsschutzschalter, Befestigungswinkeln, um den Schaltschrank an der Decke zu befestigen, Befestigungsmittel Edelstahlschrauben.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Die folgenden Positionen der Einbaumodule/-teile für den Schaltschrank beinhalten Lieferung, einschließlich Montage- und Verdrahtungsmaterial, Bus- und Verbindungskabel, Kabelkanäle, Befestigungssysteme und Klemmen; Montage und Einbau mit betriebsfertiger Verdrahtung und Beschriftung im Schaltschrank.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Stromanschluss wird bauseits zu Verfügung gestellt.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">inkl. Schaltplan, Bedienungsanleitung und Dokumentation.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Schaltschränke / Dezentrale KKS- Stationen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.04.020</MWM:OZ>
+         </Item>
+         <Item ID="ID26" RNoPart="030">
+          <Qty>1.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die gesamte KKS-Anlage muss mittels Fernabfrage überprüft und gewartet werden können. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Hierzu kann die KKS Steuereinheit mittels eines LTE Routers mit Außenantenne mit einer eigenen Anbindung an das Internet ausgerüstet </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">werden. Sofern der Router hierzu außerhalb des Gleichrichterschrankes in Antennennähe platziert werden muss, ist dieser in einem eigenen Klemmkasten (IP65, verschließbar, belüftet) mit Netzteil zu montieren. Die Kosten hierfür sind in diese Position einzukalkulieren.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Für die Spannungsversorgung ist vom Auftragnehmer eine Zuleitung vom Gleichrichterschrank zum Router zu führen. Ebenso ist eine Ethernetverbindung vom Controller zum LTE Router zu legen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die laufenden Kosten für die Telefonkarte und den Dienstleister sind in die Position Wartungsvertrag für Betrieb und Instandhaltung einzukalkulieren.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der Zugang der Fernüberwachung ist mittels Passwort zu schützen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Außenantenne ist so mechanisch zu sichern, dass sie gespannt am Bauwerk anliegt.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Arbeitsleistung inkl. Außenantenne, Router mit Netzteil, Ethernetverbindung, Klemmkasten für Router sowie alle zur Installation erforderlichen Hilfsstoffe</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">und Materialien.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Es sind eine Leistungslänge von bis zu rd. 50 m ist einzukalkulieren</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Datenverbindung erfolgt über einen Dienstleister.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Mobilfunk Anschluss herstellen</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.04.030</MWM:OZ>
+         </Item>
+         <Item ID="ID27" RNoPart="040">
+          <Qty>36.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Liefern und Montieren von Messknoten inkl. Verteilerdosen für die Referenzelektroden und Messanschlüsse inklusive Klemmen und Anbauverschraubungen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Sämtliche Verteilerdosen sind mit verschraubbaren Deckeln, mindestens der Schutzart IP 65 nach DIN EN 60529 (DIN VDE 04071), anzubringen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Sofern ein BUS-System für die Überwachung angeboten wird, sind die erforderlichen A/D-Wandler zur Erfassung der analogen Signale vom Messpunkt und der Weitergabe als digitales Signal zur Überwachungseinheit, sowie</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">deren fachgerechte Verdrahtung ebenfalls in diese Position einzukalkulieren. Es ist je Referenzelektrode ein A/D-Wandler möglichst nahe am Entstehungsort der analogen Signale vorzusehen. Ziel ist es die Länge der analogen Messleitungen (Messanschluss- und Referenzelektrodenkabel) kurz zu halten und die</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">analogen Signale möglichst nahe an ihrem Entstehungsort über A/D-Wandler aufzunehmen und als digitales Signal an das Datenerfassungssystem zu übermitteln.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Lage der Verteilerdosen für die Messanschlüsse ist während der Installationsarbeiten von der ausführendenFirma zu ermitteln und in Absprache mit der örtlichen Bauüberwachung und der KKS-Fachplanung festzulegen. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Positionen der Verteilerdosen sind in die laufenden Ausführungspläne einzuzeichnen. Die Verteilerdosen müssen nach der Installation frei zugänglich sein, d.h.sie dürfen nicht in die Decke integriert werden. Die ordnungsgemäße Verdrahtung der Verteilerdosen ist zu überprüfen. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Angebotenes Produkt Messknoten bzw. A/D-Wandler: </span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;"> &#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Messmodul inkl. Verteilerdose für Referenzelektrode</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.04.040</MWM:OZ>
+         </Item>
+         <Item ID="ID28" RNoPart="050">
+          <Qty>36.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Liefern und montieren von Referenzelektroden und Messanschlüssen gemäß den Anforderungen der DIN EN ISO 12696 für dauerhaften Einbau in Beton.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Als Ankopplungsmörtel für den elektrolytischen Kontakt zwischen Referenzelektrode und Beton muss ein KKS-geprüfter Vergussmörtel verwendet werden.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Eignung des Ankopplungsmörtel inkl. Haftbrücke zur Anwendung beim KKS gemäß DIN EN ISO 12696 und TR-Instandhaltung ist anhand von Prüfzeugnissen, Gutachten oder Referenzen nachzuweisen. Anwendung im konstruktiv tragenden Bereich. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Prüfzeugnisse sind dem Auftraggeber ohne Aufforderung vorzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Bauteil: 		Stützen:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Altbetonklasse:	A4</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">1) Expositionsklassen:	1) Xall, XC3, WF</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		2) Xstat, </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">		Besonderheit: Zulassung für den					Kathodischen Korrosionsschutz</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Je Referenzelektrode ist ein stromloser Messanschluss in der Nähe der Referenzelektrode (möglichst am selben Bewehrungsstab), jedoch nicht näher als 50 cm von der Referenzelektrode entfernt einzubauen. Die Referenzelektroden dürfen nicht in reprofilierte Bereiche eingebaut werden. Der Einbau soll so erfolgen, dass die chemische Umgebung des Bewehrungsstahls an der zu messenden Stelle nicht gestört oder verändert wird.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Während des Einbaus der Referenzelektroden ist ein eindeutiger Positionierungsplan für die Referenzelektroden zu erstellen, anhand dessen dritte, </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">ohne besondere Anlagenkenntnisse in der Lage sind, den Einbauort der Referenzelektroden zentimetergenau zu erkennen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Anschlusskabel für Referenzelektroden und Messanschlüsse sind in einem bis zur Verteilerdose zu führen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">An jeder Referenzelektroden ist eine Einbaukontrolle durchzuführen (Messen des Stahl/Beton-Potentials sowie der Impedanz (Merkblatt B12) und Phasenwinkel zwischen Referenzelektrode und Betonstahlbewehrung). </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Eine Kopie der Ergebnisse ist nach Abschluss der Messungen dem AG bzw. der Bauleitung zu übergeben.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Angebotenes Produkt Referenzelektrode: </span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p>
+               <span style="Background:#FFFFFF;">Angebotenes Produkt Reprofilierungsmörtel: </span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der Einbau der Referenzelektrode muss gemäß dem Merkblatt B12 durchgeführt und dokumentiert werden.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Referenzelektroden und Messanschlüsse</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.04.050</MWM:OZ>
+         </Item>
+         <Item ID="ID29" RNoPart="060">
+          <Qty>245.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Liefern und Montieren von vollautomatischen,elektronisch regelbaren Schutzstromeinspeisungen einschließlich Verteilerdosen, Klemmen und </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Anbauverschraubungen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Sämtliche Verteilerdosen sind mit verschraubbaren Deckeln, mindestens der Schutzart IP 65 nach DIN EN 60529 (DIN VDE 04071), anzubringen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Nachweis des KKS-Systems, dass das gesamte System, d. h. jede Stütze über die Fernwartung gemessen und geregelt werden können (Strom und Spannung).</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Lage der Verteilerdosen ist während der Installationsarbeiten</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">von der ausführenden Firma zu ermitteln und in Abstimmung mit der örtlichen Bauüberwachung und der KKS-Fachplanung festzulegen. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Positionen der Verteilerdosen sind in die laufenden Ausführungspläne </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">einzuzeichnen. Die Verteilerdosen müssen nach der Installation frei zugänglich sein, d.h. sie dürfen nicht in die Decke integriert werden. Die</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">ordnungsgemäße Verdrahtung der Verteilerdosen ist zu überprüfen. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Einspeisedosen sind von außen ersichtlich und eindeutig zu beschriften.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Sämtliche Schutzstromgeräte, die zur Stromversorgung der Schutzzonen dienen, müssen folgende Eigenschaften aufweisen:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Die Schutzstromgeräte müssen den Gesamtschutzstrombedarf der jeweiligen Schutzzone abdecken können (vgl. Regelplanung und KKS-Pläne). </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Eine Kontrolle und Regulierung der Spannungen bzw. Ströme in Stufen muss möglich sein</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Die maximale Gleichspannung darf 50 V nicht überschreiten</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Die Einstellungen müssen begrenzbar sein und als Konstantwerte betrieben werden können.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Die Depolarisationsmessungen erfordert ein automatisches Ein- und Ausschalten des Schutzstroms. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Die Schutzstromgeräte müssen für den Dauerbetrieb bemessen werden.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die in der Regelplanung dargestellten Mindestanforderungen an die Schutzstromgeräte bzw. Gleichrichter sind, ebenso wie die Anforderungen welche aus der Anwendung der DIN EN ISO 12696 resultieren, zu berücksichtigen. Diese Position enthält die Verdrahtungsprüfung der Schutzstromgeräte. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. Eine Kopie der Ergebnisse ist dem AG bzw. der Bauleitung direkt nach Fertigstellung der Messungen vorzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Angebotenes Produkt regelbare Schutzstromeinspeisung inkl. Verteilerdose</span>
+              </p>
+              <p>
+               <span style="Background:#FFFFFF;"> &#x27;</span>
+               <span>&#x27;........................................&#x27;</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Schutzstromeinspeisung inkl. Verteilerdose</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.04.060</MWM:OZ>
+         </Item>
+         <Item ID="ID30" RNoPart="070">
+          <Qty>900.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Liefern und Montieren von einwandigen Schutzrohren (M 32) nach EN 61386 (nicht flexibel, inkl. Befestigungselemente), für die einzelnen Zuleitungen. Die Verlegung der Schutzrohre erfolgt auf der Betonoberfläche (Stützen,</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Wände, Decken). </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Querschnitte der Schutzrohre müssen auf die Zuleitungskabel abgestimmt sein.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der Abstand der Befestigungsschellen des Schutzrohres soll bei vertikaler und horizontaler Verlegung 0,5 m nicht überschreiten. Es sind die einschlägigen Richtlinien und Vorschriften einzuhalten. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Führung der Schutzrohre ist im Rahmen der Detailplanung</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">festzulegen. Die Schutzrohre sollen an aufgehenden Bauteilen sowie an der Decke zur Gleichrichtereinheit verlegt werden. Die Positionierung der Schutzrohre ist so zu wählen, dass diese nicht durch anfahrende Fahrzeuge beschädigt werden können.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die im Bereich der aufgehenden Bauteile verlegten Schutzrohre sind mit einer nichtrostenden Metallhalbschale zu schützen. Das Liefern und Montieren der Halbschale ist in diese Position einzurechnen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Leerverrohrung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.04.070</MWM:OZ>
+         </Item>
+         <Item ID="ID31" RNoPart="080">
+          <Qty>500.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Kabelkanäle an aufsteigenden Bauteilen. Kabelkanäle für die einzelnen Zuleitungen in geeigneten Querschnitten einschl. aller Befestigungsmittel. Die einschlägigen Richtlinien und Vorschriften der Elektrotechnik sind einzuhalten.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">bis B/H 60 x 40 mm</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Kabelkanäle</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.04.080</MWM:OZ>
+         </Item>
+         <Item ID="ID32" RNoPart="090">
+          <Qty>300.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">PVC-Steuerleitungen für die feste Verlegung im Feuchtraum entsprechend den gültigen Regeln und Vorschriften der Elektrotechnik, z.B. YSLY-OZ 3x1.5mm²</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">(Mindestquerschnitt).</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Diese Position umfasst das Verlängern und Anschließen von der Referenzeletrodenanschluss bis zum Messmodul.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Steuerleitung 3 x 1,5 mm²</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.04.090</MWM:OZ>
+         </Item>
+         <Item ID="ID33" RNoPart="100">
+          <Qty>530.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Mantelleitung, flexibel, 3 x 6 mm², blanke Kupferlitzen; Aderisolierung aus PVC mit Kennzeichnung durch Zahlenaufdruck; Außenmantel aus PVC.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Liefern und Montieren jeweils als eine Kabellänge vom Schaltschrank über den Kabelkanal oder das Kunststoff-Panzerrohr bis zu der Kabeldose für die Schutzstromeinführung, als Einspeisung für das Modul.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Verlegen und Anschließen, mit Beschriftung gemäß KKS-Layoutzeichnung an beiden Kabelenden.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Steuerleitung 3 x 6 mm²</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.04.100</MWM:OZ>
+         </Item>
+         <Item ID="ID34" RNoPart="110">
+          <Qty>530.000</Qty>
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Datenleitungskabel liefern, Verlegen und Anschließen der Kommunikationsdatenleitungskabel zwischen den einzelnen Mess-Modulen bzw. Schutzstromeinspeisungsmodule bis zum Controller am Schaltschrank.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Verlegung und Anschlüsse sind auf Funktion und Richtigkeit zu überprüfen. Die Leitungen müssen eindeutig und dauerhaft beschriftet werden.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">W 1x2x0,64+3x1 (oder gleichwertig)</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Angebotenes Produkt: ......................................</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Beschriftung gemäß KKS-Layoutzeichnung an beiden Kabelenden.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>BUS-Datenleitung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.04.110</MWM:OZ>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+       <MWM:OZ>09.04</MWM:OZ>
+      </BoQCtgy>
+      <BoQCtgy ID="ID47" RNoPart="05">
+       <LblTx>
+        <p>
+         <span>Inbetriebnahme, Wartung und Anlagendokumentation</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Remark ID="ID35">
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Sämtliche Arbeiten zur Inbetriebnahme sowie zur Funktionskontrolle und ggf. zur Regelung der Anlage müssen durch Fachpersonal durchgeführt werden, welches nachweislich über ausreichend Erfahrung auf dem Gebiet des kathodischen Korrosionsschutzes verfügt und einen entsprechend hohen Qualifikationsgrad vorweisen kann.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Solches Personal muss mindestens nach Grad 3 gemäß DIN EN 15257 (oder nachweislich gleichwertig) zertifiziert sein.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Vorbemerkung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+         </Remark>
+         <Item ID="ID36" RNoPart="010">
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Diese Position umfasst die anfängliche Stromeinspeisung der Anfangseinstellung und die anfänglichen Funktionskontrollen nach DIN EN 12696 Abs. 8.3 bis 8.5.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Vor der Inbetriebnahme sind sämtliche Einrichtungen und Komponenten des KKS-Systems sorgfältig zu prüfen. Diese anfängliche Funktionskontrolle muss gemäß DIN EN ISO 12696 Abs. 8.5 folgendes beinhalten:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Messung der Austrittsspannung und -stromstärke aller Bereiche des kathodischen Schutzsystems,</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Messung der Ausschaltpotentiale (IR-frei) mit allen dauerhaft installierten Referenzelektroden,</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Messung des Potentialabfalls, während der Gleichrichter zum kathodischen Korrosionsschutzsystem ausgeschaltet bleibt,</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Messung der Stahl-Potentiale unter Schutzstrom,</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Kontrolle des Funkmodems sowie der Datenfernübertragungsfunktion</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">- Probepolarisation inkl. anschließender Depolarisationsmessung.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Falls die Auswertung der Funktionskontrolle zeigt, dass die Funktion einzelner Komponenten des KKS-Systems nicht gegeben ist, muss eine entsprechende</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Nachbearbeitung erfolgen. Diese Nachbearbeitung wird nicht zusätzlich vergütet. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Der AN trägt in diesem Fall alle zusätzlich anfallenden Kosten für erneute</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Ortstermine von Gutachtern bzw. Bauherrenvertretern.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Spätestens 6 Wochen nach der Anfangsspeisung des Systems ist die Funktionskontrolle gemäß DIN EN ISO 12696 Abs. 8,5 erneut durchzuführen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Ein Protokoll sowohl der Funktionskontrollen ist gemäß den Anforderungen der DIN EN ISO 12696 Abs. 8.3 bis 8.5 anzufertigen. Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="text-decoration:underline;Background:#FFFFFF;">Wartung:</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Weiterhin sind die Kosten für das erste Jahr der Wartung der Anlage in die Position einzukalkulieren. Die restlichen 4 Jahre werden in einer gesonderte Position vergütet.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Es ist zu berücksichtigen und einzukalkulieren, dass während der jährlichen Begehung und Überprüfung der Anlage an jeder Anodeneinspeisung Strom- und</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Spannungsmessungen durchzuführen sind, um die einwandfreie Funktionsfähigkeit der Unterzonen der einzelnen Schutzzonen zu zeigen. Die Intervalle der</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Funktionsprüfungen und der Leistungskontrolle sind nach den Vorgaben der DIN EN ISO 12696 Abs. 10.1. zu wählen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Im ersten Jahr nach der Inbetriebnahme sind Funktionsprüfungen und die Leistungskontrolle mindestens jeden Monat durchzuführen. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die durchgeführten Kontrollen sind durch Protokolle und Berichte gemäß Abschnitt 10 der DIN EN ISO 12696 zu dokumentieren. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Eine Kopie dieser Protokolle ist jeweils dem Auftraggeber zu übergeben.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Nach Ablauf des Wartungsvertrages ist die Software zur Datenaufzeichnung sowie zur Steuerung des KKS-Systems kostenlos an den Bauherrn zu übergeben</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Inbetriebnahme, Funktionskontrolle und Abnahmezeitraum inkl. erstes Wartungsvertragsjahr</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.05.010</MWM:OZ>
+         </Item>
+         <Item ID="ID37" RNoPart="020">
+          <Qty>1.000</Qty>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Diese Position umfasst das Erstellen eines Berichtes über den Einbau und die Inbetriebnahme des KKS-Systems.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">In diesen Bericht werden die Daten des QM-Ordners integriert. Weiterhin ist eine komplette Dokumentation der Anlage zu erstellen, welche mindestens sämtliche Ausführungspläne, eine detaillierte Beschreibung der Anlage sowie aller Anlagenteile und sämtlicher Produktdatenblätter sowie Ergebnisse aller laufenden Messungen zur Inbetriebnahme und zum Betrieb der Anlage enthält. Die in Kap. 9 der DIN EN ISO 12696 geforderten Angaben müssen im Bericht bzw. der Anlagendokumentation enthalten sein.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die Systemaufzeichnung und die Dokumentation ist in dreifacher Ausfertigung sowohl in Papierform als auch in digitaler Form auf geeigneten Datenträgern dem Bauherrn zu übergeben,</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Ein weiterer Satz der Ausführungs-, Verdrahtungs- und Verkabelungspläne sowie der Positionierungspläne der Referenzelektroden ist permanent im Überwachungsschrank in einer geeigneten Schutzhülle vorzuhalten.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Systemaufzeichnung und Dokumentation</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.05.020</MWM:OZ>
+         </Item>
+         <Item ID="ID38" RNoPart="030">
+          <Qty>1.000</Qty>
+          <QU>st</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;text-align:justify;">
+               <span style="Background:#FFFFFF;">Ein Handbuch für Betrieb, Überwachung und Instandhaltung des KKS- Systems muss gemäß DIN EN 12696 Kap. 9.3 Handbuch für Betrieb und Instandshaltung erstellt werden.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Handbuch für Betrieb, Instandhaltung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.05.030</MWM:OZ>
+         </Item>
+         <Item ID="ID39" RNoPart="040">
+          <Provis>WithoutTotal</Provis>
+          <Qty>4.000</Qty>
+          <QU>Jr</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Wartungsvertrag mit dem Bauherrn bezüglich Instandhaltung und Wartung der KKS-Anlage über die Dauer von 4 Jahren (Gewährleistungszeitraum) ab</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Zeitpunkt der Abnahme gemäß DIN EN ISO 12696 Abs. 10.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Nach erfolgreicher Inbetriebnahme und Abnahme der Anlage sind die in DIN EN ISO 12696 Abs. 10 geforderten Funktionsüberprüfungen und -überwachungen sowie die Leistungskontrolle über die Dauer von 5 Jahren</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">eigenverantwortlich durchzuführen. Diese Position beinhaltet die nach DIN EN ISO 12696 Abschnitt 10.1, 10.2 und 10.3 erforderlichen Leistungen. Bei</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Angebotsabgabe sind sämtliche Intervalle und Verfahrensweisen für Betrieb und Instandhaltung sowie für erforderliche Prüfungen vom Bieter darzulegen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Es ist zu berücksichtigen und einzukalkulieren, dass während der jährlichen Begehung und Überprüfung der Anlage an jeder Anodeneinspeisung Strom- und</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Spannungsmessungen durchzuführen sind, um die einwandfreie Funktionsfähigkeit der Unterzonen der einzelnen Schutzzonen zu zeigen. Die Intervalle der</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Funktionsprüfungen und der Leistungskontrolle sind nach den Vorgaben der DIN EN ISO 12696 Abs. 10.1. zu wählen.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Im ersten Jahr nach der Inbetriebnahme sind Funktionsprüfungen und die Leistungskontrolle mindestens jeden Monat durchzuführen. In den Folgejahren können die Abstände unter Voraussetzung zufriedenstellender Ergebnisse auf max. 6 Monate verlängert werden. </span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Die durchgeführten Kontrollen sind durch Protokolle und Berichte gemäß Abschnitt 10 der DIN EN ISO 12696 zu dokumentieren. Eine Kopie dieser Protokolle ist jeweils dem Auftraggeber zu übergeben.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Nach Ablauf des Wartungsvertrages ist die Software zur Datenaufzeichnung sowie zur Steuerung des KKS-Systems kostenlos an den Bauherrn zu übergeben. Sollten elektrische Bauteile in den ersten beiden Jahren nach Beginn der G währleistung ausfallen, sind diese von der ausführenden Firma kostenfrei zu ersetzen. Die ausführende Firma hat eine verbindliche Preisliste für elektrische Einheiten zu erstellen, die ab dem dritten Jahr nach Abnahme gültig ist.</span>
+              </p>
+              <p style="font-family:Times New Roman;font-size:14.0pt;"/>
+              <p style="font-family:Times New Roman;font-size:14.0pt;">
+               <span style="Background:#FFFFFF;">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <span>Wartungsvertrag für Betrieb und Instandhaltung</span>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <MWM:OZ>09.05.040</MWM:OZ>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+       <MWM:OZ>09.05</MWM:OZ>
+      </BoQCtgy>
+     </BoQBody>
+     <MWM:OZ>09</MWM:OZ>
+    </BoQCtgy>
+   </BoQBody>
+  </BoQ>
+ </Award>
+</GAEB>

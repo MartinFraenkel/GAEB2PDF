@@ -1,0 +1,3229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- GXML Toolbox V3.3 R20230503;  http://www.gaeb-toolbox.de/  -->
+<GAEB xmlns="http://www.gaeb.de/GAEB_DA_XML/200407" xmlns:NEMETSCHEK="NEMETSCHEK">
+ <GAEBInfo>
+  <Version>3.1</Version>
+  <VersDate>2009-12</VersDate>
+  <Date>2024-03-04</Date>
+  <Time>11:11:56</Time>
+  <ProgSystem>NEVARIS/ GXML Toolbox V3.3 R20230503</ProgSystem>
+  <ProgName>NEVARIS 23.2.0</ProgName>
+  <Certific>Available</Certific>
+ </GAEBInfo>
+ <PrjInfo>
+  <NamePrj>2023-032</NamePrj>
+  <LblPrj>Biberach, Kaufland, KKS Probeflächen</LblPrj>
+  <Cur>EUR</Cur>
+  <CurLbl>EUR</CurLbl>
+  <UPFracDig>2</UPFracDig>
+ </PrjInfo>
+ <Award>
+  <DP>81</DP>
+  <AwardInfo>
+   <Cat>NegCont</Cat>
+   <Cur>EUR</Cur>
+   <CurLbl>EUR</CurLbl>
+   <OpenDate>2024-02-20</OpenDate>
+   <OpenTime>14:21:58</OpenTime>
+   <CnstStart>2023-09-22</CnstStart>
+   <CnstEnd>2023-10-22</CnstEnd>
+  </AwardInfo>
+  <OWN>
+   <Address>
+    <Name1>Protector KKS GmbH</Name1>
+    <Name2/>
+    <Name3/>
+    <Name4/>
+    <Street>Robert-Bosch-Strasse 18</Street>
+    <PCode>71563</PCode>
+    <City>Affalterbach</City>
+    <Country>Deutschland</Country>
+   </Address>
+  </OWN>
+  <BoQ ID="_ae1aa595-ec53-4635-9c7c-02ba91fc3298">
+   <BoQInfo>
+    <Name>2024-008-a</Name>
+    <LblBoQ>KKS LV Zuarbeit</LblBoQ>
+    <OutlCompl>AllTxt</OutlCompl>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Titel</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>BoQLevel</Type>
+     <LblBoQBkdn>Untertitel</LblBoQBkdn>
+     <Length>2</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Item</Type>
+     <Length>4</Length>
+     <Num>Yes</Num>
+    </BoQBkdn>
+    <BoQBkdn>
+     <Type>Index</Type>
+     <Length>1</Length>
+     <Num>No</Num>
+    </BoQBkdn>
+    <NoUPComps>0</NoUPComps>
+    <Totals>
+     <Total>0.00</Total>
+     <VAT>19.00</VAT>
+    </Totals>
+   </BoQInfo>
+   <BoQBody>
+    <BoQCtgy ID="_0fd369e7-8758-4886-a106-f8c99cb67b95" RNoPart="1">
+     <LblTx>
+      <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+       <span>Kathodischer Korrosionsschutz allgemein</span>
+      </p>
+     </LblTx>
+     <BoQBody>
+      <BoQCtgy ID="_d5920e74-ed17-4e7d-911a-bbd9cc5d44f4" RNoPart="1">
+       <LblTx>
+        <p>
+         <span>KKS Planungen, Prüfungen und vorbereitende Messungen</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="_33e7a7b7-5ae4-40e0-aac6-41b3e27046a6" RNoPart="1">
+          <LumpSumItem>Yes</LumpSumItem>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Pauschale beinhaltet die Fachplanung, einschl. sämtlicher Berechnungen zur Dimensionierung des gesamten KKS-Systems im Detail.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die gesamte Leistungsbeschreibung basiert auf einer Regelausführung für Kathodischen Korrosionsschutz gemäß Vorbemerkungen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Für die Schutzzonen ist dafür zu sorgen, dass der Strom über die gesamte Fläche einer Schutzzone gleichmäßig verteilt ist. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Designschutzstromdichte, für die Gleichförmigkeit gegeben sein soll, beträgt 10 mA/m².  </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Auslegung der Komponenten (Anoden, Gleichrichter) soll jedoch dergestalt sein, dass eine Schutzstromdichte von mindestens 15 mA/m² Bewehrungsoberfläche möglich ist. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Eine Strombedarfsberechnung ist nachzuweisen. Es ist von insgesamt 5 Schutzzonen auszugehen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Positionierung der Anoden sowie der Anoden- und Kathodenanschlüsse ist klar festzulegen. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Lage der  Sensoren wird gemeinsam mit dem BÜ auf Grundlage der Berechnungen sowie der Potentialfeldmessungen im Vorfeld der Installation abgestimmt.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Der Spannungsabfall innerhalb einer Schutzzone ist in Anlehnung an DIN EN ISO 12696 auf 10% der Nennstromdichte zu begrenzen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Ein entsprechender Nachweis ist im Rahmen der Werkstattplanung zu erbringen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Erstellung der Fachplanung erfolgt durch einen KKS-Fachplaner mit Zertifizierung nach DIN EN ISO 15257.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Fachplanung enthält:</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Bemessung des KKS Systems </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Festlegung und Berechnung der Schutzzonen</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Zeichnungen für den Einbau der Anodensysteme und der Installationen</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Materialfestlegung</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Verfahrensangaben und Spezifikationen</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Systemlayout</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Das gesamte Layout jeder Schutzzone ist in einem übersichtlichen Plan darzustellen. Die Elektroverkabelungspläne müssen für jede Schutzzone die Positionen der Anschlussdosen sowie den Verlauf der Kabel zeigen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Es wird ausdrücklich darauf hingewiesen, dass die Pläne aufgrund der Form und der Übersichtlichkeit halber mittels CAD (nicht mittels Handzeichnung) zu erstellen sind.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Farbkodierung ist nach DIN EN ISO 12696 vorzunehmen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Fachplanung ist dem planenden Ingenieurbüro mindestens drei Wochen vor Beginn der Installation des KKS-Systems in einer nachvollziehbaren, prüffähigen Form zu übergeben. Die Detailplanung wird durch den Planer auf Richtigkeit und Vollständigkeit überprüft. Fehlende und falsche Angaben müssen für den AG kostenfrei und umgehend ergänzt bzw. abgeändert werden. Daraus entstehende  Zeitverzögerungen gehen nicht zu Lasten des AG. Das Fortschreiben der Planung mit Anpassungen an geänderte Festlegungen und Varianten ist einzurechnen.</span>
+              </p>
+              <p/>
+              <p/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+              <ComplCaption>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Name des Fachplaners:</span>
+              </ComplCaption>
+              <ComplBody>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail/>
+             </TextComplement>
+             <Text>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">KKS-Werkplanung und Systemlayout</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01010001</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_3e30a290-9ea4-415b-90cc-ae90092e3148" RNoPart="2">
+          <LumpSumItem>Yes</LumpSumItem>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">In dieser Position werden sämtliche Messungen (mit Ausnahme der Messungen, die in den Positionen des Titels &#x22;Prüfungen und vorbereitende Messungen&#x22; gesondert aufgeführt sind) erfasst, die vor, während und nach der KKS-Installationsarbeiten in ausreichender Anzahl durchgeführt werden müssen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Hierzu  zählen insbesondere:</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Kontrolle der Anodenanschlüsse</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Kontrolle der Verteilerdosen</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Verdrahtungsprüfung der Gleichrichter</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Permanente Kurzschlussmessungen bei der Anodenmontage und -einbettung</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Kontinuitätsmessung der Anode</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Durchleitende Verbindung aller Stabanoden einer Schutzzone</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Einbaukontrolle der Referenzelektroden</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Kurzschlusspolarisationsmessungen während der Anodeneinbettung und nach Fertigstellung des Anodensystems</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Überprüfung aller Messleitungen, Schutzstromleitungen, Klemmen und Anschlüsse in/und zwischen Schaltschrank und Verteilerdosen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Eine weitere Vergütung für erforderliche Messungen bei KKS-Arbeiten nach DIN EN ISO 12696 ist nicht vorgesehen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.  </span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">KKS-vorbereitende und begleitende Messungen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01010002</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_3e30c43d-26a8-49b6-a903-50270b2ea972" RNoPart="3">
+          <LumpSumItem>Yes</LumpSumItem>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Gemäß RiLi-SIB 2001 des DAfStb ist die bautechnische Eignung und Dauerhaftigkeit des Anodensystems durch eine Zustimmung im Einzelfall bzw. eine vorhabenbezogene Bauartgenehmigung nachzuweisen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Dies erfolgt durch Vorlage von technischen Unterlagen bei der Obersten Baubehörde in Baden Württemberg. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">In diese Position sind sämtliche Kosten für den Genehmigungsprozess, sowie Kosten für die Genehmigung selbst einzurechnen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die gutachterliche Stellungnahme zur Erlangung einer Z.i.E. wird bauseits erbracht und dem AN zur Verfügung gestellt.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Zustimmung im Einzelfall</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01010003</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_9948dd02-3f8b-438e-8714-975dd17b4c62" RNoPart="4">
+          <LumpSumItem>Yes</LumpSumItem>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Gutachterliche Stellungnahme zur Erlangung der ZiE.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Gutachterliche Stellungnahme</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01010004</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_3fa134b2-6d12-4c56-989f-7951695400af" RNoPart="5">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Innerhalb jeder geplanten Schutzzonen ist die durchleitende elektrische Verbindung der Bewehrung nachzuweisen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Dies geschieht durch Messung des elektrischen Widerstands und der Potentialdifferenz zwischen 2 Messpunkten.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Alle im Zuge der Instandsetzung freigelegten Bewehrungseisen sind zu prüfen, dazu zählen auch hergestellte Kathoden- und Messanschlüsse an der Bewehrung.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Prüfung soll alle kritischen Punkte jeder Schutzzone abdecken. Dazu zählen Messungen an einzelnen Wänden, maximal entfernten Punkten, sowie über Bauteilfugen hinweg.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">In diese Position sind die Protokollierung aller planmäßigen Messpunkte einzurechnen. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Sollten weitere Messpunkte im Zuge der Fachplanung festgelegt werden, werden diese auf Grundlage dieser Position dokumentiert. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die notwendigen Arbeiten werden separat in einer Position zum Freilegen und Verschließen der Messpunkte abgerechnet.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. </span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Abrechnung der Leistung nach Anzahl der Schutzzonen.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Kontrolle der elektrischen Kontinuität der Bewehrung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01010005</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_372e3c89-425b-4380-bbf4-f8600a4326ab" RNoPart="6">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zusätzliche Messpunkte für die Kontrolle der elektrischen Kontinuität, die nicht im Zuge der Instandsetzung freigelegt werden, sind über diese Position zu kalkulieren.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Position beinhaltet alle Leistungen zum Freilegen und Kontaktieren der Bewehrung und zur Wiederherstellung der Betonoberfläche durch dafür vorgesehene Produkte. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Das Abbruchmaterial ist in Containern zu lagern und zu entsorgen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Freilegen und Verschließen zusätzliche Messpunkte der Bewehrung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01010006</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_0deed418-005f-4ef8-a37e-bc06a816b46e" RNoPart="7">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Herstellen einer durchleitenden Verbindung an als nicht durchleitend verbunden definierter Bewehrungseisen. Das ggf. notwendige Freilegen und Verschließen der Kontaktstelle ist nicht enthalten.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Verbindung erfolgt durch Herstellen einer dauerhaften Kabel- oder Schweißverbindung zwischen dem anzuschließenden Bewehrungseisen und einem sicher mit der restlichen Bewehrung verbundenen Stelle.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. </span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Herstellen einer durchleitenden Verbindung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01010007</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_46a88dc0-6d81-4535-98e7-b627e5e596c9" RNoPart="8">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Metallische Einbauteile wie Stahlträger, -stützen, Abflüsse, Einbauteile von Türen etc. im Wirkungsbereich des KK Systems werden über diese Position erfasst.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Kontrolle geschieht durch Messung des elektrischen Widerstands und der Potentialdifferenz zwischen Einbauteil und der Bewehrung.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. </span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Kontrolle der elektrischen Verbindung zu Stahleinbauteilen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01010008</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_2cc8909b-7745-46ca-9f22-50e5637117a5" RNoPart="9">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Herstellen einer durchleitenden Verbindung an als nicht durchleitend verbunden definierten Stahleinbauteilen im Wirkungsbereich des KKS.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Verbindung erfolgt durch Herstellen einer dauerhaften Kabel- oder Schweißverbindung zwischen dem anzuschließenden Einbauteil und einem sicher mit der restlichen Bewehrung verbundenen Stelle.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Messungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. </span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Einbindung von metallischen Einbauteilen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01010009</NEMETSCHEK:Codetext>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="_954fe22c-88ba-4470-96d3-674d3b374169" RNoPart="2">
+       <LblTx>
+        <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+         <span>Anodensystem leitfähige Beschichtung Rampe- Deckenuntersicht</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="_435f255d-8299-4f39-a0db-1d946ca9588f" RNoPart="1">
+          <QU>m²</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die für die Applikation des KKS Systems ist die vorbereitete Betonoberfläche auf Kurzschlussfreiheit zu kontrollieren. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Es dürfen keine metallischen Einbauteile wie z.B. Rödeldrähte oder frei liegende Bewehrungseisen </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">eine Verbindung zwischen Bewehrung und Oberfläche darstellen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Oberfläche ist mittels eines geeigneten Hochspannungsgeräts oder durch ein anderes Verfahren vollflächig zu prüfen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Detektierte Einbauteile sind zu markieren. Diese werden entfernt oder angeschlossen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Vergütung der Entfernung bzw. Anschlusses erfolgt in einer separaten Position.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Prüfungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. </span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Prüfung auf Kurzschlussfreiheit der Oberfläche</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01020001</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_6d0791ac-e2b9-4d8d-ade1-7a771108281f" RNoPart="2">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die im Zuge der Kurzschlussprüfung der Betonoberfläche festgestellten Kurzschlüsse bzw. identifizierte Gefahren sind nach Rücksprache mit dem Fachplaner zu entfernen, um Korrosion resultierend aus einer Streustrombeeinflussung zu verhindern. Nach Freigabe erfolgt das Entfernen mechanisch, mit anschließender Wiederherstellung der Betonoberfläche, durch die vorgesehenen Betonersatzprodukte.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Reprofilieren mit kunststoffmodifiziertem Instandsetzungsbeton/-mörtel (RC/RM), einschl. Haftbrücke, gemäß TR Instandhaltung.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Erzeugnis im KKS-System geprüft, Einbaudicke über 30 bis 40 mm, Einzelfläche bis 0,02 m2.</span>
+              </p>
+              <p/>
+             </Text>
+             <TextComplement MarkLbl="12" Kind="Bidder" Empty="Yes">
+              <ComplCaption/>
+              <ComplBody>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail/>
+             </TextComplement>
+             <Text>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Entfernen von festgestellten Kurzschlussgefahren und Reprofilierung, Einbaudicke über 30 bis 40 mm, Einzelfläche bis 0,02 m2</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01020002</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_2054ac06-cb87-4584-a0cb-86c7d95455fa" RNoPart="3">
+          <Provis>WithTotal</Provis>
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Herstellen der Mindestbetonüberdeckung durch das Aufbringen einer flächigen Spritzmörtelschicht nach Herstellerangabe auf den vorbereiteten Betonuntergrund. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Eignung des Mörtels zur Anwendung bei KKS gemäß DIN EN ISO 12696 ist anhand von Prüfzeugnissen nachzuweisen. Die Anwendung im konstruktiv tragenden Bereich muss bestätigt werden.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Prüfzeugnisse sind dem Auftraggeber ohne Aufforderung vorzulegen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Der Untergrund muss nach Herstelleranweisung vorgenässt werden, je nach gewähltem Produkt ist die systembedingte Haftbrücke mit einzurechnen. Abrechnung nach m2 bearbeiteter Teilfläche.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Bauteile: Deckenunterseite</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Einbaudicke in Abhängigkeit von der Unterdeckung mind. 5 mm bzw. Mindesteinbaustärke des gewählten Mörtels bis maximal 15 mm.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Es ist eine sorgfältige Nachbehandlung  durchzuführen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Es dürfen keine Nachbehandlungsfilme angewandt werden.</span>
+              </p>
+              <p/>
+              <p/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+              <ComplCaption>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Gewählter SRM: </span>
+              </ComplCaption>
+              <ComplBody>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail/>
+             </TextComplement>
+             <Text>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Mindestbetondeckung - Deckenunterseite</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01020003</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_270feba5-61c7-411e-be43-944c5568bad3" RNoPart="4">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Installation der Primäranode Zebra PDR (power distribution ribbon) nach Herstellerangabe gemäß Fachplanung mit folgenden Arbeitsgängen:</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Reinigen der gesägten Schlitze</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Vorstreichen mit leitfähiger Beschichtung</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Einkleben des PDR-Tape in den Schlitz nach ausreichender Trocknung der ZEBRA-Anode</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Installation der Primäranode Zebra PDR (power distribution ribbon) gemäß Fachplanung</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Verbindung der PDR-Kreuzungspunkte mittels PDR-Connector</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Temperatur und Luftfeuchtigkeit während der Trocknung sind zu dokumentieren.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Der Quadratflächenwiderstand ist zu überprüfen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Dokumente sind gemäß Qualitätssicherungsplan zu erbringen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Bauteil: Deckenunterseite rissfolgend.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Materialangaben:</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zebra Anodensystem,</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zebra Anode: Verbrauch 0,05 kg/m zum Vorstreichen der Primäranoden</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zebra PDR Tape, Zebra PDR: Verbrauch 1,0 m/m  zuzüglich Verschnitt</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zebra PDR Connector: Verbrauch nach Anzahl der Kreuzungspunkte</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Abrechnung je lfm verbautes PDR</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Primäranoden der leitfähigen Beschichtung </span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01020004</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_43b1498a-50fb-4714-950d-0c1e05d1687c" RNoPart="5">
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Auftragen der leitfähigen Beschichtung als Anodensystem auf die vorbereitete Betonoberfläche.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Applikation erfolgt gemäß Herstellerangaben und Fachplanung durch Streichen oder Spritzen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Bauteil: Deckenunterseite. Zu den Stahlteilen wie Stahlträger, etc. ist eine Mindestabstand von 3 cm einzuhalten, in keinem Fall darf ein Kontakt entstehen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Ränder zu nicht bearbeiteten Bereichen sauber abkleben.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Materialangaben:</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zebra Anodensystem</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zebra Anode: Verbrauch mind. 0,35 kg/m2</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Dokumentation von Temperatur und Luftfeuchtigkeit während der Trocknung.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Überprüfung des Quadratflächenwiderstands. Soll-Wert &#x3c; 20 Ohm.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Dokumente sind gemäß Qualitätssicherungsplan zu erbringen.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Sekundäranode leitfähige Beschichtung </span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01020005</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_01346fe5-8330-40ea-a601-ba2908a7b64e" RNoPart="6">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Elektrisches Isolieren der Primäranode durch Aufbringen von Epoxidharz auf die fertig verlegten PDR inkl. Abdecken der Kreuzungspunkte.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Ausführung nach Herstellerangabe im geprüften Anodensystem. Absanden des frisch applizierten EP mit Quarzsand.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Bauteil: Deckenunterseite </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Material: Ahead BlockCoat Putty E: Verbrauch ca. 15-30 g/lfm </span>
+              </p>
+              <p/>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Isolierung der Primäranoden der leitfähigen Beschichtung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01020006</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_9088c7dc-3a5f-4e58-9a78-b4d7148f1b80" RNoPart="7">
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">Auftragen der Anodenschutzbeschichtung.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">Eine systemkonforme Prüfung ist nachzuweisen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">Die Anodenschutzbeschichtung ist gleichzeitig Deckbeschichtung und Anodenschutz</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">Ausführung in 2 Arbeitsgängen</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">Verbrauch: ca. 0,3 - 0,35 l/qm je Arbeitsgang</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">Material AHEAD Top Coat M.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">Der Schutz der angrenzenden Bauteile ist mit einzukalkulieren.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Anodenschutzbeschichtung mineralisch</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01020007</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_4c0e204a-ddfc-4363-bc83-48a4bd597242" RNoPart="8">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Montieren von Anodenanschlüssen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zur Stromeinspeisung werden an jede Primäranode der leitfähigen Beschichtung (Zebra PDR) Stoßverbinder für eine Kabelverbindung mit einem Mindestquerschnitt 1 x 2,5 mm² angebracht.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Der Anschlusspunkt (Quetsch- oder Schweißverbindung) muss vor Feuchtigkeit geschützt werden (z.B. Epoxidharz-Spachtel). </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Kabelverbindung muss mechanisch belastbar sein. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Verbindung muss einen ausreichenden Kontakt gewährleisten. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Nach der Herstellung des Anodenanschlusses wird dieser in den Einbettmörtel eingebunden.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Kabelfarbe:   Braun / Rot</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Mindestquerschnitt Einzelader: 2,5mm²</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Das Anschlusskabel ist mit einer ausreichenden Länge zu versehen um einen Anschluss in die dafür vorgesehene Verteilerdose durchzuführen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Anodenanschlüsse leitfähige Beschichtung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01020008</NEMETSCHEK:Codetext>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="_b5f30c95-583a-4893-bb5e-ed719058257f" RNoPart="3">
+       <LblTx>
+        <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+         <span>Anodensystem leitfähige Beschichtung Wandplatte</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="_ab69d905-a268-4298-87d3-b5a15f4f42f9" RNoPart="1">
+          <QU>m²</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die für die Applikation des KKS Systems ist die vorbereitete Betonoberfläche auf Kurzschlussfreiheit zu kontrollieren. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Es dürfen keine metallischen Einbauteile wie z.B. Rödeldrähte oder frei liegende Bewehrungseisen </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">eine Verbindung zwischen Bewehrung und Oberfläche darstellen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Oberfläche ist mittels eines geeigneten Hochspannungsgeräts oder durch ein anderes Verfahren vollflächig zu prüfen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Detektierte Einbauteile sind zu markieren. Diese werden entfernt oder angeschlossen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Vergütung der Entfernung bzw. Anschlusses erfolgt in einer separaten Position.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Prüfungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. </span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Prüfung auf Kurzschlussfreiheit der Oberfläche</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01030001</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_75fb3ded-b173-4d93-910c-5837604764a0" RNoPart="2">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die im Zuge der Kurzschlussprüfung der Betonoberfläche festgestellten Kurzschlüsse bzw. identifizierte Gefahren sind nach Rücksprache mit dem Fachplaner zu entfernen, um Korrosion resultierend aus einer Streustrombeeinflussung zu verhindern. Nach Freigabe erfolgt das Entfernen mechanisch, mit anschließender Wiederherstellung der Betonoberfläche, durch die vorgesehenen Betonersatzprodukte.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Reprofilieren mit kunststoffmodifiziertem Instandsetzungsbeton/-mörtel (RC/RM), einschl. Haftbrücke, gemäß TR Instandhaltung.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Erzeugnis im KKS-System geprüft, Einbaudicke über 30 bis 40 mm, Einzelfläche bis 0,02 m2.</span>
+              </p>
+              <p/>
+             </Text>
+             <TextComplement MarkLbl="12" Kind="Bidder" Empty="Yes">
+              <ComplCaption/>
+              <ComplBody>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail/>
+             </TextComplement>
+             <Text>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Entfernen von festgestellten Kurzschlussgefahren und Reprofilierung, Einbaudicke über 30 bis 40 mm, Einzelfläche bis 0,02 m2</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01030002</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_23c8abbc-0953-4877-a389-5e1dd21628e1" RNoPart="3">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Installation der Primäranode Zebra PDR (power distribution ribbon) nach Herstellerangabe gemäß Fachplanung mit folgenden Arbeitsgängen:</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Reinigen der gesägten Schlitze</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Vorstreichen mit leitfähiger Beschichtung</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Einkleben des PDR-Tape in den Schlitz nach ausreichender Trocknung der ZEBRA-Anode</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Installation der Primäranode Zebra PDR (power distribution ribbon) gemäß Fachplanung</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Verbindung der PDR-Kreuzungspunkte mittels PDR-Connector</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Temperatur und Luftfeuchtigkeit während der Trocknung sind zu dokumentieren.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Der Quadratflächenwiderstand ist zu überprüfen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Dokumente sind gemäß Qualitätssicherungsplan zu erbringen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Bauteil: Deckenunterseite rissfolgend.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Materialangaben:</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zebra Anodensystem,</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zebra Anode: Verbrauch 0,05 kg/m zum Vorstreichen der Primäranoden</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zebra PDR Tape, Zebra PDR: Verbrauch 1,0 m/m  zuzüglich Verschnitt</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zebra PDR Connector: Verbrauch nach Anzahl der Kreuzungspunkte</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Abrechnung je lfm verbautes PDR</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Primäranoden der leitfähigen Beschichtung </span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01030003</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_3231b7f7-13ce-41d2-bc40-8eb88651899c" RNoPart="4">
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Auftragen der leitfähigen Beschichtung als Anodensystem auf die vorbereitete Betonoberfläche.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Applikation erfolgt gemäß Herstellerangaben und Fachplanung durch Streichen oder Spritzen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Bauteil: Deckenunterseite. Zu den Stahlteilen wie Stahlträger, etc. ist eine Mindestabstand von 3 cm einzuhalten, in keinem Fall darf ein Kontakt entstehen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Ränder zu nicht bearbeiteten Bereichen sauber abkleben.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Materialangaben:</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zebra Anodensystem</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zebra Anode: Verbrauch mind. 0,35 kg/m2</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Dokumentation von Temperatur und Luftfeuchtigkeit während der Trocknung.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Überprüfung des Quadratflächenwiderstands. Soll-Wert &#x3c; 20 Ohm.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Dokumente sind gemäß Qualitätssicherungsplan zu erbringen.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Sekundäranode leitfähige Beschichtung </span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01030004</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_9cef1c4d-a873-4f81-af5f-e0528e323532" RNoPart="5">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Elektrisches Isolieren der Primäranode durch Aufbringen von Epoxidharz auf die fertig verlegten PDR inkl. Abdecken der Kreuzungspunkte.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Ausführung nach Herstellerangabe im geprüften Anodensystem. Absanden des frisch applizierten EP mit Quarzsand.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Bauteil: Deckenunterseite </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Material: Ahead BlockCoat Putty E: Verbrauch ca. 15-30 g/lfm </span>
+              </p>
+              <p/>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Isolierung der Primäranoden der leitfähigen Beschichtung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01030005</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_7168df7b-0c97-4a7c-8f5d-496b5f2b1640" RNoPart="6">
+          <QU>m2</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">Auftragen der Anodenschutzbeschichtung.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">Eine systemkonforme Prüfung ist nachzuweisen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">Die Anodenschutzbeschichtung ist gleichzeitig Deckbeschichtung und Anodenschutz</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">Ausführung in 2 Arbeitsgängen</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">Verbrauch: ca. 0,3 - 0,35 l/qm je Arbeitsgang</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">Material AHEAD Top Coat M.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">Der Schutz der angrenzenden Bauteile ist mit einzukalkulieren.</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Anodenschutzbeschichtung mineralisch</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01030006</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_dc6ce1d6-8068-4fe6-bc96-629fa4243fed" RNoPart="7">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Montieren von Anodenanschlüssen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zur Stromeinspeisung werden an jede Primäranode der leitfähigen Beschichtung (Zebra PDR) Stoßverbinder für eine Kabelverbindung mit einem Mindestquerschnitt 1 x 2,5 mm² angebracht.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Der Anschlusspunkt (Quetsch- oder Schweißverbindung) muss vor Feuchtigkeit geschützt werden (z.B. Epoxidharz-Spachtel). </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Kabelverbindung muss mechanisch belastbar sein. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Verbindung muss einen ausreichenden Kontakt gewährleisten. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Nach der Herstellung des Anodenanschlusses wird dieser in den Einbettmörtel eingebunden.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Kabelfarbe:   Braun / Rot</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Mindestquerschnitt Einzelader: 2,5mm²</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Das Anschlusskabel ist mit einer ausreichenden Länge zu versehen um einen Anschluss in die dafür vorgesehene Verteilerdose durchzuführen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Anodenanschlüsse leitfähige Beschichtung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01030007</NEMETSCHEK:Codetext>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="_44f44610-4e94-48d7-8efd-142789a5f723" RNoPart="4">
+       <LblTx>
+        <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+         <span>Anodensystem diskrete Titanstabanoden horizontal</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="_44d26172-53fd-49d9-8853-97c60d71673b" RNoPart="1">
+          <LumpSumItem>Yes</LumpSumItem>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Bewehrungsortung im Fugenbereich.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Es soll ein Bereich zu 0,5m beideseitig der Freideckfuge mit diskreten Titanstabanoden geschützt werden.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Diese Position dient der orientierenden Bewehrungsortung um die Bohrungen korrekt positionieren zu können.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Fehlbohrungen sind mit dieser Position abgegolten und werden nicht seperat vergütet.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Prüfungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. </span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Bewehrungsortung Einbausituation</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01040001</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_51fda3cc-ccaa-4e56-a823-dc6d47d5c742" RNoPart="2">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Herstellen von Bohrungen für die Installation von diskreten Anoden.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Deckenunterseitige Installation an einer Rippendecke. Die exakte Positionierung wird im Rahmen der Fachplanung festgelegt und durch Messung der Bewehrung am Einbauort unterstützt.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die Bohrlöcher sind ohne Kontakt zur Bewehrung mit einem Durchmesser von 12mm und einer Tiefe von bis zu 250mm aktiver Länge zu kalkulieren.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">In diese Position sind entsprechende Messungen an der Bewehrung vorzusehen, ebenso wie eventuell benötigte Fehlbohrungen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Inkl. Geräte, Material, Transport und Leistungen.       </span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Herstellen Bohrungen für diskrete Anoden 250mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01040003</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_9d100e0d-657e-4e65-8ebf-50ff5b6a7108" RNoPart="3">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Herstellen von Bohrungen für die Installation von diskreten Anoden.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Deckenunterseitige Installation an einer Rippendecke. Die exakte Positionierung wird im Rahmen der Fachplanung festgelegt und durch Messung der Bewehrung am Einbauort unterstützt.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die Bohrlöcher sind ohne Kontakt zur Bewehrung mit einem Durchmesser von 12mm und einer Tiefe von bis zu 450mm aktiver Länge zu kalkulieren.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">In diese Position sind entsprechende Messungen an der Bewehrung vorzusehen, ebenso wie eventuell benötigte Fehlbohrungen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Inkl. Geräte, Material, Transport und Leistungen.       </span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Herstellen Bohrungen für diskrete Anoden 450mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01040003</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_4e1e45cf-068d-44b2-921e-9178f0873be5" RNoPart="4">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Liefern und Einbauen von diskreten Anoden Ti/MMO. Deckenunterseitige Installation an einer Rippendecke.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die diskreten Anoden sind in die hergestellten und geprüften Bohrlöcher einzubauen. Sie müssen eine Stromabgabe von ca. 2,6 [mA]/ 100 mm aktiver Länge über eine Lebensdauer von mind. 50 Jahren gewährleisten. Die aktive Länge der Anoden sind je nach Einbau Situation mit einer Länge von bis zu 250mm zu kalkulieren.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Der Verguss erfolgt durch den Hersteller der Anoden zugelassenen Ankopplungsmörtel.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Sämtliche begleitende Messungen zur Einbaukontrolle der Diskretanoden nach Herstellerangaben sind gemäß Qualitätssicherungsplan zu dokumentieren.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Inkl. Geräte, Material, Transport und Leistungen.    </span>
+              </p>
+              <p/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+              <ComplCaption>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Gewähltes Produkt: </span>
+              </ComplCaption>
+              <ComplBody>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail/>
+             </TextComplement>
+             <Text>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Liefern und Einbauen diskreter Anoden 250mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01040004</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_0c78f463-5455-4861-8563-232a57cf4edb" RNoPart="5">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Liefern und Einbauen von diskreten Anoden Ti/MMO. Deckenunterseitige Installation an einer Rippendecke.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die diskreten Anoden sind in die hergestellten und geprüften Bohrlöcher einzubauen. Sie müssen eine Stromabgabe von ca. 2,6 [mA]/ 100 mm aktiver Länge über eine Lebensdauer von mind. 50 Jahren gewährleisten. Die aktive Länge der Anoden sind je nach Einbau Situation mit einer Länge von bis zu 450mm zu kalkulieren.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Der Verguss erfolgt durch den Hersteller der Anoden zugelassenen Ankopplungsmörtel.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Sämtliche begleitende Messungen zur Einbaukontrolle der Diskretanoden nach Herstellerangaben sind gemäß Qualitätssicherungsplan zu dokumentieren.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Inkl. Geräte, Material, Transport und Leistungen.    </span>
+              </p>
+              <p/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+              <ComplCaption>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Gewähltes Produkt: </span>
+              </ComplCaption>
+              <ComplBody>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail/>
+             </TextComplement>
+             <Text>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Liefern und Einbauen diskreter Anoden 450mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01040004</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_a15a50bc-59e9-4909-8db9-71295080725b" RNoPart="6">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Für die Anodenleitungen zwischen den einzelnen Anoden im Beton ist ein Schlitz herzustellen.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Deckenunterseitige Installation.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Der Schlitz muss ausreichend tief ausgeführt werden um die gewählte Primäranode sicher verschließen zu können.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die genaue Positionierung erfolgt durch die Fachplanung. </span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Inkl. Geräte, Material, Transport und Leistungen.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Herstellen Schlitz Primäranoden - Diskretanoden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01040005</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_4d9a4591-541d-4e8c-add9-900d5b055935" RNoPart="7">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Liefern und Einbauen dauerhafter Anodenleitungen zwischen den einzelnen diskreten Anoden gemäß Fachplanung. Deckenunterseitige Installation an einer Rippendecke.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die Anoden werden gemäß Fachplanung kontaktiert und durch eine Primäranode verbunden (PP-beschichteter Titandraht).</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Titandraht: Ø des Drahtes: 1.2 mm</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Längswiderstand &#x3c; 0.4 Ohm/ m</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+              <ComplCaption>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Gewähltes Produkt: </span>
+              </ComplCaption>
+              <ComplBody>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail/>
+             </TextComplement>
+             <Text>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Primäranoden der diskreten Anoden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01040006</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_db36a53c-0c6d-430c-9ffd-cb62864bea0e" RNoPart="8">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Nach der Kabelverlegung sind die Schlitze mit einem KKS-fähigen Mörtel hohlraumfrei zu schließen, inkl. Haftbrücke und fachgerechter Vorbereitung.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Abmessung[B/T]:    0,5/0,5cm</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Inkl. Geräte, Material, Transport und Leistungen.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Schließen Schlitz Primäranoden - Diskretanoden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01040007</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_a5c89955-ac50-49a7-85a2-00282fe0c7c2" RNoPart="9">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Montieren von Anodenanschlüssen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zur Stromeinspeisung werden an jede Primäranode der Titanstabanoden (1,2mm Titanium wire) Stoßverbinder für eine Kabelverbindung mit einem Mindestquerschnitt 1 x 2,5 mm² angebracht.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Der Anschlusspunkt (Quetsch- oder Schweißverbindung) muss vor Feuchtigkeit geschützt werden (z.B. Epoxidharz-Spachtel). </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Kabelverbindung muss mechanisch belastbar sein. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Verbindung muss einen ausreichenden Kontakt gewährleisten. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Nach der Herstellung des Anodenanschlusses wird dieser in den Einbettmörtel eingebunden.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Kabelfarbe:   Braun / Rot</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Mindestquerschnitt Einzelader: 2,5mm²</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Das Anschlusskabel ist mit einer ausreichenden Länge zu versehen um einen Anschluss in die dafür vorgesehene Verteilerdose durchzuführen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Anodenanschlüsse Titanstabanoden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01040002</NEMETSCHEK:Codetext>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="_a06bc8d5-6205-45e5-8fe1-992e357cf2da" RNoPart="5">
+       <LblTx>
+        <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+         <span>Anodensystem diskrete Titanstabanoden vertikal</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="_20d06ad4-448d-4c5c-b438-addb0a082b0c" RNoPart="1">
+          <LumpSumItem>Yes</LumpSumItem>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Bewehrungsortung im Fugenbereich.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Es soll ein Bereich zu 0,5m beideseitig der Freideckfuge mit diskreten Titanstabanoden geschützt werden.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Diese Position dient der orientierenden Bewehrungsortung um die Bohrungen korrekt positionieren zu können.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Fehlbohrungen sind mit dieser Position abgegolten und werden nicht seperat vergütet.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Prüfungen sind zu protokollieren und die Ergebnisse im QM-Ordner abzuheften. </span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Bewehrungsortung Einbausituation</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01050001</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_28b89e5e-d920-40b2-9c33-8a581e3589af" RNoPart="2">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Liefern und Montieren von Anodenanschlüssen.</span>
+              </p>
+              <p>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Zur Stromeinspeisung werden an jede Primäranode der Titanstabanoden (1,2mm Titanium wire) Stoßverbinder für eine Kabelverbindung mit einem Mindestquerschnitt 1 x 2,5 mm² angebracht.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Der Anschlusspunkt (Quetsch- oder Schweißverbindung) muss vor Feuchtigkeit geschützt werden (z.B. Epoxidharz-Spachtel). </span>
+              </p>
+              <p>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die Kabelverbindung muss mechanisch belastbar sein. </span>
+              </p>
+              <p>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die Verbindung muss einen ausreichenden Kontakt gewährleisten. </span>
+              </p>
+              <p>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Nach der Herstellung des Anodenanschlusses wird dieser in den Einbettmörtel eingebunden.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Kabelfarbe:   Braun / Rot</span>
+              </p>
+              <p>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Mindestquerschnitt Einzelader: 2,5mm²</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Das Anschlusskabel ist mit einer ausreichenden Länge zu versehen um einen Anschluss in die dafür vorgesehene Verteilerdose durchzuführen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Inkl. Geräte, Material, Transport und Leistungen.</span>
+              </p>
+              <p/>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Anodenanschlüsse Titanstabanoden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01050002</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_0dac3d13-7146-4631-89da-9c611d058f2d" RNoPart="3">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Herstellen von Bohrungen für die Installation von diskreten Anoden.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Deckenunterseitige Installation an einer Rippendecke. Die exakte Positionierung wird im Rahmen der Fachplanung festgelegt und durch Messung der Bewehrung am Einbauort unterstützt.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die Bohrlöcher sind ohne Kontakt zur Bewehrung mit einem Durchmesser von 12mm und einer Tiefe von bis zu 100mm aktiver Länge zu kalkulieren.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">In diese Position sind entsprechende Messungen an der Bewehrung vorzusehen, ebenso wie eventuell benötigte Fehlbohrungen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Inkl. Geräte, Material, Transport und Leistungen.       </span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Herstellen Bohrungen für diskrete Anoden 100mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01050003</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_a89ef339-f68d-484c-8d22-30f66303e566" RNoPart="4">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Liefern und Einbauen von diskreten Anoden Ti/MMO. Deckenunterseitige Installation an einer Rippendecke.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die diskreten Anoden sind in die hergestellten und geprüften Bohrlöcher einzubauen. Sie müssen eine Stromabgabe von ca. 2,6 [mA]/ 100 mm aktiver Länge über eine Lebensdauer von mind. 50 Jahren gewährleisten. Die aktive Länge der Anoden sind je nach Einbau Situation mit einer Länge von bis zu 200mm zu kalkulieren.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Der Verguss erfolgt durch den Hersteller der Anoden zugelassenen Ankopplungsmörtel.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Sämtliche begleitende Messungen zur Einbaukontrolle der Diskretanoden nach Herstellerangaben sind gemäß Qualitätssicherungsplan zu dokumentieren.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Inkl. Geräte, Material, Transport und Leistungen.    </span>
+              </p>
+              <p/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+              <ComplCaption>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Gewähltes Produkt: </span>
+              </ComplCaption>
+              <ComplBody>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail/>
+             </TextComplement>
+             <Text>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Liefern und Einbauen diskreter Anoden 100mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01050004</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_766d5ce5-32da-4ce0-9f27-d95d041be8f4" RNoPart="5">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Für die Anodenleitungen zwischen den einzelnen Anoden im Beton ist ein Schlitz herzustellen.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Deckenunterseitige Installation.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Der Schlitz muss ausreichend tief ausgeführt werden um die gewählte Primäranode sicher verschließen zu können.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die genaue Positionierung erfolgt durch die Fachplanung. </span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Inkl. Geräte, Material, Transport und Leistungen.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Herstellen Schlitz Primäranoden - Diskretanoden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01050005</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_bca4516f-6291-4324-a59d-e8fb4d3c443d" RNoPart="6">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Liefern und Einbauen dauerhafter Anodenleitungen zwischen den einzelnen diskreten Anoden gemäß Fachplanung. Deckenunterseitige Installation an einer Rippendecke.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die Anoden werden gemäß Fachplanung kontaktiert und durch eine Primäranode verbunden (PP-beschichteter Titandraht).</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Titandraht: Ø des Drahtes: 1.2 mm</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Längswiderstand &#x3c; 0.4 Ohm/ m</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+              <ComplCaption>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Gewähltes Produkt: </span>
+              </ComplCaption>
+              <ComplBody>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail/>
+             </TextComplement>
+             <Text>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Primäranoden der diskreten Anoden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01050006</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_98744864-55ab-4e3b-8017-053f25f5147c" RNoPart="7">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Nach der Kabelverlegung sind die Schlitze mit einem KKS-fähigen Mörtel hohlraumfrei zu schließen, inkl. Haftbrücke und fachgerechter Vorbereitung.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Abmessung[B/T]:    0,5/0,5cm</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Inkl. Geräte, Material, Transport und Leistungen.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Schließen Schlitz Primäranoden - Diskretanoden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01050007</NEMETSCHEK:Codetext>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="_6b27ee91-5ed2-4507-8824-91e5e6c044ac" RNoPart="6">
+       <LblTx>
+        <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+         <span>Anodensystem Titanbandanoden optional</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="_9b47eabc-7025-496a-a027-4cdd7fdf555e" RNoPart="1">
+          <QU>m²</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Betonüberdeckungsmessung mittels induktivem Messverfahren.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Messraster 0,2m.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Messungen erfolgen an den freigelegten Fundamanten der Gebäudeaußenwände</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">und dienen der Entscheidung ob eingeschlitzte Titanbandanoden (1.6) oder diskrete</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Titanstabanoden (1.5) installiert werden.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Messergebnisse sind grafisch darzustellen und in einem Übersichtsplan zu verorten.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Auswerteleistungen</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>Betonüberdeckungsmessung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01010010</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_6ef19f45-f17a-4e7f-b061-c7f144420da8" RNoPart="2">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Herstellen von Schlitzen in der Betonrandzone auf den Außenwandfundamenten, nach den Vorgaben des KKS-Design.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Ausführung in vorgegebenen Teilflächen und in diversen Längenen für den nachfolgenden Einbau der Titanbandanoden.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Das Herstellen der Schlitze muss trocken mit einem geeigneten Verfahren durchgeführt werden. Die plänmäßige Betondruckfestigkeit entspricht C 35 / 45. </span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die Tiefe und Breite ist so zu wählen, dass die vollständige Einbettung der Titanbänder erfolgen kann, und nach dem Einbetten die Überdeckung über dem Titanband an jeder Stelle mind. 10 mm beträgt.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Schlitzabmessung mindestens B/T: 7/20 mm</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Abgerechnet wird in lfdm eingeschlitzter Bandanode.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Einschlitzen Beton für Bandanoden, diverse Längen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01060001</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_67823961-7bc9-4e01-b8da-9cc24ae51424" RNoPart="3">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Herstellen von Schlitzen in der Betonrandzone auf auf den Außenwandfundamenten, nach den Vorgaben des KKS-Design.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Ausführung in vorgegebenen Teilflächen und in diversen Längenen für den nachfolgenden Einbau der Primäranoden.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Das Herstellen der Schlitze muss trocken mit einem geeigneten Verfahren durchgeführt werden. Die plänmäßige Betondruckfestigkeit entspricht C 35 / 45. </span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die Tiefe und Breite ist so zu wählen, dass die vollständige Einbettung der Titanbänder erfolgen kann, und nach dem Einbetten die Überdeckung über dem Titanband an jeder Stelle mind. 10 mm beträgt.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Schlitzabmessung mindestens B/T: 40/20mm</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Abgerechnet wird in lfdm eingeschlitzter Primäranode.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Einschlitzen Beton für Primäranoden, diverse Längen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01060002</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_22e2c8cb-c287-465b-a147-9dc440dc1c19" RNoPart="4">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Wenn infolge Unebenheiten an der Betonoberfläche der Schlitz partiell tiefer eingebaut werden muss. Ausführung nur nach Freigabe. Einheitspreis je zusätzlich 5 mm Mehrtiefe.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Mehrtiefe Schlitze in Beton</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01060003</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_78a33c8b-90ca-4dcf-a756-2a3561bf7410" RNoPart="5">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Reinigen der Schlitze, so dass keine haftvermindernden Verschmutzungen im Schlitz verbleiben. Die Schlitze vor Einbau des Vergussmaterials vornässen.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Liefern und verlegen von Anodenbänder auf Titanbasis mit Metalloxidbeschichtung in zuvor erstellte Schlitze. Die gewellten Titanbänder müssen mit geeigneten Maßnahmen lagesicher temporär im Schlitz fixiert und gegen aufschwimmen gesichert werden. Ein Abstand von mind. 10 mm ab Oberkante Beton bis zum Titanband muss hierbei eingehalten sein.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Einbau nach KKS-Design in diversen Längen auf Teilflächen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Titanbandanode Sawtooth Titanband Force, 3,15 mA/lfm bei FHWA Grenzwert: 110mA/m², Maximaler Widerstand von 0,182 Ohm / lfm, Lebensdauer 50 Jahre. Prüfzeugnis nach NACE TM 0294.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Höhe im Schlitz stehend 6,35 mm, Breite 3 mm, Oberfläche 0,0287 m² / lfm.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Bezugsquelle: Protector KKS GmbH, Affalterbach</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Angebotenes Produkt Anode: _________________________</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Hohlraumfreies Verfüllen der Schlitze mit geeignetem Einbettungsmörtel zur Einbettung von Anodensystemen. Der Einbettungsmörtel muss kompatibel mit der verwendeten Bandanode sein und den Anforderungen nach DIN EN ISO 12696:2016  entsprechen. Der Zementmörtel muss frosttausalzbeständig sein und soll ein geringes Schwindverhalten aufweisen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Material Mörtel: CP Durinject grout (Fa. Force) oder gleichwertig. </span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Bezugsquelle: Protector KKS GmbH, Affalterbach</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Material: ___________________________________</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die Verarbeitung des Mörtels erfolgt nach Herstelleranweisung. </span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Nach dem Verfüllen der Schlitze dürfen sich die Schnitte nicht so stark in der Oberfläche des Bodens abzeichnen, dass Rautiefen entstehen, die gesondert egalisiert werden müssen. Der Verfüllmörtel ist entsprechend nachzuarbeiten. Dies ist hier einzurechnen.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Der Auftragnehmer hat unaufgefordert alle Nachweise zur Eignung des Anodenmaterials und des Anodeneinbettungsmaterials vorzulegen.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Der nach DIN EN ISO 12696:2016 geforderte Mindestabstand von 15 mm zwischen Anode und Bewehrung muss eingehalten werden.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Abgerechnet wird in lfdm eingeschlitzter Bandanode.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Einbau Titanbandanoden in Schlitze auf Bodenflächen</span>
+                <br/>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">inkl. Verguss, Schlitztiefe 1,5 cm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01060004</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_7b53a94d-5d10-4d25-9101-42d9cff831ca" RNoPart="6">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Gründliches Reinigen der Schlitze, so dass keine haftvermindernden Verschmutzungen im Schlitz verbleiben. Die Schlitze vor Einbau des Vergussmaterials vornässen.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Liefern und verlegen von Primär-Anodenbänder auf Titanbasis mit Metalloxidbeschichtung in zuvor erstellte Schlitze. Die Titanbänder müssen mit geeigneten Maßnahmen lagesicher temporär im Schlitz fixiert und gegen aufschwimmen gesichert werden. Ein Abstand von mind. 10 mm ab Oberkante Beton bis zum Titanband muss hierbei eingehalten sein.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Einbau nach KKS-Design in diversen Längen auf Teilflächen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Material: HISEO 3mm primary anode wire</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Bezugsquelle: Protector KKS GmbH, Affalterbach</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Angebotenes Produkt Anode: _________________________</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Hohlraumfreies Verfüllen der Schlitze mit geeignetem Einbettungsmörtel zur Einbettung von Anodensystemen. Der Einbettungsmörtel muss kompatibel mit der verwendeten Bandanode sein und den Anforderungen nach DIN EN ISO 12696:2016 entsprechen.  Der Zementmörtel muss frosttausalzbeständig sein und soll ein geringes Schwindverhalten aufweisen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Material Mörtel: CP Durinject grout (Fa. Force) oder gleichwertig. </span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Bezugsquelle: Protector KKS GmbH, Affalterbach</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Material: ___________________________________</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Die Verarbeitung des Mörtels erfolgt nach Herstelleranweisung. </span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Nach dem Verfüllen der Schlitze dürfen sich die Schnitte nicht so stark in der Oberfläche des Bodens abzeichnen, dass Rautiefen entstehen, die gesondert egalisiert werden müssen. Der Verfüllmörtel ist entsprechend nachzuarbeiten. Dies ist hier einzurechnen.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Der Auftragnehmer hat unaufgefordert alle Nachweise zur Eignung des Anodenmaterials und des Anodeneinbettungsmaterials vorzulegen.</span>
+              </p>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Der nach DIN EN ISO 12696:2016 geforderte Mindestabstand von 15 mm zwischen Anode und Bewehrung muss eingehalten werden.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="background:rgb(255,255,255);font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Abgerechnet wird in lfdm eingeschlitzter Primäranode.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Einbau Primäranoden in Schlitze auf Bodenflächen</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01060005</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_d4b88e0f-f97a-4a47-a660-3c82085694ee" RNoPart="7">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Montieren von Anodenanschlüssen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zur Stromeinspeisung werden an jede Primäranode der Titanbandanoden (HISEO 3mm) Stoßverbinder für eine Kabelverbindung mit einem Mindestquerschnitt 1 x 2,5 mm² angebracht.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Der Anschlusspunkt (Quetsch- oder Schweißverbindung) muss vor Feuchtigkeit geschützt werden (z.B. Epoxidharz-Spachtel). </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Kabelverbindung muss mechanisch belastbar sein. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Verbindung muss einen ausreichenden Kontakt gewährleisten. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Nach der Herstellung des Anodenanschlusses wird dieser in den Einbettmörtel eingebunden.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Kabelfarbe:   Braun / Rot</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Mindestquerschnitt Einzelader: 2,5mm²</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Das Anschlusskabel ist mit einer ausreichenden Länge zu versehen um einen Anschluss in die dafür vorgesehene Verteilerdose durchzuführen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Anodenanschlüsse Titanbandanoden</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01060006</NEMETSCHEK:Codetext>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="_3cbcae4d-0354-4524-903e-7a610a169a96" RNoPart="7">
+       <LblTx>
+        <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+         <span>KKS Steuerrung, Sensorik und Elektroinstallation</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="_ca0cd4a4-fe16-4b4a-8a61-2caba3ba1211" RNoPart="1">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Montieren eines abschließbaren Stahlblech Schaltschranks.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Schutzklasse min. IP54.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Der Schaltschrank muss der Steuerung, Datenfernübertragung und min. 7 Gleichrichtern Platz bieten.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Alle Aufbauarbeiten unterliegen den einschlägigen Regeln der  Elektrotechnik, es ist eine VDE-Prüfung vorzusehen um dies zu bestätigen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Der bauseitig zur Verfügung zu stellende Anschluss an 230V, darf ausschließlich von einer Elektrofachkraft erfolgen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Neben den KKS spezifischen Komponenten sind folgende Merkmale vorzusehen:</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- ausreichend dimensionierte Lüftung</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Beleuchtung</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- abschließbar und min. IP54</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Freie Revisionssteckdose</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Leitungsschutzschalter, Fi-Schutzschalter</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+                <span>KKS Schaltschrank zentral- 7 SZ</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01070001</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_8b4d9f6c-9f0e-4720-8ec4-35819af9be53" RNoPart="2">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Montieren einer KKS Steuereinheit mit dezentraler Datenspeicherung. Insbesondere die Anforderungen der ISO 12696 Abs. 6.4 und 6.5 sind zu beachten.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Das KKS- System muss eine sichere Bereitstellung der durch die Anlage erhobenen Daten gewährleisten.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Dies erfolgt durch dezentrale Datenspeicherung und Zugangsverwaltung im Sinne des Wartungsvertrags und Auftraggebers.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Steuereinheit: Camur Controller</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Verwaltungssystem: Camur Workspace</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Steuereinheit mit Cloud Anbindung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01070002</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_01aae21c-b316-4d40-905c-52ab803d5c1a" RNoPart="4">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Montieren von Gleichrichtern für die Schutzzonenversorgung.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Montieren von vollautomatischen, elektronischen Gleichrichtereinheiten gemäß den Anforderungen der EN 12696 Abs. 6.9.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Gleichrichter müssen auf Dauerbetrieb bemessen sein, im Bedarfsfall ist eine Kühlung vorzusehen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Diese Position enthält die Verdrahtungsprüfung der Gleichrichter. Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen </span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Produkt: Camur FixVolt 8</span>
+              </p>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Schutzstrom Gleichrichter 8 A</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01070004</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_1a840a83-f54f-421f-8393-3bfee6202a20" RNoPart="5">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Montieren von MnO2-Referenzelektroden  inkl. der notwendigen Kabellänge für das Verlegen bis zur dafür vorgesehenen Verteilerdose.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die benötigten Messknoten sind ebenfalls in dieser Position zu berücksichtigen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Referenzelektroden gemäß DIN EN ISO 12696 sind seitlich neben der Bewehrung außerhalb des Stromflusses zu  positionieren, wobei ein Kontakt zur Bewehrung unbedingt zu vermeiden ist. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Altbeton rund um die zu messende Bewehrung soll bestehen bleiben. Der Abstand zum Überwachungssensor sollte ca.1 cm betragen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">In etwa 50 cm Abstand von der Messstelle ist der Messanschluss am selben Bewehrungsstahl anzubringen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Für das Einbetten der Überwachungselemente bzw. für das Verschließen der Öffnungen darf nur KKS-tauglicher Zementmörtel mit möglichst ähnlichen Eigenschaften wie der Altbeton verwendet werden.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Anschlusskabel für Referenzelektrode und Messanschluss sind in bis zur Verteilerdose zu führen und in diese Position einzukalkulieren.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">An den Referenzelektroden ist eine Eingangs- und Einbaukontrolle durchzuführen. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Messungen sind zu protokollieren und im QM-Ordner abzuheften.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Diese Position beinhaltet das Liefern und Einbauen einer Auswerteelektronik zu jeder Referenzelektrode. Um eine spätere Wartung zu erleichtern wird eine Auswerteelektronik je Bezugselektrode vorgesehen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Produkt - Auswerteelektronik: CAMUR P-node</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Produkt - Referenzelektroden: ERE-20. Force Technology</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Referenzelektroden inkl. Messmodul</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01070005</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_de94e74a-d094-4687-958e-2605b8c4cf02" RNoPart="6">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Montieren von Verteilerdosen für die Messmodule.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Ausführung als Messanschlussdose mit verschraubbarem Deckel.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Schutzklasse:   min. IP54</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Befestigung der Verteilerdosen ist mit Kunststoffteilen zu realisieren (Befestigungsschrauben sind in der Verteilerdose abzudecken).</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Lage der Verteilerdosen für Messanschlüsse ist im Rahmen der Werkplanung von der ausführenden Firma festzulegen. Im Rahmen der Dokumentierung sind die Positionen der Messanschlussdosen in der laufenden Ausführungspläne einzuzeichnen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+              <ComplCaption>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Gewähltes Produkt: </span>
+              </ComplCaption>
+              <ComplBody>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail/>
+             </TextComplement>
+             <Text>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Verteilerdosen für Messmodule</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01070006</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_691aefa5-1c9b-4a8a-a33b-5ce837df98fc" RNoPart="7">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Montieren von Verteilerdosen für die Stromzu- bzw. -ableitung </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">(Haupt- und Nebenverteilerdosen).  An jeder  Schutzzone sind Verteilerdosen </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">mit verschraubbarem Deckel, die mindestens in IP 54 ausgeführt sind, anzubringen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Befestigung der Verteilerdosen ist mit Kunststoffteilen zu realisieren (Befestigungsschrauben sind in der Verteilerdose abzudecken).</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Lage der Hauptverteilerdosen ist im Rahmen der Werkstattplanung der ausführenden Firma festzulegen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die ordnungsgemäße Verdrahtung der Verteilerdosen ist zu überprüfen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Messungen sind zu protokollieren und in dem QM-Ordner abzuheften.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+              <ComplCaption>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Gewähltes Produkt: </span>
+              </ComplCaption>
+              <ComplBody>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail/>
+             </TextComplement>
+             <Text>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Verteilerdosen für Stromverteilung</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01070007</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_04b6ed52-ce9f-4e87-b83d-b9faed6bf640" RNoPart="8">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Montieren von Kunstoff- Leerrohren für die Leitungsführung.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Leerrohre sollen am Stahlträger montiert und entlang geführt werden um die Versorgung der Fertigteilplatten zu erreichen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die hierfür benötigten Befestigungselemente sind einzukalkulieren. </span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Gewähltes Produkt: </span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Kunststoff- Leerrohre 25mm</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01070008</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_5fddc0df-62cf-435e-9bfb-83016f3cc57a" RNoPart="9">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Montieren von Metall Kabeltrassen inklusive Befestigungselementen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Kabeltrasse soll die Mittelachse der Parkhaus Ebenen entlang geführt werden.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Es ist eine Größe von min. 60x100mm zu wählen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Es sind die vom Hersteller vorgeschriebenen Hängestiele für die Montage an der Decke zu verwenden.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Gewähltes Produkt: </span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Kabeltrasse</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01070009</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_d99a1172-2dda-4b1a-809a-9f521dc30268" RNoPart="10">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Verlegen einer 2x4mm² Leitung zur Versorgung zwischen Schaltschrank und den einzelnen Schutzzonen, bzw. zwischen den einzelnen Verteilerdosen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Farb, bzw. Nummernkodierung der EN ISO 12696 ist einzuhalten.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Mindestquerschnitt Einzelader: 4mm²</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Gewähltes Produkt: </span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Versorgungsleitung 2x 4,0 mm²</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01070010</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_8eb9b7fc-910f-43f2-8092-639d06893872" RNoPart="11">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Verlegen einer 2x0,5mm² Leitung zur Kompensation des Spannungsabfalls zwischen Schaltschrank und der Hauptverteilerdose  einer Schutzzone.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Farb, bzw. Nummernkodierung der EN ISO 12696 ist einzuhalten.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Mindestquerschnitt Einzelader: 0,5mm²</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Gewähltes Produkt: </span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Senseleitungen 2x0,5mm²</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01070011</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_7d0974c5-b3a4-455e-a40a-46b522d0240a" RNoPart="12">
+          <QU>m</QU>
+          <Description>
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">BUS-Datenleitungskabel Liefern, Verlegen und Anschließen des Kommunikationsdatenleitungskabels </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">zwischen den einzelnen Mess-Modulen bis zum Controller am Schaltschrank.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Verlegung und Anschlüsse sind auf Funktion und Richtigkeit zu überprüfen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Leitungen müssen eindeutig und dauerhaft beschriftet werden.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Typ:    CAMUR IBuskabel, Protector KKS GmbH</span>
+              </p>
+              <p/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+              <ComplCaption>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Gewähltes BUS-Kabel</span>
+              </ComplCaption>
+              <ComplBody>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail/>
+             </TextComplement>
+             <Text>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Datenleitung Buskommunikation</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01070012</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_89e3c055-ad3e-46aa-ad86-34517cabd882" RNoPart="13">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <ComplTSB>Yes</ComplTSB>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Liefern und Montieren von Kathodenanschlüssen .</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Zur Stromrückführung müssen redundante Verbindungen zum Bewehrungsstahl hergestellt werden. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Kabelverbindungen mit einem Mindestquerschnitt 1 x 2,5 mm² </span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Verbindung ist mechanisch oder durch Schweißen herzustellen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Sie muss dauerhaft und mechanisch belastbar sein, es ist eine ionendichte Isolation durch Epoxidharz vorzusehen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Nach Herstellen des Bewehrungsanschlusses ist die Betonoberfläche wieder mit einem hydraulisch abbindenden Mörtel zu reprofilieren. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Der Mörtel muss den Anforderungen der DIN EN ISO 12696 genügen.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+             </Text>
+             <TextComplement MarkLbl="61" Kind="Bidder" Empty="Yes">
+              <ComplCaption>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Gewählter PCC / RM: </span>
+              </ComplCaption>
+              <ComplBody>
+               <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">&#x27;....................................................&#x27;</span>
+              </ComplBody>
+              <ComplTail/>
+             </TextComplement>
+             <Text>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">An den Kathodenanschlüssen ist eine Einbaukontrolle in Form von elektrischen Widerstandsmessung durchzuführen.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Messungen sind zu protokollieren und in dem QM- Ordner abzuheften.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Diese Position beinhaltet zusätzlich das Liefern und Verlegen des Kabels zwischen Kathodenanschluss und der jeweiligen Anschlussdose mit beidseitiger Kabelbeschriftung.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Abrechnungseinheit: 1 Stück Anschluss</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Inkl. Geräte, Material, Transport und Leistungen</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Kathodenanschlüsse</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01070013</NEMETSCHEK:Codetext>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+      <BoQCtgy ID="_8d495418-9cac-42b4-92fe-3bcc3bbdd700" RNoPart="8">
+       <LblTx>
+        <p style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0)">
+         <span>Inbetriebnahme, Dokumentation und Wartung</span>
+        </p>
+       </LblTx>
+       <BoQBody>
+        <Itemlist>
+         <Item ID="_55a037fe-6b73-41d6-8875-02f6dd222820" RNoPart="1">
+          <LumpSumItem>Yes</LumpSumItem>
+          <QU>psch</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Diese Position umfasst die anfängliche Stromeinspeisung der Anfangseinstellung und die anfänglichen Funktionskontrollen nach EN 12696 Abs. 8.3 bis 8.5. Vor der Inbetriebnahme sind sämtliche Einrichtungen und Komponentendes KKS-Systems sorgfältig zu prüfen. Diese anfängliche Funktionskontrolle muss gemäß DIN EN ISO 12696 Abs. 8.5 folgendes beinhalten:</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Messung der Austrittsspannung und -stromstärke aller Bereiche des kathodischen Schutzsystems</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Messung der Ausschaltpotentiale (IR-frei) mit alle dauerhaft installierten Referenzelektroden</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Messung des Potentialabfalls, während der Gleichrichter zum kathodischen Korrosionsschutzsystem ausgeschaltet bleibt</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Messung der Stahl-Potentiale unter Schutzstrom</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Kontrolle des Funkmodems sowie der Datenfernübertragungsfunktion</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">- Probepolarisation inkl. anschließender Depolarisationsmessung.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Falls die Auswertung der Funktionskontrolle zeigt, dass die Funktion einzelner Komponenten des KKS-Systems nicht gegeben ist, muss eine entsprechende Nacharbeitung erfolgen. Diese Nacharbeitung wird nicht zusätzlich vergütet. Nach ein bis zwei Monaten der Anfangsspeisung des Systems ist die Funktionskontrolle gemäß DIN EN ISO 12696 Abs. 8,5 erneut durchzuführen. Ein Protokoll der Funktionskontrollen ist gemäß den Anforderungen der DIN EN ISO 12696 Abs. 8.3 bis 8.5 anzufertigen. Die Messungen sind zu protokollieren und werden im Bericht über Einbau und Inbetriebnahme der Anlage zusammengefasst.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Inbetriebnahme der Anlage</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01080001</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_290822c0-1daf-4f25-a7bb-6be127bf765f" RNoPart="2">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Bericht in Anlehnung an 9.2 der DIN EN ISO 12696, Bericht über Einbau und Inbetriebnahme.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">In diesem Bericht müssen alle durchgeführten Maßnahmen im Rahmen der KKS Installation beschrieben werden. </span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Detaillierte Angaben zu den verwendeten Produkten und Materialien und deren Verarbeitung.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Bericht über Einbau und Inbetriebnahme der Anlage</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01080002</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_b22735a9-444c-4887-9e7e-e8c913862686" RNoPart="3">
+          <QU>St</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Handbuch für Betrieb, Überwachung und Instandhaltung des KKS-Systems gemäß DIN EN ISO 12696 Kap. 9.3 &#x22;Bedienungs- und Wartungshandbuch&#x22; in ausgedruckter Form im Aktenordner und als .pdf.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Betriebs- und Wartungshandbuch</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01080003</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_d4253bca-cf1b-48ca-81de-0e3a42147466" RNoPart="4">
+          <QU>Jr</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Wartungsvertrag für Betrieb und Instandhaltung mit dem Bauherrn für die Pflege, Überprüfung, Wartung und Messung der gesamten KKS-Anlage für das erste Betriebsjahr (Gewährleistungszeitraum) ab Zeitpunkt der Abnahme gemäß DIN EN ISO 12696 Abs. 10.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Nach erfolgreicher Inbetriebnahme und Abnahme der Anlage sind die in DIN EN ISO 12696 Abs. 10 geforderten Funktionsüberprüfungen und -überwachungen sowie die Performance Kontrolle über die Dauer von 1 Jahren eigenveranwortlich durchzuführen. Diese Position beinhaltet alle erforderlichen Leistungen gemäß DIN EN ISO 12696 Abschnitte 10.1/ 10.2 und 10.3. Bei Angebotsabgabe hat der Bieter darzulegen, welche Intervalle und Verfahren bei der Betriebs- und  Instandhaltungsinspektion sowie -prüfung angewandt werden.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Intervalle der Funktionsprüfungen und der Performance Kontrolle ergeben sich nach DIN EN ISO 12696 Abs. 10.1. Im ersten Jahr nach der Inbetriebnahme sind Funktionsprüfungen und die Performance Kontrolle mindestens jeden Monat durchzuführen. In den Folgejahren können die Abstände unter Voraussetzung zufriedenstellender Ergebnisse auf max. 6 Monate verlängert werden. Die durchgeführten Kontrollen sind durch Protokolle und Berichte gemäß EN 12696 Abschnitt 10 zu dokumentieren. Eine Kopie dieser Protokolle ist jeweils dem Auftraggeber und dem Fachplaner zu übergeben.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Wartungsvertrag für das erste Betriebsjahr</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01080004</NEMETSCHEK:Codetext>
+         </Item>
+         <Item ID="_8a11229d-6bf3-4c4a-8bdf-46afa1292378" RNoPart="5">
+          <QU>Jr</QU>
+          <Description>
+           <CompleteText>
+            <DetailTxt>
+             <Text>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Wartungsvertrag für Betrieb und Instandhaltung mit dem Bauherrn für die Pflege, Überprüfung, Wartung und Messung der gesamten KKS-Anlage ab dem zweiten Betriebsjahr (Gewährleistungszeitraum) ab Zeitpunkt der Abnahme gemäß DIN EN ISO 12696 Abs. 10.</span>
+              </p>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Nach erfolgreicher Inbetriebnahme und Abnahme der Anlage sind die in DIN EN ISO 12696 Abs. 10 geforderten Funktionsüberprüfungen und -überwachungen sowie die Performance Kontrolle über die Dauer von 4 Jahren eigenveranwortlich durchzuführen. Diese Position beinhaltet alle erforderlichen Leistungen gemäß EN 12696 Abschnitte 10.1/ 10.2 und 10.3. Bei Angebotsabgabe hat der Bieter darzulegen, welche Intervalle und Verfahren bei der Betriebs- und  Instandhaltungsinspektion sowie -prüfung angewandt werden.</span>
+              </p>
+              <p/>
+              <p>
+               <span style="font-family:Arial;font-style:normal;font-weight:normal;font-size:10pt;color:rgb(0,0,0);background:rgb(255,255,255)">Die Intervalle der Funktionsprüfungen und der Performance Kontrolle ergeben sich nach DIN EN ISO 12696 Abs. 10.1. Im ersten Jahr nach der Inbetriebnahme sind Funktionsprüfungen und die Performance Kontrolle mindestens jeden Monat durchzuführen. In den Folgejahren können die Abstände unter Voraussetzung zufriedenstellender Ergebnisse auf max. 6 Monate verlängert werden. Die durchgeführten Kontrollen sind durch Protokolle und Berichte gemäß EN 12696 Abschnitt 10 zu dokumentieren. Eine Kopie dieser Protokolle ist jeweils dem Auftraggeber und dem Fachplaner zu übergeben.</span>
+              </p>
+              <p/>
+             </Text>
+            </DetailTxt>
+            <OutlineText>
+             <OutlTxt>
+              <TextOutlTxt>
+               <p>
+                <span style="font-family:Montserrat;font-size:10pt;color:rgb(0,0,0);font-weight:normal;font-style:normal">Wartungsvertrag ab dem zweiten Betriebsjahr</span>
+               </p>
+              </TextOutlTxt>
+             </OutlTxt>
+            </OutlineText>
+           </CompleteText>
+          </Description>
+          <NEMETSCHEK:Codetext>01080005</NEMETSCHEK:Codetext>
+         </Item>
+        </Itemlist>
+       </BoQBody>
+      </BoQCtgy>
+     </BoQBody>
+    </BoQCtgy>
+   </BoQBody>
+  </BoQ>
+ </Award>
+</GAEB>
